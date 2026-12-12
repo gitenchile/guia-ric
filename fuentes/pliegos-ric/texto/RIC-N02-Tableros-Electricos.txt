@@ -1,0 +1,1004 @@
+DIVISIÓN DE INGENIERÍA DE ELECTRICIDAD
+
+PLIEGO TÉCNICO NORMATIVO                           : RIC N°02.
+
+MATERIA                                            : TABLEROS ELÉCTRICOS.
+
+FUENTE LEGAL                                       : DECRETO CON FUERZA DE LEY N° 4/20.018, DE
+                                                     2006, DEL MINISTERIO DE ECONOMÍA, FOMENTO
+                                                     Y RECONSTRUCCIÓN, LEY GENERAL DE
+                                                     SERVICIOS ELÉCTRICOS.
+
+FUENTE REGLAMENTARIA                               : DECRETO N°8, DE 2019, DEL MINISTERIO DE
+                                                     ENERGÍA, REGLAMENTO DE SEGURIDAD DE LAS
+                                                     INSTALACIONES DE CONSUMO DE ENERGÍA
+                                                     ELÉCTRICA.
+
+
+DICTADO POR                                        : RESOLUCIÓN EXENTA Nº 33.877, DE FECHA
+                                                    30/12/2020, DE LA SUPERINTENDENCIA DE
+                                                    ELECTRICIDAD Y COMBUSTIBLES.
+
+
+1       Objetivos
+
+El objetivo del presente pliego técnico es establecer los requisitos de seguridad que deben cumplir los
+tableros eléctricos en las instalaciones de consumo de energía eléctrica del país.
+
+
+2       Alcance y campo de aplicación
+
+Este pliego técnico aplica a todos los tipos de tableros de las instalaciones de consumo de energía eléctrica,
+en adelante e indistintamente, instalaciones.
+
+
+3       Referencias normativas
+
+Las normas técnicas a las que se hace referencia a continuación son parte integrante del presente pliego
+técnico y solo deben ser aplicadas en los puntos en los cuales son citadas.
+
+                                                      Low-voltage switchgear and controlgear assemblies -
+ 3.1       IEC 61439-1                         2011
+                                                      Part 1: General rules
+                                                      Low-voltage switchgear and controlgear assemblies -
+ 3.2       IEC 61439-2                         2011
+                                                      Part 2: Power switchgear and controlgear assemblies
+                                                    Low-voltage switchgear and controlgear assemblies -
+ 3.3       IEC 61439-5                         2014 Part 5: Assemblies for power distribution in public
+                                                    networks
+                                                    Enclosed low-voltage switchgear and controlgear
+ 3.4       IEC TR 61641                        2014 assemblies - Guide for testing under conditions of
+                                                    arcing due to internal fault
+                                                    Graphical symbols for use on equipment - 12-month
+                                                    subscription to regularly updated online database
+ 3.5       IEC 60417                           2002
+                                                    comprising all graphical symbols published in IEC
+                                                    60417
+ 3.6       IEC 62606:2013+AMD1:2017 CSV 2017 General requirements for arc fault detection devices.
+
+ 3.7      IEC 61039                            2008 Classification of insulating liquids
+
+ 3.8       NFPA 101                            2018 Life Safety Code.
+
+
+Nota: Para la aplicación de este pliego técnico se podrá utilizar, en reemplazo de las normas IEC, las
+normas UNE equivalentes.
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                               P á g i n a 1 | 18
+4       Terminología
+
+4.1     Accesible:
+
+       4.1.1      Aplicado a canalizaciones: Son aquellas canalizaciones que pueden ser inspeccionadas,
+                  sometidas a mantenimiento o modificadas, sin afectar la estructura de la construcción o sus
+                  terminaciones.
+
+       4.1.2      Aplicado a equipos: Son aquellos equipos que no están protegidos mediante puertas
+                  cerradas con llave, barreras fijas u otros medios similares.
+
+       4.1.3      Accesible fácilmente: Son aquellas canalizaciones o equipos accesibles que pueden ser
+                  alcanzados sin necesidad de trepar, quitar obstáculos, etc., para repararlos, inspeccionarlos
+                  u operarlos.
+
+4.2     Aparato: Elemento de la instalación destinado a controlar el paso de la energía eléctrica.
+
+4.3     Artefacto: Elemento fijo o portátil, parte de una instalación, que consume energía eléctrica.
+
+4.4     Carga: Es todo artefacto, equipo o instalación cuyo mecanismo u operación requiere del consumo
+        de energía eléctrica para su funcionamiento.
+
+4.5     Centro de distribución de cargas: Los centros de distribución de cargas son aparatos utilizados
+        para distribuir y controlar la energía para todo tipo de cargas, destinados a aplicaciones industriales,
+        comerciales y similares en los que solo intervienen personas calificadas.
+
+4.6     Circuito: Conjunto de artefactos y aparatos alimentados por una línea común de distribución, la cual
+        es protegida por un único dispositivo de protección.
+
+4.7     Corte omnipolar: Corte de todos los conductores activos en forma simultánea. La conexión y
+        desconexión se efectúa al mismo tiempo en el conductor neutro y en las fases. Para dispositivos
+        bipolares se permitirá que un solo polo este protegido, sin embargo, para los dispositivos tetrapolares
+        todos los polos deberán estar protegidos incluyendo el neutro.
+
+4.8     Cortocircuito: Falla en que su valor de impedancia es muy pequeño, lo cual causa una circulación
+        de corriente particularmente alta con respecto a la capacidad normal del circuito, equipo o parte de
+        la instalación que la soporta.
+
+4.9     Dispositivo: Pieza o conjunto de piezas o elementos preparados para realizar una función
+        determinada y que generalmente forman parte de un conjunto más complejo.
+
+4.10 Disyuntor (protección termomagnética): Dispositivo de protección provisto de un comando
+     manual y cuya función es desconectar automáticamente una instalación o la parte fallada de ella,
+     por la acción de un elemento termomagnético u otro de características de accionamiento
+     equivalentes, cuando la corriente que circula por ella excede valores preestablecidos durante un
+     tiempo dado.
+
+4.11 Envolvente: Elemento que asegura la protección de los dispositivos y elementos en su interior contra
+     ciertas influencias externas, en cualquier dirección.
+
+4.12 Equipo eléctrico: Término aplicable a aparatos de maniobra, regulación, seguridad o control y a los
+     artefactos y accesorios que forman parte de una instalación eléctrica. Dependiendo de su forma
+     constructiva y características de resistencia a la acción del medio ambiente.
+
+4.13 Falla: Unión entre dos puntos a potencial diferente o ausencia temporal o permanente de la energía
+     al interior o exterior de una instalación, que provoca una condición anormal de funcionamiento de
+     ella, de alguno de sus circuitos o de parte de éstos.
+
+4.14 Falla a masa: Es la unión accidental que se produce entre un conductor activo y la cubierta o bastidor
+     metálico de un aparato, artefacto o equipo eléctrico.
+
+4.15 Fusible: Dispositivo de protección cuya función es desconectar automáticamente una instalación o
+     la parte fallada de ella, por la fusión de un elemento conductor, que es uno de sus componentes,
+     cuando la corriente que circula por ella excede valores preestablecidos durante un tiempo dado.
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 2 | 18
+4.16 Masa: Parte conductora de un equipo eléctrico, normalmente aislada respecto de los conductores
+     activos, que en ciertos circuitos puede ser utilizada como conductor de retorno y que en condiciones
+     de falla puede quedar energizada y presentar un potencial respecto del suelo.
+
+4.17 Personal calificado: Obrero o trabajador que está certificado por una institución consta que esa
+     persona está calificada para el montaje, operación y mantenimiento de equipos e instalaciones
+     eléctricas y en los riesgos que en ello pueda presentarse.
+
+4.18 Protecciones: Dispositivos destinados a desenergizar un sistema, circuito, artefacto o fuentes de
+     alimentación cuando en ellos se alteran las condiciones normales de funcionamiento.
+
+4.19 Protector diferencial: Dispositivo de protección destinado a desenergizar una instalación, circuito
+     o artefacto cuando existe una falla a masa; opera cuando la suma fasorial de las corrientes a través
+     de los conductores de alimentación es superior a un valor preestablecido.
+
+4.20 Ruptura, capacidad de: Valor de corriente característico de una protección que corresponde al
+     máximo valor de corriente de cortocircuito que la protección puede despejar, en condiciones
+     preestablecidas, sin que se alteren sus características constructivas ni de funcionamiento.
+
+4.21 Sensibilidad, protector diferencial: Valor de corriente diferencial que hace operar a un protector
+     diferencial. Se entenderá por corriente diferencial a la suma fasorial de los valores instantáneos de
+     las corrientes que circulan a través de todos los conductores del circuito principal del protector.
+
+4.22 Señales de seguridad: Señales que, mediante una combinación de formas geométricas y colores
+     estandarizados, entregan una indicación general relacionada con la seguridad y que a través de
+     símbolos o textos muestran un mensaje particular relativo a una condición de seguridad.
+
+4.23 Sobrecarga: Aumento de la potencia o corriente absorbida por un artefacto más allá de su valor
+     nominal.
+
+4.24 Superintendencia: Superintendencia de Electricidad y Combustibles.
+
+4.25 Tablero eléctrico: Los tableros son equipos eléctricos de una instalación, que concentran
+     dispositivos de protección y de maniobra o comando, desde los cuales se puede proteger y operar
+     toda la instalación o parte de ella.
+
+       4.25.1 Los Tableros eléctricos se clasifican según la función y ubicación dentro de la instalación, en:
+
+                 4.25.1.1     Tableros generales: Son los tableros principales de las instalaciones. En ellos
+                              estarán montados los dispositivos de protección y de maniobra que protegen los
+                              alimentadores y que permiten operar sobre toda la instalación de consumo en
+                              forma conjunta o fraccionada.
+
+                 4.25.1.2     Tableros generales auxiliares: Son tableros que son alimentados desde un
+                              tablero general y desde ellos se protegen y operan subalimentadores que
+                              energizan tableros de distribución.
+
+                 4.25.1.3     Tableros de distribución: Son tableros que contienen dispositivos de protección
+                              y de maniobra que permiten proteger y operar directamente sobre los circuitos en
+                              que está dividida una instalación o parte de ella; pueden ser alimentados desde un
+                              tablero general, un tablero general auxiliar o directamente desde el empalme.
+
+                 4.25.1.4     Tableros de paso: Son tableros que contienen protecciones cuya finalidad es
+                              proteger derivaciones que por su capacidad de transporte no pueden ser
+                              conectadas directamente a un alimentador, subalimentador o línea de distribución
+                              del cual están tomadas.
+
+                 4.25.1.5     Tableros de comando: Son tableros que contienen los dispositivos de protección
+                              y de maniobra que permiten proteger y operar sobre artefactos individuales o sobre
+                              grupos de artefactos.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                   P á g i n a 3 | 18
+                 4.25.1.6     Centros de control: Son tableros que contienen dispositivos de maniobra, de
+                              señalización y de control que permiten controlar uno o más dispositivos.
+
+                 4.25.1.7     Tablero eléctrico móvil: Es toda caja con puerta especialmente diseñada y
+                              señalizada, en cuyo interior se instalan interruptores, cables, dispositivos de
+                              protección y de maniobra de circuitos eléctricos en terreno y se pueden trasladar
+                              según se requiera.
+
+                 4.25.1.8     Centro de control de motores (CCM): Es una envolvente común de una o varias
+                              secciones verticales u horizontales (cubículos o gavetas), desde donde se
+                              conectan, protegen y se controlan motores.
+
+                 4.25.1.9     Tableros de transferencia (TT): Son tableros que contienen dispositivos
+                              automáticos y/o manuales que permiten realizar el intercambio de energía entre la
+                              red y una fuente de alimentación alternativa, garantizando que jamás estas dos
+                              fuentes estén presentes simultáneamente en la carga.
+
+                 4.25.1.10    Tableros de autogeneración: Son tableros que contienen dispositivos
+                              automáticos y manuales que permiten realizar la conexión y desconexión de
+                              equipos de generación fotovoltaica, eólica o de algún otro medio de generación
+                              desde el cual se podrá desconectar el equipamiento de generación.
+
+       4.25.2 Tableros eléctricos según el tipo de carga controlada, se clasifican en:
+
+                 4.25.2.1     Tableros de alumbrado.
+                 4.25.2.2     Tableros de fuerza.
+                 4.25.2.3     Tableros de climatización.
+                 4.25.2.4     Tableros de control.
+                 4.25.2.5     Tableros de computación.
+                 4.25.2.6     Tableros de uso especial tales como tableros domóticos, tableros fotovoltaicos,
+                              tableros de automatización, tableros médicos, o de rayos X, centros de distribución
+                              de carga, tableros de autogeneración.
+
+4.26 Tensión de servicio: Es el valor de la tensión en el que opera una instalación.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                    P á g i n a 4 | 18
+5       Conceptos generales
+
+5.1     La cantidad de tableros que sea necesario para el comando y protección de una instalación se
+        determinará buscando salvaguardar la seguridad, y tratando de obtener la mejor funcionalidad y
+        flexibilidad en la operación de dicha instalación, tomando en cuenta la distribución y finalidad de cada
+        uno de los recintos en que estén subdivididos el o los edificios componentes de la propiedad.
+
+
+5.2     Los tableros serán instalados en lugares seguros y fácilmente accesibles, teniendo en cuenta las
+        condiciones particulares siguientes:
+
+       5.2.1      Los tableros de locales de reunión de personas se ubicarán en recintos, nichos, gabinetes o
+                  cajas cerrados con llave, con acceso al interior del tablero solo de personal calificado de
+                  operación y mantenimiento.
+
+       5.2.2      En caso de ser necesaria la instalación de tableros en recintos peligrosos, éstos deberán ser
+                  construidos utilizando los equipos y métodos que dispone el Pliego Técnico Normativo RIC
+                  N°12.
+
+
+5.3     Todas las rotulaciones, señalizaciones, procedimientos y advertencias requeridas en este pliego
+        deberán cumplir con lo siguiente:
+
+       5.3.1      Ser indelebles.
+
+       5.3.2      Ser legibles.
+
+       5.3.3      Estar diseñadas y fijas de manera que sean legibles durante la vida útil del equipo,
+                  protección, tablero o alimentador al que están adheridas o relacionadas.
+
+       5.3.4      Ser simples y comprensibles.
+
+       5.3.5      Todos los tableros, sin excepción, deberán llevar estampada en forma visible, legible e
+                  indeleble la marca de fabricación, el nombre del tablero, la tensión de servicio, la corriente
+                  nominal y el número de fases. El responsable de la instalación deberá agregar en su
+                  oportunidad su nombre o marca registrada.
+
+                  Marca de Fabricación:
+                  Nombre del Tablero: (Ejemplo: TGAux A. y F.)
+                  Tipo de servicio: (Normal o Emergencia)
+                  Tensión de servicio:
+                  Corriente nominal:
+                  Empresa desarrolladora:
+                  Año de instalación:
+                  Grado de Protección IP:
+                  Tipo de ambiente para el que fue diseñado en caso de ser un tablero especial:
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 5 | 18
+       5.3.6      Todos los tableros deberán tener adherida la siguiente información:
+
+                 5.3.6.1      Cuadro indicador y rotulado para identificar los circuitos, su número y su función.
+
+                 5.3.6.2      Diagrama unilineal actualizado, de tamaño legible, y con protección permanente
+                              para mantener su condición.
+
+       5.3.7      Todas las protecciones y aparatos de maniobra deberán ser rotulados indicando cuál es su
+                  Número de circuito y servicio.
+
+       5.3.8      Cuando el tablero cuente con seccionador, éste deberá tener claramente marcado la
+                  posición abierto o cerrado.
+
+       5.3.9      Se deberá identificar claramente la sección milimétrica de los alimentadores que ingresen a
+                  la barra de distribución de un tablero o a la protección general.
+
+
+5.4     Espacios de trabajo en tableros y salas eléctricas:
+
+       5.4.1      Para los efectos de fijación de los espacios de trabajo y distancias mínimas de seguridad, se
+                  considerará como zona alcanzable por una persona, a aquella que medida desde el punto
+                  donde ésta pueda situarse, esté a una distancia límite de 2,50 m por arriba, 1,0 m
+                  lateralmente y 1,0 m hacia abajo. En el anexo 2.1 se expresa gráficamente esta definición.
+
+       5.4.2      Los espacios de trabajo y accesos a partes energizadas descubiertas que requieran de
+                  inspección, ajustes o mantenimiento estando bajo tensión, se dimensionarán tomando como
+                  mínimo los valores de distancias indicadas en la tabla Nº2.1, salvo que en otros artículos de
+                  este pliego se establezcan valores distintos para condiciones especiales.
+
+                                         Tabla Nº2.1: Espacios de trabajo
+                                                                     Espacio libre mínimo
+                           Tensión respecto a tierra                         [m]
+                                     [V]                                  Condición
+                                                             1                 2                         3
+                                   0 - 1000                 0,90             1,20                       1,50
+
+
+          Condiciones de aplicación de la tabla N°2.1:
+
+          Condición N°1: Lugares en donde en un lado existen partes energizadas descubiertas y el lado
+          opuesto es no conductor, o bien, partes energizadas a ambos lados, pero protegidas
+          convenientemente mediante cubiertas aislantes removibles.
+
+          Condición N°2: Lugares en donde existen partes energizadas descubiertas en un lado y el lado
+          opuesto está formado por material conductor puesto a tierra. Los muros de hormigón, ladrillos,
+          ladrillos enlucidos con mortero de cemento o recubiertos con cerámicos se considerarán muros
+          conductores puestos a tierra.
+
+
+          Condición N°3: Partes energizadas descubiertas a ambos lados con el operario trabajando entre
+          ellas.
+
+          Excepción: No serán necesarios estos espacios de trabajo detrás de los tableros o centros de
+          control que tengan acceso a todos sus controles, conexiones y operación por la parte frontal o los
+          costados. En todo caso, desde estas posiciones se deberán respetar los valores mínimos
+          establecidos en la tabla Nº2.1.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                     P á g i n a 6 | 18
+       5.4.3      Si la parte energizada descubierta está ubicada en la parte frontal de un tablero o centro de
+                  control, el espacio de trabajo libre mínimo será de 1,50 m.
+
+       5.4.4      El acceso a los espacios de trabajo debe estar asegurado por lo menos por una entrada de
+                  ancho mínimo de 0,80 m y altura mínima de 2,20 m, salvo que la presencia de equipos de
+                  gran volumen dentro de la zona exija mayores dimensiones. Las puertas deberán abrir hacia
+                  fuera y estar premunidas de cerraduras que permitan abrir desde el interior sin el uso de
+                  llaves o herramientas.
+
+       5.4.5      La altura libre sobre los espacios de trabajo no debe ser inferior a 1,0 m.
+
+       5.4.6      Los espacios de trabajo deben tener una iluminancia mínima de 500 lux.
+
+       5.4.7      Los espacios libres y de trabajo de estos recintos no podrán ser usados como lugares de
+                  almacenamiento de ningún tipo de material, equipo o mobiliario, ni como recinto de estadía
+                  de personal.
+
+       5.4.8      En este tipo de recintos no podrán instalarse tuberías o equipos de medida de otros servicios
+                  tales como agua potable o gas.
+
+       5.4.9      Las salas eléctricas deberán cumplir con los siguientes requisitos:
+
+                 5.4.9.1      Estar destinadas exclusivamente a la instalación de equipos eléctricos.
+                 5.4.9.2      Los recintos donde se ubiquen las salas eléctricas deberán ofrecer una resistencia
+                              al fuego RF 120.
+                 5.4.9.3      Los equipos eléctricos que se ubiquen en el interior de las salas eléctricas deberán
+                              utilizar aislantes tipo seco o líquido clase K, de acuerdo con la Norma IEC 61039.
+                              (aislantes con T° de ignición superior a 300°C)
+
+       5.4.10 Las salas eléctricas deberán estar provistas de suficiente espacio de trabajo, que permita el
+              correcto montaje y mantenimiento de los tableros eléctricos y equipos asociados, y disponer de
+              piso antideslizante e iluminación suficiente. Además, deberán contar con equipos autónomos
+              de alumbrado de emergencia, de autonomía no inferior a 2 horas que proporcione un nivel
+              mínimo de iluminación de 5 lux presentes en el acceso a los tableros, en conformidad con el
+              Pliego Técnico Normativo RIC N°08.
+
+       5.4.11 En los puntos de acceso a los espacios de trabajo se deberá colocar en forma destacada
+              letreros prohibiendo el acceso a personal no calificado.
+
+       5.4.12 Los tableros que dependan de la circulación natural de aire y de los principios de la
+              convección, para el enfriamiento de sus componentes, se deben instalar de modo que tengan
+              el suficiente espacio para la circulación de este.
+
+       5.4.13 Los tableros que cuenten con aberturas de ventilación deben instalarse de modo que las
+              paredes u otros obstáculos no impidan la libre circulación del aire a través de este.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                    P á g i n a 7 | 18
+6       Especificaciones de construcción
+
+6.1     Formas constructivas
+
+       6.1.1      Todos los dispositivos y componentes de un tablero deberán montarse dentro de cajas,
+                  gabinetes murales o armarios autosoportados, dependiendo del tamaño requerido.
+
+       6.1.2      Los materiales empleados en la construcción de gabinetes, armarios o cajas que formen
+                  parte de la envolvente de los tableros eléctricos, deberán ser no propagadores de la llama,
+                  resistentes a la corrosión o estar adecuadamente protegidos contra ella, en conformidad con
+                  lo definido en los protocolos de análisis y/o ensayos de seguridad de productos eléctricos
+                  respectivos establecidos por la Superintendencia.
+
+       6.1.3      Todos los tableros deberán contar con una cubierta cubre equipos y con una puerta exterior.
+                  La puerta exterior será totalmente cerrada y su fijación se hará mediante bisagras en
+                  disposición vertical u horizontal. Se permite montar sobre ella luces piloto de indicación de
+                  tablero energizado, y equipos de medida u otro elemento de maniobra o control, siempre que
+                  se mantenga el grado IP de protección del tablero. La cubierta cubre equipos deberá ser del
+                  mismo material que el gabinete, armario o caja, cumpliendo con las especificaciones
+                  indicadas en el punto 6.1.2. de este pliego.
+
+       6.1.4      Las protecciones sólo serán accesibles abriendo la puerta exterior la que deberá permanecer
+                  cerrada, para lo cual se deberá contar con un dispositivo que permita el cierre y cuando
+                  corresponda, deberá ser cerrado con llave.
+
+       6.1.5      Se podrán exceptuar de cumplir con lo indicado en los puntos 6.1.3 y 6.1.4 precedentes
+                  aquellos tableros que cuenten con un seccionador bajo carga que permita su accionamiento
+                  desde el exterior de la caja, sin que exista la exposición de personas al contacto con partes
+                  con tensión.
+
+       6.1.6      Las exigencias descritas en el punto 6.1.4 no serán aplicables para los tableros de tipo
+                  centros de control de motores (CCM).
+
+       6.1.7      Tanto la envolvente como la tapa de un tablero, deberá ser capaz de resistir los esfuerzos
+                  mecánicos, eléctricos y térmicos, para los que fueron diseñados.
+
+       6.1.8      La cubierta cubre equipos tendrá por finalidad principal, impedir el contacto de cuerpos
+                  extraños con las partes energizadas, o bien, que partes energizadas queden al alcance del
+                  usuario al operar las protecciones o dispositivos de maniobra.
+
+       6.1.9      La cubierta cubre equipos deberá contar con perforaciones de tamaño adecuado para dejar
+                  pasar libremente las manillas o palancas de operación, si procede, de los dispositivos de
+                  maniobra, protección, control y señalización, según sea su uso. En casos justificados en que
+                  se perfore la cubierta cubre equipos o la tapa del tablero, deberá eliminarse las rebabas y
+                  mantenerse el proceso de galvanizado con el que contaba este material antes de su
+                  modificación.
+
+       6.1.10 La cubierta cubre equipos se fijará mediante bisagras en disposición vertical, elementos de
+              cierre a presión o cierres de tipo atornillado; en este último caso los tornillos de fijación
+              empleados deberán ser del tipo imperdible.
+
+       6.1.11 Las partes energizadas de un tablero sólo podrán alcanzarse removiendo la cubierta cubre
+              equipos, entendiéndose que esta maniobra solo se realizará por necesidad de efectuar
+              trabajos de inspección, mantenimiento o modificaciones en el interior del tablero, ejecutadas
+              por personal calificado.
+
+       6.1.12 Las cajas mencionadas en el punto 6.1.1 se utilizarán para montajes embutidos o
+              sobrepuestos en muros o tabiques y se utilizarán en el montaje de tableros de baja capacidad
+              y dimensiones reducidas.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 8 | 18
+       6.1.13 Los gabinetes mencionados en el punto 6.1.1 se utilizarán para montajes embutidos o
+              sobrepuestos en muros o bien sobre estructuras autosoportantes y se utilizarán en el
+              montaje de tableros de mediana capacidad y dimensiones.
+
+       6.1.14 Los armarios mencionados en el punto 6.1.1 se utilizarán en el montaje de tableros de gran
+              capacidad, se construirán de modo tal que sean autosoportantes y se montarán anclados al
+              piso. Además de ser accesibles frontalmente a través de puertas y cubiertas cubre equipos
+              como las indicadas en el punto 6.1.3 y siguientes, podrán ser accesibles por los costados o
+              por su parte trasera mediante tapas removibles fijadas mediante pernos del tipo imperdible.
+
+       6.1.15 El conjunto de elementos que constituyen la parte eléctrica de un tablero deberá ser montado
+              sobre un bastidor, placa de montaje o riel DIN fijado sobre montantes, mecánicamente
+              independiente de la caja, gabinete o armario los que se fijarán a éstos mediante pernos, de
+              modo de ser fácilmente removidos en caso de ser necesario. Se deberá asegurar la correcta
+              conexión a tierra de todos los elementos metálicos que componen el tablero.
+
+       6.1.16 El tamaño de caja, gabinete o armario se seleccionará considerando que:
+
+                  6.1.16.1    El cableado utilizado para la interconexión entre sus dispositivos en el tablero
+                              deberá hacerse a través de bandejas portaconductores no metálicas que permitan
+                              el paso cómodo y seguro de los conductores, ocupando como máximo el 50 % de
+                              la sección transversal de cada bandeja. Se exceptuará de utilizar bandejas
+                              portaconductores en aquellos tableros eléctricos que tengan menos de 8 circuitos.
+
+                  6.1.16.2    Deberá quedar un espacio suficiente entre las paredes de los gabinetes o
+                              envolvente y las protecciones o dispositivos de comando y/o maniobra de modo tal
+                              de permitir un fácil mantenimiento e inspección del tablero.
+
+                  6.1.16.3    Para una instalación nueva, el tamaño inicial de los gabinetes y armarios deberá
+                              prever una ampliación de un 25% de la capacidad total por cada tipo de servicio
+                              que contenga el tablero eléctrico. Para esta condición se deberá dejar espacios
+                              disponibles en barras de distribución y riel DIN o soporte de las protecciones.
+
+       6.1.17 Las cajas y gabinetes metálicos podrán estar constituidos por placas de acero plegadas y
+              soldadas las que le darán forma y rigidez mecánica. Los armarios metálicos se estructurarán
+              sobre bastidores de perfiles de resistencia mecánica adecuada a las exigencias del montaje
+              y se cerrarán con placas plegadas las que formarán sus cubiertas y puertas. Será
+              recomendable la construcción modular de estos contenedores de modo de poder construir
+              tableros de gran tamaño mediante el montaje de grupos de estos módulos.
+
+       6.1.18 Todos los componentes metálicos de cajas, gabinetes y armarios deberán someterse a un
+              proceso de acabado que garantice una adecuada resistencia a la corrosión.
+
+       6.1.19 Los materiales no metálicos empleados en la construcción de cajas, gabinetes o armarios
+              deberán cumplir las siguientes condiciones:
+
+                  6.1.19.1    Serán no higroscópicos.
+
+                  6.1.19.2    En caso de combustión deberán ser autoextinguentes, arder sin llama y emitir
+                              humos de baja opacidad, sus residuos gaseosos serán no tóxicos.
+
+                  6.1.19.3    Tendrán una resistencia mecánica suficiente como para soportar una energía de
+                              choque de 2 Joules (IK 07).
+
+                  6.1.19.4    En caso de que estén instalados a la intemperie, tendrán una resistencia a los
+                              agentes climáticos, y deberán ser resistentes a la radiación UV.
+
+                  6.1.19.5    En caso de que estén instalados en locales de reunión de personas, deberán ser
+                              libre de halógenos.
+
+       6.1.20 Las distancias mínimas entre partes desnudas energizadas dentro de un tablero serán
+              determinadas de acuerdo con la tabla Nº2.2. Se exceptúan de esta exigencia a las distancias
+              entre contactos de dispositivos de protección y de maniobra las cuales deberán cumplir con
+              las normas específicas respectivas.
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 9 | 18
+                       Tabla Nº2.2: Distancias entre partes energizadas desnudas dentro de un tablero
+                                                                      Distinta polaridad
+                             Tensiones de      Distinta polaridad                            Partes energizadas
+                                                                      montada sobre la
+                               servicio         tendido al aire                             con respecto a tierra
+                                                                      misma superficie
+                                   [V]
+                                                                                [mm]
+                                   0 a 200                15                      20                      15
+                                  201 a 400               20                      35                      15
+                                 401 a 1000               30                      50                      30
+
+       6.1.21 Los tableros deberán construirse con un índice de protección (grado IP) adecuado al medio
+              ambiente y a las condiciones de instalación considerando lo siguiente:
+
+                  6.1.21.1    No se aceptará la construcción de tableros de tipo abierto.
+
+                  6.1.21.2    Se deberá considerar un grado IP 41, como mínimo, para tableros en interior.
+
+                  6.1.21.3    Se deberá considerar un grado IP 44, como mínimo, para tableros instalados en
+                              exterior bajo techo y si no se encuentra bajo esta condición, debe ser de grado IP
+                              54 mínimo.
+
+                  6.1.21.4    En recintos considerados como húmedos o mojados, las cajas, gabinetes y
+                              armarios deberán estar instalados y/o equipados de modo que se evite que la
+                              humedad y/o el agua entren al tablero. Se deberán separar como mínimo 6.5
+                              milímetros de paredes u otra superficie de soporte.
+
+                  6.1.21.5    Los gabinetes o cajas de tableros instalados en lugares mojados deberán tener un
+                              grado de protección IP X4 mínimo.
+
+                  6.1.21.6    El acoplamiento de canalizaciones o ingreso de conductores a tableros, se deberá
+                              realizar de forma de mantener el grado IP de la envolvente y el conjunto. Cuando
+                              los tableros estén instalados al exterior y no estén bajo techo, todas sus
+                              canalizaciones y conductores ingresen por la parte inferior, conservando su índice
+                              de protección IP.
+
+                  6.1.21.7    En condiciones de ambiente salino y/o con posibilidad de inundación, se deberán
+                              agregar las protecciones correspondientes, en conformidad a lo dispuesto en el
+                              artículo 2 del DS N°08/2019, del Ministerio de Energía.
+
+       6.1.22 La altura mínima de montaje de los dispositivos de comando o accionamiento colocados en
+              un tablero será de 0,45 m y la altura máxima será de 2,0 m, ambas distancias medidas
+              respecto del nivel de piso terminado hasta la base inferior de cada dispositivo. Se exceptúa
+              de este punto los centros de control de motores, los armarios, los tableros de alumbrado
+              público montados en postes de distribución y los tableros para recarga de vehículos
+              eléctricos ubicados en bienes nacionales de uso público.
+
+       6.1.23 Todos los elementos internos que soportan equipos eléctricos deberán estar en condiciones
+              de resistir los esfuerzos electrodinámicos producidos por las corrientes de falla del sistema.
+
+       6.1.24 Las dimensiones de cajas, gabinetes y armarios deberán tener un espacio suficiente para el
+              alojamiento de terminales y curvaturas de los cables.
+
+6.2     Material eléctrico
+
+       6.2.1      Los conductores de alimentación que lleguen a un tablero deberán hacerlo a los dispositivos
+                  de comando o protección, o en su defecto, a barras de distribución.
+
+       6.2.2      El cableado interno del tablero se deberá dimensionar de acuerdo con las tablas de
+                  capacidad de transporte de corriente, indicadas en el Pliego Técnico Normativo RIC N°04,
+                  utilizando como equivalente el método de instalación A1 indicado en la letra e) de las notas
+                  incluidas al final de la tabla N°4.4 de dicho pliego. Cada conductor deberá quedar protegido
+                  a la sobrecarga y al cortocircuito.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                    P á g i n a 10 | 18
+       6.2.3      Toda barra de distribución desnuda deberá estar protegida mediante una barrera o material
+                  que impida el contacto directo con la superficie de las barras, en ningún caso se considerará
+                  la cubierta cubre equipo como un único elemento de protección. El elemento que cubra las
+                  barras desnudas debe tener el símbolo de riesgo eléctrico indicado en el anexo 2.2 y deberán
+                  contar con una identificación según su uso (normal, emergencia, especial de uso fotovoltaico,
+                  etc.)
+
+       6.2.4      No se aceptará el cableado de un tablero con conexiones hechas de dispositivo a dispositivo,
+                  con la salvedad de:
+
+                  6.2.4.1     La conexión entre una protección termomagnética y un protector diferencial; si de
+                              la protección termomagnética dependiera más de una protección diferencial, se
+                              deberán utilizar barras de distribución o conexiones prefabricadas.
+
+                  6.2.4.2     La conexión desde un protector diferencial a más de una protección
+                              termomagnética, se deberá realizar a través de una barra de distribución o
+                              conexiones prefabricadas.
+
+                  6.2.4.3     Las conexiones prefabricadas (peines) siempre deberán utilizar el 100% de sus
+                              accesorios de fábrica.
+
+       6.2.5      En la instalación de peines, se debe considerar lo siguiente:
+
+                  6.2.5.1     Que el peine y todos sus accesorios deberán quedar protegidos contra la sobre
+                              carga y el cortocircuito mediante protección adecuada.
+
+                  6.2.5.2     Que la mantención y/o cambio de una o más protecciones implica la
+                              desenergización de todos los circuitos asociados al peine.
+
+       6.2.6      Toda protección diferencial deberá estar protegida a la sobrecarga y al cortocircuito mediante
+                  una protección termomagnética. Para esto la corriente nominal de la protección diferencial
+                  deberá ser igual o mayor a la corriente nominal de la protección termomagnética instalada
+                  aguas arriba o se aceptará también, que la suma de las corrientes nominales de las
+                  protecciones termomagnéticas aguas abajo que dependan del diferencial, no sean mayor a
+                  la capacidad nominal de este.
+
+       6.2.7      Las barras de distribución se deberán montar rígidamente soportadas en las cajas, gabinetes
+                  o armarios; estos soportes deberán ser aislantes.
+
+       6.2.8      Para los tableros de más de 500 A, la cantidad y dimensiones de los soportes de barras se
+                  fijarán de acuerdo con el cálculo de esfuerzos dinámicos que se originen en la más alta
+                  corriente de cortocircuito estimada para el tablero y teniendo en consideración la presencia
+                  de armónicas de corriente o tensión que puedan originar resonancias mecánicas de las
+                  barras. Este cálculo deberá ser incorporado en la memoria explicativa, según lo establecido
+                  en el punto 6.2 del Pliego Técnico Normativo RIC N°18.
+
+       6.2.9      El montaje de las barras deberá realizarse en las siguientes secuencias de izquierda a
+                  derecha; de arriba hacia abajo; de adelante hacia atrás (azul, negro, rojo, R-S-T). Para barras
+                  de distribución hasta 160 A se aceptará como marca el color del cable.
+
+       6.2.10 La capacidad de transporte de corriente de las barras de distribución de un tablero se fijará
+              de acuerdo con la tabla N°2.3.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                   P á g i n a 11 | 18
+          Tabla N°2.3: Capacidad de corriente para barras de cobre de sección rectangular
+                                   Corriente permanente en Amperes
+                           Barras pintadas (*)                      Barras desnudas (*)
+  Dimensiones               Número de barras                         Número de barras
+  de las barras
+                                                50 mm (**)                              50 mm (**)
+      [mm2]
+                           I          II       III     II     II       I         II         III        II        II
+        12x2             125          225                             110        200
+        15x2             155          270                             140        240
+        15x3             185          330                             170        300
+        20x2             205          350                             185        315
+        20x3             245          425                             220        380
+        20x5             325          560                             295        500
+        25x3             300          520                             270        460
+        25x5             395          670                             350        600
+        30x3             355          610                             315        540
+        30x5             450          780                             400        700
+       30x10             676         1200                             573       1060
+        40x3             460          790                             425        710
+        40x5             600         1.000                            520        900
+       40x10             850         1.500     2.060     2.800        760       1.350       1.850          2.500
+        50x5             720         1.220     1.750     2.300        630       1.100       1.650          2.100
+       50x10            1.030        1.800     2.450     3.330        920       1.600       2.250          3.000
+        60x5             850         1.430     1.950     2.650        760       1.250       1.760          2.400
+       60x10            1.200        2.100     2.800     3.700       1.060      1.900       2.600          3.500
+        80x5            1.070        1.900     2.500     3.200        870       1.700       2.300          3.000
+       80x10            1.560        2.500     3.300     4.500       1.380      2.300       3.100          4.200
+       100x5            1.350        2.300     3.000     3.800       1.200      2.050       2.850          3.500
+       100x10           1.880        3.100     4.000     5.400       1.700      2.800       3.650          5.000
+       120x10           2.250        3.500     4.500     6.100       2.000      3.100       4.100          5.100
+       160x10           2.800        4.400     5.800     7.800       2.500      3.900       5.300          7.300
+       200x10           3.350        5.300     6.900     9.400       3.000      4.750       6.350          8.800
+(*) La separación entre barras de distintas fases deberá cumplir con las condiciones de la tabla 2.3 y la separación
+      entre barras que forman un par correspondiente a una fase será a lo menos igual al espesor de las barras que
+      forman el par.
+(**) Medida mínima para la luz entre pares de barras. Se recomienda utilizar preferentemente barras planas de bordes
+      redondeados
+
+       6.2.11 Desde un dispositivo de protección, no se podrán conectar conductores que sobrepasen la
+              sección máxima definida por el fabricante.
+
+       6.2.12 Todo el cableado interno de los tableros, que corresponda a la alimentación de los consumos
+              externos, se deberá hacer llegar a regletas de conexiones de modo tal que los conductores
+              provenientes de estos consumos se conecten a estas regletas y no directamente a los
+              terminales de los dispositivos de protección o comando. Se exceptúa los tableros menores
+              a 8 circuitos.
+
+       6.2.13 Todos los tableros cuya capacidad sea igual o superior a 100 A deberán llevar instrumentos
+              de medida que indiquen la tensión y corriente sobre cada fase.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                     P á g i n a 12 | 18
+       6.2.14 Todos los tableros deberán llevar un indicador visual o luces piloto que indique presencia de
+              energía, conectado directamente de la entrada del alimentador o sub-alimentador sobre cada
+              fase. Esta exigencia también rige para tableros que contengan alimentación de emergencia,
+              las que deberán diferenciar la fuente que provee la energía. Se exceptuará tableros
+              domiciliarios hasta 3 circuitos.
+
+       6.2.15 Los dispositivos de control, indicador visual o luces piloto, instrumentos de medida u otros
+              similares montados en un tablero y que necesiten de energía eléctrica para su
+              funcionamiento, deberán ser alimentados desde circuitos independientes cuya protección
+              podrá ser como máximo de 10 A y de la capacidad de ruptura adecuada.
+
+6.3     Orden de conexionado
+
+       6.3.1      Los conductores del lado de la alimentación llegarán siempre al dispositivo de maniobra y
+                  de allí al dispositivo de protección, en caso de que éstos constituyan elementos separados.
+
+       6.3.2      En tableros, para los seccionadores o interruptores termomagnéticos montados
+                  verticalmente, los conductores de alimentación deberán llegar siempre a los contactos fijos
+                  del disyuntor de modo que, al operar el disyuntor por falla, por accionamiento manual o
+                  remoto, los contactos inferiores queden desenergizados. Si por alguna razón, técnicamente
+                  justificada, no fuese posible cumplir esta disposición, se deberá advertir a los usuarios y
+                  operarios de esta condición mediante un letrero impreso en forma indeleble, sobre una placa
+                  de acrílico de fondo rojo y letras blancas, colocado bajo cada seccionador o interruptor
+                  termomagnético que presenta esta conexión.
+
+       6.3.3      En tableros que se construyan con seccionadores o interruptores termomagnéticos
+                  montados horizontalmente, la conexión de éstos se hará directamente contra las barras, las
+                  que se dispondrán en posición vertical. Los seccionadores o interruptores termomagnéticos
+                  se instalarán de modo que su palanquilla de accionamiento se mueva acercándose a las
+                  barras, al energizar al alimentador o circuito dependiente.
+
+       6.3.4      En los tableros cuyas protecciones sean fusibles tipo D los conductores del lado de la
+                  alimentación llegarán siempre al contacto central de la base.
+
+       6.3.5      En tableros en que se usen fusibles como limitadores de corriente de cortocircuito, en serie
+                  con disyuntores, los conductores de la alimentación llegarán primero a los fusibles.
+
+       6.3.6      Todos los tableros cuya capacidad sea igual o inferior a 100 A y que usen fusibles, éstos
+                  deberán contar con portafusibles de forma que ambos tengan una clasificación de tensión
+                  igual o superior que la tensión máxima del sistema.
+
+
+6.4     Conexión a tierra
+
+       6.4.1      Todo tablero deberá contar con la conexión a un sistema de puesta a tierra adecuado, que
+                  cumpla con lo exigido en el Pliego Técnico Normativo RIC N°06.
+
+       6.4.2      Si la caja, gabinete o armario que contiene a un tablero es metálico, deberá protegerse contra
+                  tensiones peligrosas.
+
+       6.4.3      Las conexiones a tierra de un tablero deberán asegurar una continuidad eléctrica entre éste
+                  y el conductor de protección, cumpliendo con lo dispuesto en el Pliego Técnico Normativo
+                  RIC N°06.
+
+6.5     Disposiciones aplicables a tableros generales
+
+       6.5.1      Se deberá colocar un tablero general en toda instalación en que exista más de un tablero de
+                  distribución.
+
+       6.5.2      También se deberá colocar un tablero general en aquellas instalaciones en que, existiendo
+                  un único tablero de distribución, este último esté separado más de 30 m del equipo de medida
+                  del empalme.
+
+       6.5.3      Todo tablero general del cual dependa más de un alimentador deberá llevar un interruptor o
+                  disyuntor general que corte todos los conductores activos, incluyendo el neutro (corte
+                  omnipolar), que permita operar sobre toda la instalación en forma simultánea.
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 13 | 18
+       6.5.4      Los tableros generales auxiliares se colocarán en aquellas instalaciones en que se necesite
+                  derivar subalimentadores desde un alimentador, para energizar distintos tableros de
+                  distribución en forma individual o en grupo.
+
+       6.5.5      En un tablero general no podrán colocarse dispositivos de operación o protección para
+                  alimentadores de distintas tensiones.
+
+6.6     Disposiciones aplicables a tableros de distribución
+
+       6.6.1      En un tablero de distribución no se permitirá instalar más de 25 circuitos, por cada protección
+                  general según la clasificación del punto 4.24.1 del presente pliego técnico.
+
+       6.6.2      Los tableros de distribución en una instalación deberán llevar un interruptor o disyuntor
+                  general que corte todos los conductores activos, incluyendo el neutro (corte omnipolar), que
+                  permita operar sobre toda la instalación en forma simultánea. Se exceptúan de esta
+                  disposición los tableros domiciliarios que contengan hasta 3 circuitos.
+
+       6.6.3      En un tablero de distribución en que se alimentan circuitos de distintos servicios, tales como
+                  fuerza, alumbrado, climatización u otros, las protecciones se deberán agrupar
+                  ordenadamente ocupando distintas secciones del tablero. Se colocarán protecciones
+                  generales de corte omnipolar correspondientes a cada servicio, independientemente de lo
+                  estipulado en el punto 6.6.2. Se exceptúan de esta disposición los servicios de menos de 4
+                  circuitos.
+
+       6.6.4      Todos los tableros de distribución ubicados en aeropuertos, grandes hoteles de más de 300
+                  habitaciones, locales de espectáculos con capacidad para más de 1.000 espectadores,
+                  centros comerciales de más de 2.000 m2 de superficie, edificios de oficinas de gran altura
+                  según NFPA 101 y en instalaciones en ambientes explosivos, deberán implementar una de
+                  las siguientes medidas de seguridad contra incendio:
+
+                 6.6.4.1      Todos los tableros de distribución deberán contar con un interruptor o disyuntor
+                              general que corte todos los conductores activos, incluyendo el neutro (corte
+                              omnipolar) y una protección diferencial general con una sensibilidad de 300 mA.
+                              Este diferencial no reemplaza la exigencia de utilizar la protección diferencial
+                              exigida para cada uno de los circuitos.
+                 6.6.4.2      Todos los circuitos de los tableros de distribución deberán quedar protegidos por
+                              un dispositivo de detección de falla de arco eléctrico, en conformidad de la norma
+                              IEC 62606
+6.7     Disposiciones aplicables a tableros móviles, de transferencia y de control
+
+       6.7.1      Todo tablero móvil deberá contar con la señalética de operación y un pulsador exterior con
+                  enclavamiento, dispuesto de manera visible y señalada en la tapa del tablero, para una
+                  desconexión de emergencia.
+
+       6.7.2      Estos tableros deberán ser alimentados por cordones flexibles, de 5 o 3 conductores
+                  dependiendo si es trifásico o monofásico, respectivamente, tipo H07RN-F o equivalente, que
+                  terminen dentro del tablero afianzados mecánicamente. Este alimentador deberá estar
+                  conectado a la tierra de protección de la fuente y en su otro extremo a todas las partes
+                  metálicas del tablero.
+
+       6.7.3      Los tableros móviles deberán ser de IP 56 e IK 07 como mínimo y deberán cumplir con el
+                  anexo N°4.1 del Pliego Técnico Normativo RIC N°04.
+
+       6.7.4      Se podrán usar tableros de transferencia manual o automáticas según el requerimiento de
+                  la instalación. Los dispositivos de maniobra que se instalen en un tablero de transferencia
+                  deberán contar con operación automática y manual, fabricados en conformidad con lo
+                  definido en las normas IEC 61439-1 y IEC 61439-2 según corresponda.
+
+       6.7.5      En edificios de más de 5 pisos de altura que cuente con sistema de emergencia de respaldo
+                  con transferencia automática y/o de un sistema de autogeneración, se deberá implementar
+                  un sistema de desconexión mediante una botonera ubicada en el acceso principal del recinto
+                  o edificio, la cual deberá desconectar todas las fuentes de alimentación de suministro de
+                  energía de la instalación y además deberá cumplir con lo indicado en el punto 6.3 del Pliego
+                  Técnico Normativo RIC N°08.
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                   P á g i n a 14 | 18
+6.8     Centros de distribución de cargas
+
+       6.8.1      Los centros de distribución de cargas deberán cumplir con lo definido en las normas IEC
+                  61439-1, IEC 61439-2 y IEC 61439-5, según el tipo de aplicación.
+
+6.9     Centros de Control de Motores
+
+       6.9.1      Los centros de control de motores (CCM) son equipos para uso interior que deben ser
+                  fabricados en conformidad a las normas IEC 61439-1 y 61439-2 y para la resistencia a las
+                  fallas de arco con la norma IEC TR 61641.
+
+       6.9.2      Los dispositivos instalados en las gavetas de los centros de control de motores deberán
+                  contar con un sistema mecánico de operación exterior.
+
+       6.9.3      Los CCM podrán contar con un sistema de barras horizontales y verticales.
+
+       6.9.4      Cada partida de motor estará dispuesta en una gaveta metálica independiente.
+
+       6.9.5      Las gavetas podrán ser fijas, enchufables o extraíbles.
+
+6.10 Verificaciones de diseño y de rutina
+
+       6.10.1 Las verificaciones de un tablero eléctrico son las pruebas realizadas por el fabricante y están
+              destinadas a verificar el cumplimiento del diseño de un tablero en conformidad con los
+              estándares establecidos en este reglamento.
+
+       6.10.2 Las verificaciones de diseño y pruebas de rutina para tablero, conjuntos de tableros o
+              tableros prefabricados, de más de 100 A e inferiores a 1500 A, deberán realizarse en
+              conformidad al anexo 2.3 de este pliego técnico.
+
+       6.10.3 Las verificaciones de diseño y pruebas de rutina para tablero, conjuntos de tableros o
+              tableros prefabricados, de 1500 A o más, deberán realizarse en conformidad a lo definido en
+              las normas IEC 61439-1, IEC 61439-2 y IEC 61439-5, según corresponda.
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                               P á g i n a 15 | 18
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad   P á g i n a 16 | 18
+                                                    ANEXO 2.2
+                                           SÍMBOLO DE RIESGO ELÉCTRICO
+
+
+
+
+      El símbolo de riesgo eléctrico en señalización de seguridad, se deberán utilizar las siguientes
+   dimensiones, adoptadas de la IEC 60417: Se podrán aceptar medidas con tolerancias de ± 10% de los
+                                           valores señalados.
+
+                                 h         a       b         c        d          e
+                                 30       1,2     7,5      15,3        6        4,8
+                                 40       1,6      10       20         8        6,4
+                                 50        2     12,5      25,5       10         8
+                                 64       2,5      16       33        13        10
+                                 80        3       20       41        16       12,8
+                                100        4       25       51        20        16
+                                125        5       31       64        25        20
+                                160        6       40       82        32        26
+                                200        8       50      102        40        32
+                         Tabla Nº 6.1. Dimensiones del símbolo de riesgo eléctrico en mm.
+
+
+
+
+                                          Figura Nº 1. Símbolo de riesgo eléctrico
+
+
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                P á g i n a 17 | 18
+                                                     ANEXO 2.3
+                 VERIFICACIONES DE DISEÑO Y PRUEBAS DE RUTINA PARA TABLERO
+
+                TABLEROS > Pruebas, Verificaciones y Documentación
+  1.0                 REQUISITOS GENERALES                                       Descripción
+  1.1 Conformidad según los planos                          *cantidad y tipo de elementos
+  1.2 Verificación de equipos                               *rango (corriente, cc, aislación sensibilidad)
+  1.3 Conformidad de equipos especificados                  *comprobar que cumple con EETT (marca formato)
+                                                            *energizar y verificar continuidad hasta el último
+        Funcionamiento eléctrico (potencia)
+  1.4                                                       punto
+  1.5 Funcionamiento eléctrico (comando)                    *energizar y probar funcionamiento de control
+  1.6 Verificación de aparatos de medida                    *energizar y verificar tensión de llegada
+                                                            *Diseño de acuerdo a requerimientos de
+        Certificado de fabricante de envolvente             especificación técnica IP, IK, grado de aislación y
+  1.7                                                       compartimentación
+  1.8 Código de colores                                     Código de colores en conformidad al pliego N°4
+      Bornes para conductores externos y/o barras de
+                                                            Inspección visual
+ 1.9 llegada o salida
+ 1.10 Presencia de placa de datos (Rotulado)                Inspección visual
+ 1.11 Plano unilineal del tablero                           * en el tablero
+      Presencia de documentación (Mínimo: Planos
+      construcción, esquema eléctrico y control, listado
+                                                            *entregar según convenido con mandante
+      de circuitos, listado de materiales, certificado de
+ 1.12 calidad)
+                                                            *cuando amerite, según peso, tamaño, transporte y
+        Recomendaciones de izaje y/o transporte
+ 1.13                                                       disposición final.
+                 REQUISITOS PARA CONTROLAR
+                                                                                 Descripción
+  2.0                 CALENTAMIENTO
+                                                            NOTA: Se requiere normalizar tabla de torque en el
+        Verificación de torques de apriete
+  2.1                                                       reglamento
+      Verificación del calibre del cableado conforme a
+                                                            * límite de corriente por calibre
+  2.2 diseño
+      Sistema de ventilación según especificaciones y       *verificación de condiciones de diseño del conjunto
+  2.3 uso de tablero                                        (caudal, materialidad)
+ 2.4    Verificación de juegos de barra                     dimensión, materialidad y tratamiento superficial
+  3.0                 PRUEBAS DIELÉCTRICAS                                       Descripción
+                                                            *una vez realizado el montaje, se debe verificar
+        Test dieléctrico de tensión (fábrica)
+  3.1                                                       nuevamente
+  3.2 Verificación de distancias dieléctricas               *entre: partes conductivas, fases, fase-tierra.
+  4.0            VERIFICACIÓN DE AISLAMIENTO                                     Descripción
+                                                            *todas las partes metálicas están unidas por un
+        Verificación de la conexión efectiva de masas
+  4.1                                                       conductor a la tierra
+  4.2 Verificación con testar de continuidad.               *verificación punto a punto
+      Resistencia de aislación no inferior 500V. Valor
+                                                            * según pliego 19.
+  4.3 mínimo medido
+  5.0                 DESEMPEÑO MECÁNICO                                         Descripción
+      Verificación de la conservación del grado de
+                                                            * verificar sellos de equipos incorporados
+  5.1 protección IP
+  5.2 Verificación del funcionamiento mecánico
+  6.0 EFICACIA DE POTENCIA                                  Descripción
+  6.1 Test de dispositivos diferenciales
+
+
+Pliego Técnico Normativo RIC N° 02
+SEC - División de Ingeniería de Electricidad                                                       P á g i n a 18 | 18
+

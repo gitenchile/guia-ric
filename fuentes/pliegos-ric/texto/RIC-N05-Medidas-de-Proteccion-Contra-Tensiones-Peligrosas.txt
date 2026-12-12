@@ -1,0 +1,967 @@
+DIVISIÓN DE INGENIERÍA DE ELECTRICIDAD
+
+PLIEGO TÉCNICO NORMATIVO                               : RIC N°05.
+
+MATERIA                                                : MEDIDAS DE PROTECCIÓN CONTRA TENSIONES
+                                                         PELIGROSAS Y DESCARGAS ELÉCTRICAS.
+
+FUENTE LEGAL                                           : DECRETO CON FUERZA DE LEY N°4/20.018, DE
+                                                         2006, DEL MINISTERIO DE ECONOMÍA, FOMENTO
+                                                         Y CONSTRUCCIÓN, LEY GENERAL DE SERVICIOS
+                                                         ELÉCTRICOS.
+
+FUENTE REGLAMENTARIA                                   : DECRETO N°8, DE 2019, DEL MINISTERIO DE
+                                                         ENERGÍA, REGLAMENTO DE SEGURIDAD DE LAS
+                                                         INSTALACIONES DE CONSUMO DE ENERGÍA
+                                                         ELÉCTRICA.
+
+DICTADO POR                                            : RESOLUCIÓN EXENTA Nº 33.877, DE FECHA
+                                                         30/12/2020, DE LA SUPERINTENDENCIA DE
+                                                         ELECTRICIDAD Y COMBUSTIBLES.
+
+
+1         Objetivo
+
+          El objetivo del presente pliego técnico es establecer las medidas de protección contra tensiones
+          peligrosas y descargas eléctricas que se deben considerar en la ejecución y en el uso de las
+          instalaciones de consumo de energía eléctrica del país.
+
+2         Alcance y campo de aplicación
+
+          Este pliego técnico aplica a todas las instalaciones de consumo de energía eléctrica.
+
+
+3         Referencias normativas
+
+          Las normas técnicas a las que se hace referencia a continuación son parte integrante del presente
+          pliego técnico y solo deben ser aplicadas en los puntos en los cuales son citadas.
+
+                                                        Efectos de la corriente sobre el hombre y los animales
+    3.1       UNE-IEC/TS 60479-1               2007
+                                                        domésticos. Parte 1: Aspectos generales.
+
+                                                        Instalaciones eléctricas de baja tensión. Parte 4-41:
+    3.2       UNE-HD 60364-4-41                2010
+                                                        Protección para garantizar la seguridad. Protección
+                                                        contra los choques eléctricos.
+
+          Nota: Para la aplicación de este pliego técnico se podrán utilizar, en reemplazo de las normas UNE,
+          las normas IEC equivalentes.
+
+
+4         Terminología
+
+4.1        Accesible
+
+           4.1.1     Aplicado a canalizaciones: Son aquellas canalizaciones que pueden ser inspeccionadas,
+                     sometidas a mantenimiento o modificadas, sin afectar la estructura de la construcción o sus
+                     terminaciones.
+
+           4.1.2     Aplicado a equipos: Son aquellos equipos que no están protegidos mediante puertas
+                     cerradas con llave, barreras fijas u otros medios similares.
+
+
+4.2        Aislación: Conjunto de elementos utilizados en la ejecución de una instalación o construcción de un
+           aparato o equipo y cuya finalidad es evitar el contacto con o entre partes activas.
+
+4.3        Aislamiento: Magnitud numérica que caracteriza la aislación de un material, equipo o instalación.
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                P á g i n a 1 | 19
+4.4     Artefacto: Elemento fijo o portátil, parte de una instalación, que consume energía eléctrica.
+
+4.5     Circuito: Conjunto de artefactos y aparatos alimentados por una línea común de distribución, la cual
+        es protegida por un único dispositivo de protección.
+
+4.6     Falla: Unión entre dos puntos a potencial diferente o ausencia temporal o permanente de la energía
+        al interior o exterior de una instalación, que provoca una condición anormal de funcionamiento de
+        ella, de alguno de sus circuitos o de parte de éstos.
+
+4.7     Falla a masa: Es la unión accidental que se produce entre un conductor activo y la cubierta o bastidor
+        metálico de un aparato, artefacto o equipo eléctrico.
+
+4.8     Masa: Parte conductora de un equipo eléctrico, normalmente aislada respecto de los conductores
+        activos, que en ciertos circuitos puede ser utilizada como conductor de retorno y que en condiciones
+        de falla puede quedar energizada y presentar un potencial respecto del suelo.
+
+4.9     Protector diferencial: Dispositivo de protección destinado a desenergizar una instalación, circuito
+        o artefacto cuando existe una falla a masa; opera cuando la suma fasorial de las corrientes a través
+        de los conductores de alimentación es superior a un valor preestablecido.
+
+4.10 Sensibilidad: Valor de corriente diferencial que hace operar a un protector diferencial. Se entenderá
+     por corriente diferencial a la suma fasorial de los valores instantáneos de las corrientes que circulan
+     a través de todos los conductores del circuito principal del protector.
+
+4.11 Tensión de paso: Diferencia de potencial que experimenta una persona con una separación de un
+     metro entre sus pies, sin tocar ningún objeto conectado a tierra.
+
+4.12 Tensión de contacto o transferida: Diferencia de potencial entre el aumento de potencial de tierra
+     y el potencial de superficie en el punto en que una persona está de pie, mientras que al mismo tiempo
+     tiene una mano o parte de su cuerpo en contacto con una estructura conectada a tierra.
+
+
+5     Exigencias generales
+
+5.1     Toda instalación de consumo de electricidad a la que se le aplique este pliego, excepto donde se
+        indique expresamente lo contrario, tiene que disponer de un sistema de puesta a tierra de acuerdo
+        a lo establecido en el Pliego Técnico Normativo RIC N°06, para evitar que las personas en contacto
+        con la misma, tanto en el interior como en el exterior, queden sometidas a tensiones de paso, de
+        contacto o transferidas, que superen los umbrales que soporta el ser humano.
+
+5.2     Al operar un sistema o circuito eléctrico el operador o usuario corre el riesgo de quedar sometido a
+        tensiones peligrosas por contacto directo o por contacto indirecto.
+
+        5.2.1     Se entenderá que queda sometido a una tensión por contacto directo, cuando toca con
+                  alguna parte de su cuerpo una parte del circuito o sistema eléctrico, que en condiciones
+                  normales está energizada.
+
+        5.2.2     Se entenderá que queda sometido a una tensión por contacto indirecto, cuando alguna parte
+                  de su cuerpo toca una parte metálica de un equipo eléctrico, la que en condiciones normales
+                  está desenergizada, pero que en condiciones de falla se energiza.
+
+5.3     La instalación eléctrica debe estar dispuesta de forma que se minimice cualquier riesgo de peligro
+        de contacto directo o indirecto para las personas y los animales domésticos, y de la ignición de
+        materias inflamables debido a las temperaturas elevadas o a los arcos eléctricos. Además, en
+        servicio normal, las personas y los animales no deben incurrir en ningún riesgo de quemaduras.
+
+5.4     Las personas, los animales domésticos y las cosas deben estar protegidos contra los daños debido
+        a las temperaturas excesivas o a los esfuerzos electromecánicos causados por las sobrecorrientes
+        que pudieran producirse en los conductores activos. La protección puede estar garantizada por la
+        limitación de la sobrecorriente a un valor inocuo y/o a una duración de tiempo seguro.
+
+5.5     Se protegerá al operador o usuario de una instalación o equipo eléctrico contra los contactos
+        directos, utilizando alguna de las medidas indicadas en la sección 7 del presente pliego o mediante
+        la combinación de ellas.
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                             P á g i n a 2 | 19
+5.6     Se protegerá al operador o usuario de una instalación o equipo eléctrico contra los contactos
+        indirectos, limitando al mínimo el tiempo de la falla, haciendo que el valor de la tensión con respecto
+        a tierra que se alcance en la parte fallada sea igual o inferior a los valores de seguridad definidos en
+        el punto 5.8 de este pliego, o bien, haciendo que la corriente que pueda circular a través del cuerpo
+        del operador, en caso de falla, no exceda de un cierto valor de seguridad predeterminado. El
+        cumplimiento de estas condiciones se logrará aplicando alguna de las medidas contenidas en la
+        sección 8 del presente pliego.
+
+5.7     El valor de resistencia del cuerpo humano se considera igual a 2.000 Ohm, pero para los efectos de
+        aplicación de este pliego, la resistencia del cuerpo humano será según los valores definidos en la
+        norma UNE-IEC/TS 60479-1.
+
+        El valor de la resistencia del cuerpo humano debe considerarse sólo como un valor referencial,
+        utilizable exclusivamente en el ámbito de este pliego y restringido a alguno de sus aspectos
+        específicos.
+
+5.8     Para los efectos de aplicación de este pliego, se considerarán como máximos valores de tensión de
+        seguridad a los cuales puede quedar sometido el cuerpo humano sin ningún riesgo, 50 V en corriente
+        alterna y 120 V en corriente continua en lugares secos y 24 V en corriente alterna y 60 V en corriente
+        continua en lugares húmedos o mojados en general y en salas de operaciones quirúrgicas en
+        particular.
+
+5.9     Se considerará piso aislante a aquel que tenga una resistencia superior a 50.000 Ohm, en
+        instalaciones que operen a una tensión de servicio de 380/220 V y a una frecuencia de 50 Hz.
+        Para establecer la calidad de aislante de un piso se efectuará una medida de resistencia de
+        aislamiento utilizando alguno de los métodos de medida indicados en el anexo 19.1 del Pliego
+        Técnico Normativo RIC N°19.
+
+
+6     Esquemas de conexión a tierra
+
+6.1     Para la determinación de las características de las medidas de protección contra contacto directo o
+        por contacto indirecto, así como de las especificaciones de los equipos encargados de tales
+        funciones, será necesario analizar el esquema de distribución empleado.
+
+6.2     Los esquemas de distribución se establecen en función de las conexiones a tierra de la red de
+        distribución o de la alimentación, por un lado, y de las masas de la instalación receptora, por el otro.
+
+6.3     La denominación se realiza con un código de letras con el siguiente significado:
+
+        a)    Primera letra: Se refiere a la situación de la alimentación con respecto a tierra.
+
+              T = Conexión directa de un punto de la alimentación a tierra.
+              I = Aislamiento de todas las partes activas de la alimentación con respecto a tierra o
+                  conexión de un punto a tierra a través de una impedancia.
+
+        b)    Segunda letra: Se refiere a la situación de las masas de la instalación receptora con respecto a
+              tierra.
+
+              T = Masas conectadas directamente a tierra, independientemente de la eventual puesta a
+                  tierra de la alimentación.
+              N = Masas conectadas directamente al punto de la alimentación puesto a tierra (en corriente
+                  alterna, este punto es normalmente el punto neutro).
+
+        c)    Otras letras (eventuales): Se refieren a la situación relativa del conductor neutro y del conductor
+              de protección.
+
+              S = Las funciones de neutro y de protección, aseguradas por conductores separados.
+              C = Las funciones de neutro y de protección, combinadas en un solo conductor (conductor
+                  CPN).
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                P á g i n a 3 | 19
+6.4     Esquema TN – Neutralización.
+
+        6.4.1     Los esquemas TN tienen un punto de la alimentación, generalmente el neutro o
+                  compensador, conectado directamente a tierra y las masas de la instalación de consumo
+                  conectadas a dicho punto mediante conductores de protección. Se distinguen tres tipos de
+                  esquemas TN según la disposición relativa del conductor neutro y del conductor de
+                  protección.
+
+        6.4.2     En los esquemas TN cualquier corriente de falla franca fase-masa es una corriente de
+                  cortocircuito. El bucle de defecto está constituido exclusivamente por elementos conductores
+                  metálicos.
+
+        6.4.3     Esquema de distribución TN-S o neutralización: El conductor neutro y el de protección son
+                  distintos en todo el esquema. En el ámbito de aplicación de este esquema, la bajada del
+                  conductor que une la instalación con el electrodo de puesta a tierra deberá realizarse con
+                  conductores independientes para la tierra de protección y la tierra de servicio (neutro), la
+                  unión de ellos deberá realizarse en el electrodo y en el tablero principal de la instalación, en
+                  el caso de usar protección diferencial, este siempre deberá ir ubicado aguas abajo de esta
+                  unión. Ver figura 5.1
+
+
+
+
+                                                Figura 5.1 Esquema TN-S
+
+        6.4.4     Esquema TN-C. Las funciones de neutro y protección están combinadas en un solo
+                  conductor en todo el esquema. Este esquema solo se podrá utilizar en casos justificados
+                  técnicamente donde sea imposible aplicar el sistema TN-S. Ver figura 5.2
+
+
+
+
+                                               Figura 5.2 Esquema TN-C
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 4 | 19
+        6.4.5     Esquema TN-C-S. Las funciones de neutro y protección están combinadas en un solo
+                  conductor en una parte del esquema. Este esquema solo se podrá utilizar en casos
+                  justificados técnicamente donde sea imposible aplicar el sistema TN-S. Ver figura 5.3
+
+
+
+
+                                               Figura 5.3 Esquema TN-C-S
+
+6.5     Esquema TT
+
+        6.5.1     El esquema TT tiene un punto de alimentación, generalmente el neutro o compensador,
+                  conectado directamente a tierra. Las masas de la instalación de consumo están conectadas
+                  a una conexión de puesta a tierra separada de la conexión de puesta a tierra de la
+                  alimentación. Ver figura 5.4
+
+
+
+
+                                                 Figura 5.4 Esquema TT
+
+
+        6.5.2     En este esquema las corrientes de falla fase-masa o fase-tierra pueden tener valores
+                  inferiores a los de cortocircuito, pero pueden ser suficientes para provocar la aparición de
+                  tensiones peligrosas.
+
+        6.5.3     En general, el circuito de falla incluye resistencia de paso a tierra en alguna parte, lo que no
+                  excluye la posibilidad de conexiones eléctricas accidentales o no, entre la zona de la
+                  conexión de puesta a tierra de las masas de la instalación y la de alimentación.
+
+        6.5.4     Aunque ambas tomas de tierra no sean independientes, el esquema sigue siendo un
+                  esquema TT si no se cumplen todas las condiciones del esquema TN. Dicho de otra forma,
+                  no se tienen en cuenta las posibles conexiones entre ambas zonas de conexión de puesta a
+                  tierra para la determinación de las condiciones de protección.
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 5 | 19
+6.6     Esquema IT
+
+        6.6.1     En el esquema IT, la instalación debe estar aislada de tierra o conectada a tierra a través de
+                  una impedancia de valor suficientemente alto. Esta conexión se efectúa bien sea en el punto
+                  neutro de la instalación, si está montada en estrella, o en un punto neutro artificial. Cuando
+                  no exista ningún punto de neutro, un conductor de fase puede conectarse a tierra a través
+                  de una impedancia. Ver figura 5.5
+
+
+
+
+                                               Figura 5.5 Esquema IT
+
+        6.6.2     En este esquema la corriente resultante de una primera falla fase-masa o fase-tierra, tiene
+                  un valor lo suficientemente reducido como para no provocar la aparición de tensiones de
+                  contacto peligrosas.
+
+        6.6.3     La limitación del valor de la corriente resultante de una primera falla fase-masa o fase-tierra
+                  se obtiene bien por la ausencia de conexión a tierra en la alimentación, o bien por la inserción
+                  de una impedancia suficiente entre un punto de la alimentación (generalmente el neutro) y
+                  tierra. A este efecto puede resultar necesario limitar la extensión de la instalación para
+                  disminuir el efecto capacitivo de los cables con respecto a tierra.
+
+
+
+6.7     Aplicación de los tres tipos de esquemas.
+
+        6.7.1     La elección de uno de los tres tipos de esquemas debe hacerse en función de las
+                  características técnicas de cada instalación. Sin embargo, hay que tener en cuenta los
+                  siguientes principios.
+
+                 6.7.1.1      Las redes de distribución de energía eléctrica de baja tensión tienen un punto
+                              puesto directamente a tierra en conformidad con lo definido en el DS N°109/2017
+                              del Ministerio de Energía que aprueba reglamento de seguridad de las
+                              instalaciones eléctricas destinadas a la producción, transporte, prestación de
+                              servicios complementarios, sistemas de almacenamiento y distribución de energía
+                              eléctrica, o disposiciones que la reemplacen. Este punto es el punto neutro de la
+                              red. El esquema de las redes de distribución para instalaciones de consumo
+                              alimentadas directamente de una red de distribución pública de baja tensión es el
+                              esquema TT.
+                 6.7.1.2      En instalaciones de consumo, se deberá elegir cualquiera de los siguientes
+                              esquemas TN-S, TT e IT. Solamente en casos justificados técnicamente podrá
+                              utilizarse los esquemas TN-C o TN-C-S.
+                 6.7.1.3      No obstante, lo dispuesto en el punto 6.7.1.1 precedente, puede establecerse un
+                              esquema IT en parte o partes de una instalación alimentada directamente de una
+                              red de distribución pública mediante el uso de transformadores adecuados, en cuyo
+                              secundario y en la parte de la instalación afectada se establezcan las disposiciones
+                              que para tal esquema se citan en el punto 6.6 de este pliego.
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 6 | 19
+7     Medidas de protección contra contactos directos
+
+7.1     Esta metodología consiste en tomar las medidas citadas en los puntos 7.2 y 7.3 de este pliego,
+        destinadas a proteger a las personas contra los peligros que pueden derivarse de un contacto con
+        las partes activas de los materiales eléctricos que integran la instalación.
+
+7.2     Se considerará suficiente protección contra los contactos directos con partes energizadas que
+        funcionen a más 24 V en lugares húmedos y más de 50 V en lugares secos, la adopción de una o
+        más de las siguientes medidas:
+
+       a)     Colocando las partes energizadas fuera de la zona alcanzable por una persona.
+       b)     Colocando las partes activas en bóvedas, salas o recintos similares, accesibles únicamente a
+              personal calificado.
+       c)     Separando las partes energizadas mediante rejas, tabiques o disposiciones similares, de modo
+              que ninguna persona pueda entrar en contacto accidental con ellas y que sólo personal
+              calificado tenga acceso a la zona así delimitada.
+       d)     Recubriendo las partes energizadas con aislantes apropiados, capaces de conservar sus
+              propiedades a través del tiempo y que limiten las corrientes de fuga a valores no superiores a 1
+              mA.
+
+7.3     Los medios a utilizar como medidas de protección contra contactos directos son habitualmente:
+
+        a)    Protección por aislamiento de las partes activas.
+        b)    Protección por medio de barreras o envolventes.
+        c)    Protección por medio de obstáculos.
+        d)    Protección por puesta fuera de alcance por alejamiento.
+        e)    Protección complementaria por dispositivos de corriente diferencial residual (Protecciones
+              Diferenciales).
+
+7.4     Protección por aislamiento de las partes activas.
+
+        7.4.1     Las partes activas deberán estar recubiertas de un aislamiento que no pueda ser eliminado
+                  más que destruyéndolo.
+
+        7.4.2     Las pinturas, barnices, lacas y productos similares no se considera que constituyan un
+                  aislamiento suficiente en el marco de la protección contra los contactos directos.
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                              P á g i n a 7 | 19
+7.5     Protección por medio de barreras o envolventes.
+
+        7.5.1     Las partes activas deben estar situadas en el interior de las envolventes o detrás de barreras
+                  que posean, como mínimo, un grado de protección IP2X. Si se necesitan aberturas mayores
+                  para la reparación de piezas o para el buen funcionamiento de los equipos, se adoptarán
+                  medidas adicionales para impedir que las personas o animales domésticos toquen las partes
+                  activas. Además, se deberá señalizar, mediante una advertencia de peligro.
+
+        7.5.2     Las superficies superiores de las barreras o envolventes horizontales que son fácilmente
+                  accesibles deben responder como mínimo al grado de protección IP4X o IPXXD.
+
+        7.5.3     Las barreras o envolventes deben fijarse de manera segura y ser de una robustez y
+                  durabilidad suficientes para mantener los grados de protección exigidos, con una separación
+                  suficiente de las partes activas en las condiciones normales de servicio, teniendo en cuenta
+                  las influencias externas.
+
+        7.5.4     Cuando sea necesario suprimir las barreras, abrir las envolventes o quitar partes de éstas,
+                  esto solo debe ser posible:
+
+                  a)    Con la ayuda de una llave o de una herramienta.
+                  b)    Después de quitar la tensión de las partes activas protegidas por estas barreras o estas
+                        envolventes, no pudiendo ser restablecida la tensión hasta después de volver a colocar
+                        las barreras o las envolventes.
+                  c)    Si hay interpuesta una segunda barrera que posee como mínimo el grado de protección
+                        IP2X o IPXXB, que no pueda ser quitada más que con la ayuda de una llave o de una
+                        herramienta y que impida todo contacto con las partes activas.
+
+7.6     Protección por medio de obstáculos.
+
+        7.6.1     Esta medida no garantiza una protección completa y su aplicación se limita, a los recintos
+                  de servicio eléctrico solo accesibles al personal autorizado.
+
+        7.6.2     Los obstáculos están destinados a impedir los contactos fortuitos con las partes activas, pero
+                  no los contactos voluntarios por una tentativa deliberada de salvar el obstáculo.
+
+        7.6.3     Los obstáculos deben impedir:
+
+                  a)    Un acercamiento físico no intencionado a las partes activas.
+                  b)    Los contactos no intencionados con las partes activas en el caso de intervenciones en
+                        equipos bajo tensión durante el servicio.
+
+        7.6.4     Los obstáculos pueden ser desmontables sin la ayuda de una herramienta o de una llave;
+                  no obstante, deben estar fijados de manera que se impida todo desmontaje involuntario.
+
+7.7     Protección por puesta fuera de alcance por alejamiento.
+
+        7.7.1     Esta medida no garantiza una protección completa y es aplicable a los recintos de servicio
+                  eléctrico sólo accesibles al personal autorizado.
+
+        7.7.2     La puesta fuera de alcance por alejamiento está destinada solamente a impedir los contactos
+                  fortuitos con las partes activas.
+
+        7.7.3     Las partes accesibles simultáneamente, que se encuentran a tensiones diferentes no deben
+                  encontrarse dentro del volumen de accesibilidad.
+
+        7.7.4     El volumen de accesibilidad de las personas se define como el situado alrededor de los
+                  emplazamientos en los que pueden permanecer o circular personas, y cuyos límites no
+                  pueden ser alcanzados por una mano sin medios auxiliares, este volumen está limitado
+                  conforme a lo indicado en el anexo 5.1 de este pliego, entendiendo que la altura que limita
+                  el volumen es 2,5 m.
+
+        7.7.5     Cuando el espacio en el que permanecen y circulan normalmente personas está limitado por
+                  un obstáculo (por ejemplo, listón de protección, barandillas, panel enrejado) que presenta un
+                  grado de protección inferior al IP2X o IPXXB, el volumen de accesibilidad comienza a partir
+                  de este obstáculo.
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                P á g i n a 8 | 19
+        7.7.6     En los emplazamientos en que se manipulen normalmente objetos conductores de gran
+                  longitud o voluminosos, las distancias prescritas anteriormente deben aumentarse teniendo
+                  en cuenta las dimensiones de estos objetos.
+
+        7.7.7     En una puesta fuera de alcance por alejamiento deberán instalarse luces de emergencia
+                  autoenergizadas. Junto a la iluminación de emergencia serán exigibles paneles luminosos
+                  de señalización de advertencia de seguridad, y deberán cumplir con lo establecido en el
+                  Pliego Técnico Normativo RIC N°08.
+
+7.8     Protección complementaria por protectores diferenciales.
+
+        7.8.1     La utilización de los protectores diferenciales no constituye por sí mismo una medida de
+                  protección completa y requiere el empleo adicional de al menos una de las medidas de
+                  protección señaladas en las secciones 7.4 a 7.7 de este pliego.
+
+        7.8.2     El empleo de protectores diferenciales, cuyo valor de corriente diferencial asignada de
+                  funcionamiento (sensibilidad) sea inferior o igual a 30 mA, se reconoce como medida de
+                  protección complementaria en caso de fallo de otra medida de protección contra los
+                  contactos directos o en caso de imprudencia de los usuarios.
+
+        7.8.3     Cuando se prevea que las corrientes diferenciales puedan ser no senoidales (como por
+                  ejemplo en salas de radiología intervencionista, salas de computación y cargas no lineales),
+                  los protectores diferenciales utilizados serán de clase A que aseguran la desconexión para
+                  corrientes alternas senoidales, así como para corrientes continuas pulsantes. Asimismo, los
+                  protectores diferenciales serán de clase B en caso de que las cargas puedan no tener paso
+                  por cero, a fin y efecto de asegurar la desconexión en presencia de corrientes de falla en
+                  corriente continua (CC) o corriente alterna (CA).
+
+
+8     Medidas de protección contra contactos indirectos
+
+8.1     La primera medida contra los contactos indirectos es evitar que estos se produzcan, lo cual se logrará
+        manteniendo el aislamiento en los diversos puntos de la instalación en sus valores adecuados.
+
+8.2     Se considera que una instalación tiene un adecuado valor de resistencia de aislamiento sí,
+        ejecutadas las mediciones en la forma que se describe a continuación, se obtienen valores no
+        inferiores a los prescritos:
+
+        8.2.1     La resistencia de aislamiento de una instalación de baja tensión se medirá aplicando el
+                  ensayo definido en la sección 7.3 del Pliego Técnico Normativo RIC N°19.
+
+        8.2.2     El valor mínimo de resistencia de aislamiento será según lo indicado en la tabla N°19.1 del
+                  Pliego Técnico Normativo RIC N°19, si la extensión de la instalación no excede de 100 m.
+                  Las instalaciones de extensión superior a 100 m, se separarán en tramos no superiores a
+                  dicho valor, cada uno de los cuales deberá cumplir con el valor de resistencia de aislamiento
+                  prescrito.
+
+8.3     Asumiendo que aún en una instalación en condiciones óptimas, ante una situación de falla, una parte
+        metálica del equipo puede quedar energizada, y además de la verificación y cumplimiento de lo
+        prescrito en el punto 8.2 de este pliego, se deberán tomar medidas complementarias para protección
+        contra tensiones de contacto peligrosas. Estas medidas se clasificarán en dos grupos: los sistemas
+        de protección clase A (véase punto 8.4) y los sistemas de protección clase B (véase punto 8.5).
+
+8.4     En los sistemas de protección clase A, se trata de tomar medidas destinadas a suprimir el riesgo
+        haciendo que los contactos no sean peligrosos, o bien impidiendo los contactos simultáneos entre
+        las masas y los elementos conductores entre los cuales puedan aparecer tensiones peligrosas.
+        Dentro de esta clase se encuentran los siguientes sistemas de protección:
+
+        a)    Empleo de transformadores de aislación (ver punto 8.6.1).
+        b)    Empleo de tensiones extra bajas (ver punto 8.6.2).
+        c)    Empleo de aislación de protección o doble aislación (ver punto 8.6.3).
+        d)    Conexiones equipotenciales (ver punto 8.6.4).
+        e)    Protección en los locales o emplazamientos no conductores (ver punto 8.6.5).
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                              P á g i n a 9 | 19
+8.5     En los sistemas de protección clase B, se exige la puesta a tierra o puesta a neutro de las carcasas
+        metálicas, asociando ésta a un dispositivo de corte automático de la alimentación que produzca la
+        desconexión de la parte de la instalación fallada.
+
+8.6     Sistemas de protección clase A. La aplicación de estas medidas, por sus características, serán
+        posibles en casos muy restringidos y sólo para ciertos equipos o partes de la instalación.
+
+        8.6.1     Empleo de transformadores de aislación: Este sistema consiste en alimentar el o los circuitos
+                  que se desea proteger a través de un transformador de aislación, generalmente de razón
+                  1/1, cuyo secundario esté aislado de tierra, o mediante una fuente que asegure un grado de
+                  seguridad equivalente al transformador de aislación anterior, por ejemplo, un grupo motor
+                  generador que posea una separación equivalente. Se deberán cumplir las condiciones
+                  siguientes:
+
+                 8.6.1.1      En el caso de que el circuito separado no alimente más que un solo aparato, las
+                              masas del circuito no deben ser conectadas a un conductor de protección.
+                 8.6.1.2      En el caso de un circuito separado que alimente muchos aparatos, se satisfarán
+                              las siguientes prescripciones:
+                              a) Las masas del circuito separado deben conectarse entre sí mediante
+                                 conductores de equipotencialidad aislados, no conectados a tierra. Tales
+                                 conductores, no deben conectarse ni a conductores de protección, ni a masas
+                                 de otros circuitos ni a elementos conductores.
+                             b) Todas las bases de tomas de corriente deben estar provistas de un contacto de
+                                 tierra que debe estar conectado al conductor de equipotencialidad descrito en
+                                 el punto 8.6.4 de este pliego.
+                             c) Todos los cables flexibles de equipos que no sean de clase II, deben tener un
+                                 conductor de protección utilizado como conductor de equipotencialidad.
+                             d) En el caso de dos fallas francas que afecten a dos masas y alimentados por dos
+                                 conductores de polaridad diferente, debe existir un dispositivo de protección que
+                                 garantice el corte en un tiempo como máximo igual al indicado en la tabla 5.1
+                                 incluida en el punto 8.7.6 de este pliego, para esquemas TN.
+
+                 Este tipo de protección se utiliza en instalaciones que se efectúen en o sobre calderas,
+                 andamiajes metálicos, cascos navales, fuentes de agua y, en general, donde las condiciones
+                 de trabajo sean extremadamente peligrosas por tratarse de locales o ubicaciones muy
+                 conductoras. El empleo de este sistema de protección hará innecesaria la adopción de
+                 medidas adicionales.
+
+
+        8.6.2     Empleo de tensiones extra bajas: En este sistema se empleará como tensión de servicio un
+                  valor de 50 V en corriente alterna (CA) y 120 V en corriente continua (CC). Su aplicación
+                  requiere del cumplimiento de las siguientes condiciones:
+
+                  a)    La tensión extra baja será proporcionada por transformadores, generadores, baterías o
+                        conversores electrónicos con aislación galvánica, cuyas características sean las
+                        adecuadas para este tipo de trabajo.
+                  b)    El circuito no será puesto a tierra ni se conectará con circuitos de tensión más elevada,
+                        ya sea directamente o mediante conductores de protección.
+                  c)    Las masas o carcasas de los equipos no podrán estar conectadas premeditadamente
+                        con:
+                           i. Tierra
+                          ii. Con conductores de protección, con masas o carcasas de otros circuitos de
+                              corriente.
+                         iii. Con otras partes conductoras ajenas al circuito.
+                  d)    No se podrá efectuar una transformación de media o alta tensión a tensión extra baja.
+                  e)    Si la tensión nominal sobrepasa el valor efectivo de 24 V CA o de 60 V CC, se tiene que
+                        proveer al sistema de alguna de las medidas de protección contra contactos directos,
+                        de las indicadas en el punto 7.3 de este pliego.
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 10 | 19
+                 El empleo de este sistema de protección es recomendable en instalaciones ejecutadas en
+                 recintos o lugares muy conductores y hará innecesaria la adopción de otras medidas
+                 adicionales de protección.
+
+                  Como ejemplo de lugares muy conductores pueden citarse piscinas en que se utilicen
+                  circuitos de iluminación subacuática, circuitos de alimentación a tinas domésticas de
+                  hidromasaje, saunas, etc.
+
+        8.6.3     Empleo de aislación de protección clase II o doble aislación: Este sistema consiste en
+                  recubrir todas las partes accesibles de las carcasas metálicas con un material aislante
+                  apropiado. Se asegura esta protección por:
+
+                 8.6.3.1      Utilización de equipos con un aislamiento doble o reforzado (clase II).
+                 8.6.3.2      Conjuntos de equipos eléctricos construidos en fábrica y que posean aislamiento
+                              equivalente (doble o reforzado).
+                 8.6.3.3      Aislamientos suplementarios montados en la construcción de la instalación
+                              eléctrica y que aíslen equipos eléctricos que posean únicamente un aislamiento
+                              principal.
+                 8.6.3.4      Aislamientos reforzados montados en la construcción de la instalación eléctrica y
+                              que aíslen las partes activas descubiertas, cuando por construcción no sea posible
+                              la utilización de un doble aislamiento.
+                  El empleo de materiales no conductores en la construcción de las carcasas de
+                  electrodomésticos y maquinas herramientas portátiles ha hecho que este sistema de
+                  protección haya alcanzado una gran difusión y efectividad.
+
+        8.6.4     Conexiones equipotenciales: Este sistema consiste en unir todas las partes metálicas de la
+                  canalización y las masas de los equipos eléctricos entre sí y con los elementos conductores
+                  ajenos a la instalación que sean accesibles simultáneamente, para evitar que puedan
+                  aparecer tensiones peligrosas entre ellos.
+
+                 Esta medida puede, además, comprender la puesta a tierra de la unión equipotencial para
+                 evitar que aparezcan tensiones peligrosas entre la unión y el piso.
+
+                 En las condiciones indicadas, deben insertarse partes aislantes en los elementos
+                 conductores unidos a la conexión equipotencial, por ejemplo, coplas o uniones aislantes en
+                 sistemas de cañerías, a fin de evitar la transferencia de tensiones a puntos alejados de la
+                 conexión.
+
+                 Las puertas y ventanas metálicas o los marcos metálicos que estén colocados en muros no
+                 conductores y fuera del contacto de otras estructuras metálicas no necesitan conectarse a
+                 la conexión equipotencial.
+
+                 El empleo de este sistema de protección es recomendable en lugares mojados, debiendo
+                 asociarse a uno de los sistemas de protección clase B.
+
+        8.6.5     Protección en los locales o emplazamientos no conductores: Esta medida de protección está
+                  destinada a impedir en caso de falla del aislamiento principal de las partes activas, el
+                  contacto simultáneo con partes que pueden ser puestas a tensiones diferentes. Se admite
+                  la utilización de materiales de la clase 0 a condición de que se respete el conjunto de las
+                  siguientes medidas:
+
+                 8.6.5.1      Las masas deben estar dispuestas de manera que, en condiciones normales, las
+                              personas no hagan contacto simultáneo: bien con dos masas, bien con una masa
+                              y cualquier elemento conductor, si estos elementos pueden encontrarse a
+                              tensiones diferentes en caso de una falla del aislamiento principal de las partes
+                              activas.
+                 8.6.5.2      En estos locales (o emplazamientos), no debe estar previsto ningún conductor de
+                              protección.
+                 8.6.5.3      Las prescripciones del punto anterior se consideran satisfechas si el
+                              emplazamiento posee paredes aislantes y si se cumplen una o varias de las
+                              siguientes condiciones:
+                             a) Alejamiento respectivo de las masas y de los elementos conductores, así como
+                                de las masas entre sí. Este alejamiento se considera suficiente si la distancia
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 11 | 19
+                                   entre dos elementos es de 2 m como mínimo, pudiendo ser reducida esta
+                                   distancia a 1,25 m por fuera del volumen de accesibilidad. Ver figura 1.
+
+                             b) Interposición de obstáculos eficaces entre las masas o entre las masas y los
+                                elementos conductores. Estos obstáculos son considerados como
+                                suficientemente eficaces si dejan la distancia a franquear en los valores
+                                indicados en el literal a). No deben conectarse ni a tierra ni a las masas y, en la
+                                medida de lo posible, deben ser de material aislante. Ver figura 2.
+
+                             c) Aislamiento o disposición aislada de los elementos conductores. El aislamiento
+                                debe tener una rigidez mecánica suficiente y poder soportar una tensión de
+                                ensayo de un mínimo de 2.000 V. La corriente de fuga no debe ser superior a 1
+                                mA en las condiciones normales de empleo.
+
+                Las siguientes figuras contienen ejemplos explicativos de protecciones en los locales o
+                emplazamientos no conductores.
+
+
+
+
+                                                             Figura 1
+
+                                                                      .
+
+
+
+
+                                                         Figura 2
+
+
+                 8.6.5.4      Las paredes y suelos aislantes deben presentar una resistencia no inferior a:
+                                   50 kΩ, si la tensión nominal de la instalación no es superior a 500 V; y
+                                   100 kΩ, si la tensión nominal de la instalación es superior a 500 V,
+                                   Si la resistencia no es superior o igual, en todo punto, al valor prescrito, estas
+                                    paredes y suelos se considerarán como elementos conductores desde el
+                                    punto de vista de la protección contra las descargas eléctricas.
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                     P á g i n a 12 | 19
+8.7     Sistemas de protección clase B. Corresponden a la protección por corte automático de la
+        alimentación y sus características son las que se indican a continuación:
+
+        8.7.1     El corte automático de la alimentación después de la aparición de una falla está destinado a
+                  impedir que una tensión de contacto de valor suficiente se mantenga durante un tiempo tal
+                  que puede dar como resultado un riesgo.
+
+        8.7.2     El corte automático de la alimentación está prescrito cuando pueda producirse un efecto
+                  peligroso en las personas o animales domésticos en caso de falla, debido al valor y duración
+                  de la tensión de contacto.
+
+        8.7.3     Este sistema consiste en la conexión a una tierra de protección de todas las carcasas
+                  metálicas de los equipos y la protección de los circuitos mediante un dispositivo de corte
+                  automático sensible a las corrientes de falla, el cual desconectará la instalación o el equipo
+                  fallado.
+
+        8.7.4     La tensión límite convencional es igual a 50 V, valor eficaz en corriente alterna, en
+                  condiciones normales. En ciertas condiciones pueden especificarse valores menos
+                  elevados, como, por ejemplo, 24 V para las instalaciones de alumbrado público
+                  contempladas en la sección 19 del Pliego Técnico Normativo RIC N°11.
+
+        8.7.5     Se describen a continuación aquellos aspectos más significativos que deben reunir estos
+                  sistemas de protección en función de los distintos esquemas de conexión de la instalación,
+                  definidos en la sección 6 de este pliego.
+
+        8.7.6     Esquemas TN o neutralización: Características y prescripciones de los dispositivos de
+                  protección.
+
+                 8.7.6.1      Una puesta a tierra múltiple, en puntos repartidos con regularidad, puede ser
+                              necesaria para asegurarse de que el potencial del conductor de protección se
+                              mantiene, en caso de falla, lo más próximo posible al de tierra. Por la misma razón,
+                              se recomienda conectar el conductor de protección a tierra en el punto de entrada
+                              de cada edificio o establecimiento.
+                 8.7.6.2      Las características de los dispositivos de protección y las secciones de los
+                              conductores se eligen de manera que, si se produce en un lugar cualquiera una
+                              falla, de impedancia despreciable, entre un conductor de fase y el conductor de
+                              protección o una masa, el corte automático se efectúe en un tiempo igual, como
+                              máximo, al valor especificado, y se cumpla la condición siguiente:
+
+                                                          Zs x Ia ≤UL
+                              Donde:
+
+                              Zs        es la impedancia del bucle de defecto, incluyendo la de la fuente, la del
+                                        conductor activo hasta el punto de defecto y la del conductor de protección,
+                                        desde el punto de defecto hasta la fuente.
+
+                              Ia        es la corriente que asegura el funcionamiento del dispositivo de corte
+                                        automático en un tiempo como máximo igual al definido en la tabla 5.1 para
+                                        tensión nominal igual a U0. En caso de utilización de un dispositivo de
+                                        corriente diferencial-residual (protector diferencial), Ia es la sensibilidad
+                                        asignada.
+
+                              UL        es la tensión de contacto límite de seguridad indicada el punto 5.8 de este
+                                        pliego (50, 24 V u otras, según los casos).
+
+                                                                   Tabla 5.1
+                                                                               Tiempos de
+                                                   U0                          interrupción
+                                                   (V)                              (s)
+                                                                         CA                   CC
+                                                   220                   0,4                   5
+                                                   380                   0,2                  0,4
+                                                  > 380                  0,1                  0,1
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                        P á g i n a 13 | 19
+                 8.7.6.3      En el esquema TN se deben utilizar los siguientes dispositivos de protección:
+                             a) Dispositivos de protección de máxima corriente, tales como fusibles,
+                                interruptores automáticos.
+                             b) Protectores diferenciales de sensibilidad no superior a 30 mA.
+                  8.7.6.4     Cuando el conductor neutro y el conductor de protección sean comunes (esquemas
+                              TN-C), no podrá utilizarse protectores diferenciales. Este esquema no se puede
+                              utilizar en instalaciones que requieran de la obligatoriedad de la utilización de
+                              protecciones diferenciales.
+                 8.7.6.5      Cuando se utilice un protector diferencial en esquemas TN-C-S, no debe utilizarse
+                              un conductor de tierra de protección aguas abajo. La conexión del conductor de la
+                              tierra de servicio al conductor de la tierra de protección y el electrodo de puesta a
+                              tierra debe efectuarse aguas arriba del protector diferencial.
+                 8.7.6.6      Aun cuando el ámbito de aplicación de este esquema permite la existencia de una
+                              única puesta a tierra, la bajada a la puesta a tierra del conductor de conexión de
+                              tierra de servicio y del conductor de tierra de protección deben ser independientes.
+                 8.7.6.7      En el caso de instalaciones alimentadas desde un empalme en media tensión (MT)
+                              y desde donde se origine una red particular en baja tensión (BT), esta red de
+                              distribución deberá cumplir lo establecido en el punto 6.7 del Pliego Técnico
+                              Normativo RIC N°06.
+                 8.7.6.8      En el caso de instalaciones alimentadas desde una subestación propia, el valor de
+                              la resistencia de la puesta a tierra única de la instalación será el menor valor
+                              resultante entre 20 Ohm y el valor determinado por el cálculo de las condiciones
+                              de operación del sistema de MT.
+                 8.7.6.9      Con miras a la selectividad pueden instalarse protectores diferenciales
+                              temporizados (por ejemplo, del tipo “S”) en serie con protectores diferenciales de
+                              tipo general.
+
+
+
+
+                                               Figura 3. Esquema TN-C
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 14 | 19
+                                               Figura 4. Esquema TN-S
+
+
+
+
+        8.7.7     Esquemas TT. Características y prescripciones de los dispositivos de protección.
+
+                 8.7.7.1      Todas las masas de los equipos eléctricos protegidos por un mismo dispositivo de
+                              protección deben ser interconectadas y unidas por un conductor de protección a
+                              una misma toma de tierra. Si varios dispositivos de protección van montados en
+                              serie, esta prescripción se aplica por separado a las masas protegidas por cada
+                              dispositivo.
+                 8.7.7.2      El punto neutro de cada generador o transformador, o si no existe, un conductor
+                              de fase de cada generador o transformador debe ponerse a tierra.
+                 8.7.7.3      Se cumplirá la siguiente condición:
+
+
+                                                    RA x Ia ≤UL
+                  Donde:
+
+                  RA          es la suma de las resistencias de la toma de tierra y de los conductores de
+                              protección de masas.
+
+                  Ia          es la corriente que asegura el funcionamiento automático del dispositivo de
+                              protección. Cuando el dispositivo de protección es un protector diferencial es la
+                              sensibilidad asignada.
+
+                  UL          es la tensión de contacto límite de seguridad indicada el punto 5.8 de este pliego
+                              (50, 24 V u otras, según los casos).
+
+                 8.7.7.4      En el esquema TT, se deben utilizar los siguientes dispositivos de protección:
+                             a) Protectores diferenciales de sensibilidad no superior a 30 mA.
+                             b) Dispositivos de protección de máxima corriente, tales como fusibles,
+                                interruptores automáticos. Estos dispositivos solamente son aplicables cuando
+                                la resistencia RA tiene un valor muy bajo.
+                 8.7.7.5      El dispositivo de protección contra las sobreintensidades, debe ser:
+                              a) Bien un dispositivo que posea una característica de funcionamiento de tiempo
+                                 inverso e Ia debe ser la corriente que asegure el funcionamiento automático en
+                                 5 s como máximo;
+                              b) O bien un dispositivo que posea una característica de funcionamiento
+                                 instantánea e Ia debe ser la corriente que asegura el funcionamiento
+                                 instantáneo.
+                 8.7.7.6      La utilización de dispositivos de protección de tensión de defecto no está excluida
+                              para aplicaciones especiales cuando no puedan utilizarse los dispositivos de
+                              protección antes señalados.
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 15 | 19
+                 8.7.7.7      Con miras a la selectividad pueden instalarse protectores diferenciales
+                              temporizados (por ejemplo, del tipo “S”) en serie con protectores diferenciales de
+                              tipo general, con un tiempo de funcionamiento como máximo igual a 1 s.
+                                                            Figura 5 Esquema TT
+
+
+
+
+        8.7.8     Esquemas IT. Características y prescripciones de los dispositivos de protección.
+
+                 8.7.8.1      En el esquema IT, la instalación debe estar aislada de tierra o conectada a tierra a
+                              través de una impedancia de valor suficientemente alto. Esta conexión se efectúa
+                              bien sea en el punto neutro de la instalación, si está montada en estrella, o en un
+                              punto neutro artificial. Cuando no exista ningún punto de neutro, un conductor de
+                              fase puede conectarse a tierra a través de una impedancia.
+                 8.7.8.2      En caso de que exista un sólo defecto a masa o a tierra, la corriente de falla es de
+                              poca intensidad y no es imperativo el corte. Sin embargo, se deben tomar medidas
+                              para evitar cualquier peligro en caso de aparición de dos fallas simultáneas.
+                 8.7.8.3      Ningún conductor activo debe conectarse directamente a tierra en la instalación.
+                 8.7.8.4      Las masas deben conectarse a tierra, bien sea individualmente o por grupos.
+                 8.7.8.5      Debe ser satisfecha la condición siguiente:
+
+
+                                                     RA x Id ≤UL
+                  Donde:
+
+                  RA          es la suma de las resistencias de toma de tierra y de los conductores de protección
+                              de las masas.
+
+                  Id          es la corriente de defecto en caso de un primer defecto franco de baja impedancia
+                              entre un conductor de fase y una masa. Este valor tiene en cuenta las corrientes
+                              de fuga y la impedancia global de puesta a tierra de la instalación eléctrica
+
+                  UL          es la tensión de contacto límite de seguridad indicada el punto 5.8 de este pliego
+                              (50, 24 V u otras, según los casos).
+
+                                         Figura 6. Esquema IT aislado de tierra
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 16 | 19
+             Figura 7. Esquema IT unido a tierra por impedancia Z y con las puestas a tierra de
+                                la alimentación y de las masas separadas.
+
+
+
+
+                 8.7.8.6      En el esquema IT, se deben utilizar los siguientes dispositivos de protección:
+                             a) Controladores o monitores permanentes de aislamiento
+                             b) Protectores diferenciales de sensibilidad no superior a 30 mA.
+                             c) Dispositivos de protección de máxima corriente, tales como fusibles,
+                                interruptores automáticos.
+                 8.7.8.7      El controlador o monitor permanente de primer defecto para indicar la aparición de
+                              un primer defecto de una parte activa a masa o a tierra, debe activar una señal
+                              acústica o visual.
+                 8.7.8.8      Después de la aparición de un primer defecto, las condiciones de interrupción de
+                              la alimentación en un segundo defecto deben ser las siguientes:
+                             8.7.8.8.1         Cuando se pongan a tierra masas por grupos o individualmente, las
+                                               condiciones de protección son las del esquema TT, salvo que el neutro
+                                               no debe ponerse a tierra.
+                             8.7.8.8.2         Cuando las masas estén interconectadas mediante un conductor de
+                                               protección, colectivamente a tierra, se aplican las condiciones del
+                                               esquema TN, con protección mediante un dispositivo contra
+                                               sobreintensidades de forma que se cumplan las condiciones siguientes:
+
+
+                                               a) Si el neutro no está distribuido:            2 x Zs x Ia ≤U
+                                               b) Si el neutro está distribuido:               2 x Zs’ x Ia ≤U0
+                                  Donde:
+
+                                  Zs           es la impedancia del bucle de defecto constituido por el conductor de
+                                               fase y el conductor de protección.
+
+                                  Ia           es la corriente que garantiza el funcionamiento del dispositivo de
+                                               protección de la instalación en un tiempo t, según la tabla 5.2, o tiempos
+                                               superiores, con 5 segundos como máximo, para aquellos casos
+                                               especiales contemplados en la norma IEC o UNE-HD 60364-4-41.
+
+                                  U            es la tensión entre fases, valor eficaz en corriente alterna.
+
+                                  U0           es la tensión entre fase y neutro, valor eficaz en corriente alterna.
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                         P á g i n a 17 | 19
+                                                          Tabla 5.2
+
+                                      Tensión nominal de la        Tiempo de interrupción
+                                           instalación                      (s)
+                                              (U0/U)           Neutro no             Neutro
+                                                               distribuido         distribuido
+                                                230/400            0,4                 0,8
+                                                400/690            0,2                 0,4
+                                               580/1000            0,1                 0,2
+
+                                  En la norma IEC o UNE-HD 60364-4-41 se indican las condiciones especiales
+                                  que deben cumplirse, para permitir tiempos de interrupción mayores o
+                                  condiciones especiales de instalación.
+
+
+             Figura 8. Corriente de segundo defecto en el esquema IT con masas conectadas a
+                               la misma toma de tierra y neutro no distribuido
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 18 | 19
+                                                      ANEXO 5.1
+
+                                               VOLUMEN DE ACCESIBILIDAD
+
+
+
+
+Pliego Técnico Normativo RIC N° 05
+SEC - División de Ingeniería de Electricidad                              P á g i n a 19 | 19
+

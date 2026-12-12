@@ -1,0 +1,461 @@
+DIVISIÓN DE INGENIERÍA DE ELECTRICIDAD
+
+PLIEGO TÉCNICO NORMATIVO                            : RIC N°03.
+
+MATERIA                                             :     ALIMENTADORES       Y   DEMANDA          DE   UNA
+                                                        INSTALACIÓN.
+
+FUENTE LEGAL                                        : DECRETO CON FUERZA DE LEY N° 4/20.018, DE
+                                                      2006, DEL MINISTERIO DE ECONOMÍA,
+                                                      FOMENTO    Y   RECONSTRUCCIÓN,       LEY
+                                                      GENERAL DE SERVICIOS ELÉCTRICOS.
+
+FUENTE REGLAMENTARIA                                : DECRETO N°8, DE 2019, DEL MINISTERIO DE
+                                                      ENERGÍA, REGLAMENTO DE SEGURIDAD DE
+                                                      LAS INSTALACIONES DE CONSUMO DE
+                                                      ENERGÍA ELÉCTRICA.
+
+DICTADO POR                                         : RESOLUCIÓN EXENTA Nº 33.877, DE FECHA
+                                                      30/12/2020, DE LA SUPERINTENDENCIA DE
+                                                      ELECTRICIDAD Y COMBUSTIBLES.
+
+
+1.        Objetivos
+
+          El objetivo del presente pliego técnico es establecer los requisitos de seguridad que deben
+          cumplir los alimentadores y subalimentadores en las instalaciones de consumo de energía
+          eléctrica del país.
+
+
+2.        Alcance y campo de aplicación
+
+  Este pliego técnico aplica a todas las instalaciones de consumo de energía eléctrica, en adelante e
+  indistintamente, instalaciones.
+
+
+
+3.        Terminología
+
+          Para los propósitos de este Pliego, se aplican los términos y definiciones siguientes:
+
+
+3.1       Alimentadores: Son aquellos conductores eléctricos que van entre el equipo de medida y el
+          primer tablero de la instalación, o los conductores controlados desde el tablero general y que
+          alimentan tableros generales auxiliares o tableros de distribución.
+
+3.2       Canalización: Conjunto formado por conductores eléctricos, elementos que los soportan y
+          accesorios que aseguran su fijación y protección mecánica.
+
+3.3       Carga: Es todo artefacto, equipo o instalación cuyo mecanismo u operación requiere del
+          consumo de energía eléctrica para su funcionamiento. Dependiendo de su comportamiento las
+          cargas pueden ser:
+
+      3.3.1   Carga lineal: Es una carga cuyas características no alteran las formas de onda de la
+              tensión y de la corriente durante su período de funcionamiento.
+
+      3.3.2   Carga no lineal: Es una carga cuyas características alteran los parámetros de la
+              alimentación modificando la forma de onda de la tensión y/o de la corriente durante su
+              período de funcionamiento.
+
+3.4       Circuito: Conjunto de artefactos y aparatos alimentados por una línea común de distribución,
+          la cual es protegida por un único dispositivo de protección.
+
+3.5       Conductor: Elemento de cobre, dentro del alcance de este pliego, cuya función específica es
+          el transporte de corriente. De sección transversal frecuentemente cilíndrica o rectangular. De
+          acuerdo con su forma constructiva podrá ser designado como alambre, si se trata de una
+          sección circular sólida única, cable si la sección resultante está formada por varios alambres o
+          barra si se trata de una sección rectangular.
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                              Página1|9
+3.6       Demanda: La demanda de una instalación, sistema eléctrico o parte de él, es la carga de
+          consumo en el punto considerado, promediada sobre un intervalo de tiempo dado. Se expresa
+          en unidades de potencia.
+
+3.7       Demanda máxima: Es la mayor demanda de la instalación, sistema eléctrico o parte de él que
+          ocurre en un período de tiempo dado. Se expresa en unidades de potencia.
+
+3.8       Ducto de barra: Sistema de barras desnudas prefabricadas para el transporte de energía
+          dentro de una carcasa protectora, incluyendo dispositivos y accesorios, las cuales son
+          montadas sobre soportes aislantes, que en conjunto forman un sistema completo de
+          canalización.
+
+3.9       Empalme: Conjunto de elementos y equipos eléctricos que conectan la Unidad de medida de
+          la instalación del Usuario o Cliente a la red de distribución.
+
+3.10      Factor de demanda, (Fd.): Es la razón, entre la demanda máxima de la instalación o sistema y
+          la carga total conectada, definida sobre un período de tiempo dado. Se entenderá por carga
+          total conectada a la suma aritmética de las potencias nominales de los artefactos o
+          componentes de la instalación. Se puede también aplicar esta definición a partes de la
+          instalación o sistema.
+
+3.11      Factor de simultaneidad, (Fs.): Cociente entre la demanda máxima de un conjunto de
+          instalaciones o cargas y la suma de las demandas máximas de las instalaciones o cargas
+          individuales.
+
+3.12      Shaft: Conducto técnico (espacio que es parte de una construcción) generalmente destinado a
+          contener las instalaciones de un edificio para el tendido de canalizaciones eléctricas.
+
+3.13      Subalimentadores: Son aquellos conductores eléctricos que se derivan directamente desde
+          un alimentador o desde un tablero de paso, o bien, los controlados desde un tablero general
+          auxiliar.
+
+3.14      Tensión Nominal: Es la tensión entre la fase y el neutro, en el caso de sistemas monofásicos,
+          y entre fases tratándose de otros sistemas, mediante la cual se denomina o identifica una red,
+          una subestación o instalación de Usuarios.
+
+          Nota: las definiciones y terminologías establecidas en este numeral, no son aplicables a otras
+          normas.
+
+
+4.        Conceptos generales
+
+4.1.      Los conductores que formen parte de un circuito, no le serán aplicables las disposiciones de
+          este pliego técnico.
+
+4.2       Los alimentadores de una instalación de consumo no deben atravesar propiedades distintas a
+          las que sirven. En el caso de edificios, para llegar desde el punto de empalme hasta la propiedad
+          respectiva deberán utilizarse los espacios de uso común. Si por razones de arquitectura o de
+          construcción no es posible utilizar los pasillos o pozos de servicio para llevar canalizaciones de
+          alimentadores, se considerará espacios de uso común tanto a los muros exteriores del edificio
+          como aquellos muros que dan a pasillos o escaleras. Si se utilizan muros exteriores se deberá
+          emplear sistemas de canalización, que aseguren una resistencia a factores medioambientales
+          adversos y una hermeticidad adecuada.
+
+
+
+
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                              Página2|9
+ 5.        Especificaciones
+
+ 5.1       Canalizaciones
+
+       5.1.1     Los alimentadores se canalizarán, utilizando alguno de los sistemas de canalización
+                 indicados en el Pliego Técnico Normativo - RIC N°04.
+
+       5.1.2     La sección de los conductores de los alimentadores y subalimentadores será, por lo
+                 menos, la suficiente para servir las cargas determinadas de acuerdo con la sección 6 de
+                 este pliego. En todo caso la sección mínima permisible será de 4 mm² para
+                 alimentadores y de 2,5 mm² para subalimentadores.
+
+       5.1.3     La sección de los alimentadores, subalimentadores y conductores será tal que la caída
+                 de tensión provocada por la corriente máxima que circula por ellos determinada de
+                 acuerdo con el punto 6.1, no exceda del 3% de la tensión nominal de la alimentación y la
+                 caída de tensión total en el punto de la instalación más desfavorable no exceda del 5%
+                 de dicha tensión. 1
+
+       5.1.4     Los alimentadores destinados a energizar departamentos, oficinas y locales comerciales
+                 en edificios de altura se canalizarán a través de shaft verticales de alimentadores.
+
+       5.1.5     El shaft vertical de alimentadores deberá ser de uso exclusivo para llevar canalizaciones
+                 eléctricas de potencia y ofrecer una resistencia al fuego mínima de RF120, la pasada de
+                 estas canalizaciones entre pisos y sus derivaciones, debe evitar que se propaguen las
+                 llamas de un piso a otro mediante algún elemento cortafuego de una resistencia al fuego
+                 mínima de RF120. Será obligatorio que el conducto o shaft vertical de alimentadores
+                 tenga las mismas dimensiones en todo su trayecto y sea accesible en todos los pisos
+                 incluyendo los subterráneos de estacionamientos.
+
+       5.1.6     Los shaft verticales permanecerán cerrados mediante puertas con cerraduras. La
+                 canalización y los conductores de estos alimentadores serán del tipo retardante a la
+                 llama, no propagadores de incendio, de baja toxicidad, y deberán estar libre de materiales
+                 halógenos y emitir humos de muy baja opacidad, según lo establecido en el Pliego
+                 Técnico Normativo RIC N°04.
+
+       5.1.7     La canalización de los alimentadores indicados en el punto 5.1.4 será preferentemente a
+                 través de ductos cerrados individuales o ducto de barras. En el caso de usar escalerillas
+                 portaconductores, bandejas portaconductores tipo pesado o canastillos, se deberá
+                 cumplir con las siguientes condiciones:
+
+           5.1.7.1   Los conductores serán del tipo o denominación armonizada RZ1 o RZ1-K y de un solo
+                     tramo; no se permitirán uniones en estos alimentadores entre dispositivos de comando
+                     y/o protección.
+
+           5.1.7.2   Las escalerillas, bandejas o canastillos porta conductores deberán contar con su
+                     respectiva tapa, se eximirán de esta condición cuando solo se utilicen multiconductores
+                     y estas canalizaciones no estén accesibles al alcance de personal no calificado.
+
+           5.1.7.3   Se tenderán estos cables ordenadamente manteniendo su posición relativa dentro de
+                     las escalerillas, bandejas o canastillos, a lo largo de todo su recorrido cumpliendo con
+                     lo indicado en el anexo 3.1. Para mantener este ordenamiento, los cables serán
+                     peinados y amarrados a los travesaños de la escalerilla en tramos no superiores a 2,0
+                     m.
+
+           5.1.7.4   Las escalerillas, bandejas o canastillos portaconductores, llevaran la cantidad de
+                     conductores o cables multiconductores, no ocupen más del 40 % de la sección
+                     transversal de la bandeja, escalerilla o canastillo.
+
+           5.1.7.5   Los alimentadores se marcarán piso a piso mediante identificadores permanentes e
+                     indelebles de modo de permitir su fácil identificación de cada alimentador para facilitar
+                     trabajos de mantenimiento o reemplazo.
+
+
+
+
+1 Se agregó texto eliminado en la versión del PDF publicado el 12.01.2021.
+ Pliego Técnico Normativo RIC N° 03
+ SEC - División de Ingeniería de Electricidad                                                Página3|9
+5.2       Protecciones
+
+
+      5.2.1     Los alimentadores y subalimentadores deberán quedar protegidos ante fallas, como
+                cortocircuito o sobrecarga, a través de las protecciones adecuadas para cada situación.
+
+      5.2.2     Los alimentadores o subalimentadores se protegerán a la sobrecarga de acuerdo con la
+                potencia utilizada, estando limitada la protección de la cual depende, a la máxima
+                capacidad de transporte de corriente de los conductores, de acuerdo con el método de
+                instalación utilizado en la tabla Nº4.4 del Pliego Técnico Normativo – RIC Nº04.
+
+      5.2.3     El conductor de puesta a tierra de protección, perteneciente a alimentadores o
+                subalimentadores monofásicos y trifásicos, no deberá tener protecciones asociadas.
+
+      5.2.4     Desde tableros generales ubicados dentro del recinto de empalmes o un recinto contiguo,
+                según se disponga en el proyecto general de la construcción, se protegerán y
+                comandarán los alimentadores propios de cada dependencia del edificio. En la
+                construcción, ubicación y montaje de estos tableros se respetarán las exigencias
+                contenidas en el Pliego Técnico Normativo – RIC Nº02.
+
+      5.2.5     Cada alimentador o subalimentador deberá tener un dispositivo individual de protección.
+                El dispositivo del alimentador principal deberá ser de corte omnipolar, se exceptúa de la
+                exigencia de corte omnipolar para los dispositivos mayores a 630A.
+
+      5.2.6     Las derivaciones tomadas desde un alimentador deberán protegerse contra las
+                sobrecargas y los cortocircuitos. Se exceptuarán de esta exigencia a aquellas
+                derivaciones de no más de 5 m de largo, que se conectan directamente desde la barra de
+                distribución del alimentador, que sean canalizadas en ductos cerrados y que queden
+                protegidas por la protección del alimentador. No se permite hacer derivaciones en el
+                tramo desde el equipo de medida y el primer tablero de la instalación.
+
+
+6.        Dimensionamiento
+
+6.1       La demanda nominal de un alimentador, según la cual se dimensionará, no será menor que la
+          suma de las potencias nominales (W o kW) de todos los circuitos que sirve el alimentador,
+          correspondientes a las cargas del tipo alumbrado, fuerza y climatización; aplicándole los
+          factores a cada una de ellas, indicados en los pliegos técnicos normativos correspondientes, y
+          las disposiciones señaladas en el presente pliego técnico.
+
+6.2       Para alimentadores de fuerza y climatización que sirven cargas permanentes o una combinación
+          de cargas permanentes y cargas intermitentes, el alimentador y sus protecciones se
+          dimensionarán de acuerdo con lo dispuesto en el Pliego Técnico Normativo – RIC Nº07, y para
+          alimentadores de Infraestructura de recarga de vehículos eléctricos el alimentador y sus
+          protecciones se dimensionarán de acuerdo con lo dispuesto en el Pliego Técnico Normativo –
+          RIC Nº15.
+
+
+
+
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                            Página4|9
+6.3       Para alimentadores que sirven consumos de alumbrado exclusivamente, a la potencia instalada,
+          para este tipo de cargas, se le aplicarán los factores de demanda indicados en la tabla Nº3.1.
+
+            Tabla Nº3.1: Factores de demanda para cálculo de alimentadores de alumbrado
+                                     Potencia sobre la que se aplica el
+                                            factor de demanda
+            Tipo de consumidor                                          Factor de demanda
+
+                                           Tramo                   [kW]
+                                      Primeros                       3                    1
+              Casa habitación         Desde                      3 a 120                0,35
+                                      Sobre                         120                 0,25
+                                      Primeros                      50                  0,4
+                Hospitales            Sobre                         50                  0,2
+                                      Primeros                      20                  0,5
+             Hoteles y moteles        Desde                     20,1 a 100              0,4
+                                      Sobre                         100                 0,3
+                                      Primeros                     12,5                   1
+                 Bodegas              Sobre                        12,5                 0,5
+            Servicios comunes         Toda la potencia                                    1
+                                      Primeros                      50                    1
+       Locales comerciales y oficinas Sobre                         50                   0,8
+               Todo otro tipo         Toda la potencia                                    1
+
+          Estos factores de demanda no se aplicarán sobre subalimentadores, ni sobre los conductores
+          de los circuitos finales, en los que puede estar presente la totalidad de la carga en forma
+          permanente o esporádica por períodos superiores a 15 minutos.
+
+          Los factores de demanda para alimentadores de ascensores son los definidos en el punto 8.6
+          del Pliego Técnico Normativo – RIC Nº11.
+
+          Se aceptarán factores de demanda distintos a los valores indicados en esta tabla, siempre que
+          éstos se justifiquen mediante un estudio fundamentado en antecedentes demostrables.
+
+
+6.4       En el caso de existir conductor neutro de un alimentador o subalimentador se dimensionará
+          según el siguiente criterio:
+
+          6.4.1     El neutro de alimentadores o subalimentadores monofásicos tendrá la misma sección
+                    del conductor de fase.
+
+          6.4.2     El neutro de alimentadores o subalimentadores trifásicos que sirvan cargas lineales
+                    exclusivamente, tales como iluminación incandescente, calefacción y fuerza, se
+                    dimensionará de modo tal que su sección sea a lo menos igual a la sección de las fases.
+
+          6.4.3     El neutro de alimentadores o subalimentadores trifásicos y de circuitos trifásicos que
+                    sirvan cargas no lineales, tales como iluminación mediante lámparas de descarga,
+                    iluminación led, circuitos de sistemas informáticos de procesamiento de datos,
+                    controladores de velocidad de motores alternos mediante variadores de frecuencia,
+                    partidores suaves o equipos similares, en los cuales se generen corrientes armónicas,
+                    que estarán presentes en el conductor neutro, se dimensionará de la siguiente forma:
+
+                    a. Para instalaciones que cuenten con filtros armónicos en forma concentrada, el neutro
+                       de los alimentadores o subalimentadores trifásicos y de circuitos trifásicos se
+                       dimensionará de modo tal que soporte la corriente armónica nominal de la carga no
+                       lineal a la cual suministra. No obstante, la sección mínima será a lo menos un 50%
+                       mayor que la sección de los conductores de fase.
+
+                    b. Para instalaciones que cuenten con filtros armónicos de forma distribuida o en cada
+                       carga, el neutro de los alimentadores o subalimentadores trifásicos y de circuitos
+                       trifásicos se dimensionará de modo tal que soporte la corriente armónica nominal de
+                       la carga no lineal a la cual suministra. No obstante, la sección mínima será a lo
+                       menos igual a la sección de los conductores de fase.
+
+
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                              Página5|9
+6.5       Para alimentadores que sirven consumos de alumbrado de conjuntos de viviendas que se
+          encuentren suministradas mediante un único empalme, como el caso de un condominio,
+          parcelación o similares, se aplicarán los factores de simultaneidad indicados en la tabla Nº3.2.
+
+        Tabla Nº3.2: Factores de simultaneidad para cálculo de alimentadores de alumbrado de
+                                        conjuntos de viviendas
+
+                                                             Factor de
+                                     Nº Viviendas (n)      simultaneidad
+                                                                (Fs)
+                                                 1                1
+                                                 2                1
+                                                 3                1
+                                                 4              0,95
+                                                 5              0,92
+                                                 6              0,90
+                                                 7              0,89
+                                                 8              0,88
+                                                 9              0,87
+                                                10              0,85
+                                                11              0,84
+                                                12              0,83
+                                                13              0,82
+                                                14              0,81
+                                                15              0,79
+                                                16              0,78
+                                                17              0,77
+                                                18              0,76
+                                                19              0,75
+                                                20              0,74
+                                                21              0,73
+                                               n>21      (15,3+(n-21)*0,5)/n
+
+
+
+
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                             Página6|9
+                                               ANEXO 3.1
+
+                      CONFIGURACIONES DE CABLES DISPUESTOS EN PARALELO
+
+Las configuraciones indicadas en el Pliego Técnico Normativo RIC N°04, punto 5.28.6, deben ser:
+
+     a)   Para esquemas de conexión de 4 cables de 3 núcleos: L 1L2L3, L1L2L3, L1L2L3, L1L2L3;
+          Los cables pueden tocarse.
+
+     b) Para 6 cables de un solo núcleo
+        a. En el plano liso, véase figura H.52.1,
+        b. Uno sobre otro, véase la figura H.52.2,
+        c. En trébol (haces de tres), véase la figura H.52.3;
+
+     c) Para 9 cables de un solo núcleo
+        a. En el plano liso, véase figura H.52.4,
+        b. Uno sobre otro, véase la figura H.52.5,
+        c. En trébol (haces de tres), véase la figura H.52.6;
+
+     d) Para 9 cables de un solo núcleo
+        a. En el plano liso, véase figura H.52.7,
+        b. Uno sobre otro, véase la figura H.52.8,
+        c. En trébol (haces de tres), véase la figura H.52.9;
+
+Las distancias en estas figuras deben mantenerse.
+
+NOTA: cuando sea posible, las diferencias de impedancias entre las fases también están limitados en
+las configuraciones especiales.
+
+
+
+
+          Figura H.52.1 - Configuración especial para 6 cables en paralelo de núcleo simple
+                                           En el plano liso
+
+
+
+
+          Figura H.52.2 - Configuración especial para 6 cables en paralelo de núcleo simple
+                                     En el plano Uno sobre otro
+
+
+
+
+          Figura H.52.3 - Configuración especial para 6 cables en paralelo de núcleo simple
+                                              En trébol
+
+
+
+
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                           Página7|9
+                                      Nota: De es el diámetro exterior del cable.
+
+          Figura H.52.4 - Configuración especial para 9 cables en paralelo de núcleo simple
+                                           En el plano liso
+
+
+
+
+          Figura H.52.5 - Configuración especial para 9 cables en paralelo de núcleo simple
+                                           Uno sobre otro
+
+
+
+
+                                      Note: De es el diámetro exterior del cable.
+
+         Figura H.52.6 - Configuración especial para 9 cables en paralelo de núcleo simple
+                                             En trébol
+
+
+
+
+         Figura H.52.7 - Configuración especial para 12 cables en paralelo de núcleo simple
+                                          En el plano liso
+
+
+
+
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                        Página8|9
+         Figura H.52.8 - Configuración especial para 12 cables en paralelo de núcleo simple
+                                          Uno sobre otros
+
+
+
+
+         Figura H.52.9 - Configuración especial para 12 cables en paralelo de núcleo simple
+                                             En trébol
+
+
+Nota: Cuando los requerimientos de carga o las condiciones de instalación demanden una cantidad
+distinta de conductores por fase, a lo recomendado en este anexo, como pauta general, la
+recomendación para reducir el desbalance en las cargas de los cables en paralelo instalados por fase,
+consiste en hacer una distribución especial de cada uno de los conductores, de la siguiente manera:
+
+        1.      Hacer grupos de cables. Cada grupo con un solo conductor por fase y neutro.
+        2.      Garantizar que las separaciones entre los cables pertenecientes a cada grupo sean
+                menores que las distancias entre cada grupo.
+        3.      Trasponer el orden de las fases dentro de cada grupo en forma consecutiva.
+
+
+
+
+Pliego Técnico Normativo RIC N° 03
+SEC - División de Ingeniería de Electricidad                                        Página9|9
+

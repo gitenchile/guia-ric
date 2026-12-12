@@ -1,0 +1,1216 @@
+DIVISIÓN DE INGENIERÍA DE ELECTRICIDAD
+
+PLIEGO TÉCNICO NORMATIVO                                  : RIC N°07.
+
+MATERIA                                                   : INSTALACIONES DE EQUIPOS.
+
+FUENTE LEGAL                                              : DECRETO CON FUERZA DE LEY N° 4/20.018, DE
+                                                            2006, DEL MINISTERIO DE ECONOMÍA, FOMENTO
+                                                            Y RECONSTRUCCIÓN, LEY GENERAL DE
+                                                            SERVICIOS ELÉCTRICOS.
+
+FUENTE REGLAMENTARIA                                      : DECRETO N°8, DE 2019, DEL MINISTERIO DE
+                                                            ENERGÍA, REGLAMENTO DE SEGURIDAD DE LAS
+                                                            INSTALACIONES DE CONSUMO DE ENERGÍA
+                                                            ELÉCTRICA.
+
+DICTADO POR                                               : RESOLUCIÓN EXENTA Nº 33.877, DE FECHA
+                                                           30/12/2020, DE LA SUPERINTENDENCIA DE
+                                                           ELECTRICIDAD Y COMBUSTIBLES.
+
+
+1       OBJETIVOS
+
+        El objetivo del presente pliego técnico es establecer los requisitos de seguridad que se deben cumplir
+        al instalar equipos eléctricos en las instalaciones de consumo de energía eléctrica del país.
+
+2       ALCANCE Y CAMPO DE APLICACIÓN
+
+        Este pliego técnico aplica a todos los equipos eléctricos que se instalen en las instalaciones de
+        consumo de energía eléctrica. El ámbito de aplicación comprende a las instalaciones de consumo
+        de baja y media tensión.
+
+3       REFERENCIAS NORMATIVAS
+
+        Las normas técnicas a las que se hace referencia a continuación son parte integrante del presente
+        pliego técnico y solo deben ser aplicadas en los puntos en los cuales son citadas.
+
+        3.1    IEC 60034-1            2017     Rotating electrical machines - Part 1: Rating and performance.
+                                               Rotating electrical machines - Part 5: Degrees of protection
+        3.2    IEC 60034-5:          20006     provided by the integral design of rotating electrical machines (IP
+                                               code) – Classification.
+                                               Rotating electrical machines - Part 8: Terminal markings and
+        3.3    IEC 60034-8            2014
+                                               direction of rotation.
+                                               Shunt power capacitors of the self-healing type for a.c. systems
+                                               having a rated voltage up to and including 1 000 V – Part 1:
+        3.4    IEC 60831-1            2014
+                                               General – Performance, testing and rating – Safety requirements
+                                               – Guide for installation and operation.
+                                               Low-voltage surge protective devices – Part 11: Surge protective
+        3.5    IEC 61643-11           2011     devices connected to low-voltage power systems – Requirements
+                                               and test methods.
+               UNE-EN                          Dispositivos de protección contra sobretensiones a frecuencia
+        3.6                           2012
+               50550                           industrial para usos domésticos y análogos (POP)
+
+
+
+        Nota: Para la aplicación de este pliego técnico se podrá utilizar, en reemplazo de las normas IEC,
+        las normas UNE equivalentes.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                   P á g i n a 1 | 18
+4       TERMINOLOGÍA
+
+
+4.1     Accesible
+
+       4.1.1      Aplicado a canalizaciones: Son aquellas canalizaciones que pueden ser inspeccionadas,
+                  sometidas a mantenimiento o modificadas, sin afectar la estructura de la construcción o sus
+                  terminaciones.
+
+       4.1.2      Aplicado a equipos: Son aquellos equipos que no están protegidos mediante puertas
+                  cerradas con llave, barreras fijas u otros medios similares.
+
+       4.1.3      Accesible fácilmente: Son aquellas canalizaciones o equipos accesibles que pueden ser
+                  alcanzados sin necesidad de trepar, quitar obstáculos, etc., para repararlos, inspeccionarlos
+                  u operarlos.
+
+4.2     Accesorio
+
+       4.2.1      Aplicado a materiales: Material complementario utilizado en instalaciones eléctricas, cuyo
+                  fin es cumplir funciones de índole más bien mecánicas que eléctricas.
+
+       4.2.2      Aplicado a equipos: Equipo complementario necesario para el funcionamiento del equipo
+                  principal.
+
+4.3     Aislación: Conjunto de elementos utilizados en la ejecución de una instalación o construcción de un
+        aparato o equipo y cuya finalidad es evitar el contacto con o entre partes activas.
+
+4.4     Aislamiento: Magnitud numérica que caracteriza la aislación de un material, equipo o instalación.
+
+4.5     Aparato: Elemento de la instalación destinado a controlar el paso de la energía eléctrica.
+
+4.6     Aprobado: Aceptado por una entidad técnica, autorizada por la Superintendencia de acuerdo con
+        sus facultades, mediante una certificación escrita en donde constan las características de
+        funcionamiento y las normas de acuerdo a las cuales se efectuaron las pruebas de aprobación.
+
+4.7     Canalización: Conjunto formado por conductores eléctricos, elementos que los soportan y
+        accesorios que aseguran su fijación y protección mecánica.
+
+4.8     Carga: Es todo artefacto, equipo o instalación cuyo mecanismo u operación requiere del consumo
+        de energía eléctrica para su funcionamiento. Dependiendo de su comportamiento las cargas pueden
+        ser:
+
+       4.8.1      Carga lineal: Es una carga cuyas características no alteran las formas de onda de la tensión
+                  y de la corriente durante su período de funcionamiento.
+
+       4.8.2      Carga no lineal: Es una carga cuyas características alteran los parámetros de la
+                  alimentación modificando la forma de onda de la tensión y/o de la corriente durante su
+                  período de funcionamiento.
+
+4.9     Centro: Punto de la instalación en donde está conectado un artefacto; en el caso particular de
+        circuitos destinados a iluminación se designará como centro al conjunto de portalámparas con su
+        correspondiente interruptor de comando o un punto en que existan uno, dos o tres enchufes
+        montados en una caja común.
+
+4.10    Circuito: Conjunto de artefactos y aparatos alimentados por una línea común de distribución, la cual
+        es protegida por un único dispositivo de protección.
+
+4.11    Conductor activo: Se aplicará esta calificación a los conductores de fase y neutro de un sistema de
+        corriente alterna o a los conductores positivo, negativo y neutro de un sistema de corriente continua.
+
+4.12    Conector: Dispositivo destinado a establecer una conexión eléctrica entre dos o más conductores.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                              P á g i n a 2 | 18
+4.13    Empresa Distribuidora o Distribuidora: Empresa(s) distribuidora(s) concesionaria(s) del servicio
+        público de distribución o todo aquel que preste el servicio de distribución, ya sea en calidad de
+        propietario, arrendatario, usufructuario o que opere, a cualquier título, instalaciones de distribución
+        de energía eléctrica.
+
+4.14    Equipo eléctrico: Término aplicable a aparatos de maniobra, regulación, seguridad o control y a los
+        artefactos y accesorios que forman parte de una instalación eléctrica. Dependiendo de su forma
+        constructiva y características de resistencia a la acción del medio ambiente, se calificarán según los
+        tipos detallados a continuación y de acuerdo con el cumplimiento de la norma específica sobre la
+        materia:
+
+       4.14.1 Equipo abierto: Equipo que no cuenta con ningún tipo de protección contra el acceso de
+              materiales extraños, contra la entrada de agua o humedad, ni barreras que impidan alcanzar
+              partes energizadas. Su forma constructiva únicamente los hace aptos para ser instalados en
+              recintos techados y en ambientes secos y limpios, accesibles sólo a personal calificado. Lo
+              anterior corresponde a la clasificación IP00 del anexo 4.1 del Pliego Técnico Normativo RIC
+              N°04.
+
+       4.14.2 Equipo a prueba de goteo: Equipo construido de modo que, al quedar sometido a la caída
+              de gotas de agua, con una inclinación no superior a 15º, éstas no penetran en su interior. Lo
+              anterior corresponde a la clasificación IPX2 del anexo 4.1 del Pliego Técnico Normativo RIC
+              N°04.
+
+       4.14.3 Equipo a prueba de lluvia: Equipo construido de modo que, al quedar sometido a la acción
+              de una lluvia, con una inclinación de hasta 60º, ésta no penetra en su interior. Lo anterior
+              corresponde a la clasificación IPX4 del anexo 4.1 del Pliego Técnico Normativo RIC N°04.
+
+       4.14.4 Equipo a prueba de polvo: Equipo construido de modo que, al ser instalado en ambientes
+              con polvos en suspensión, éstos no penetren en su interior. Para la aplicación de esta
+              definición se debe considerar dos condiciones, las correspondientes al grado IP5X y al IP6X
+              del anexo 4.1 del Pliego Técnico Normativo RIC N°04.
+
+       4.14.5 Equipo a prueba de salpicaduras: Equipo construido de modo que, al quedar sometido a
+              la acción de salpicaduras de agua en cualquier dirección, ésta no penetra en su interior. Lo
+              anterior corresponde a la clasificación IPX4 del anexo 4.1 del Pliego Técnico Normativo RIC
+              N°04.
+
+       4.14.6 Equipo impermeable: Equipo construido de modo que pueda trabajar sumergido en agua
+              sin que ésta penetre en su interior. Para la aplicación de esta definición se debe considerar
+              dos condiciones de inmersión, las correspondientes al grado IPX7 y al IPX8 del anexo 4.1
+              del Pliego Técnico Normativo RIC N°04.
+
+4.15    Falla: Unión entre dos puntos a potencial diferente o ausencia temporal o permanente de la energía
+        al interior o exterior de una instalación, que provoca una condición anormal de funcionamiento de
+        ella, de alguno de sus circuitos o de parte de éstos. Estas fallas pueden ser de los tipos siguientes:
+
+       4.15.1 Cortocircuito: Falla en que su valor de impedancia es muy pequeño, lo cual causa una
+              circulación de corriente particularmente alta con respecto a la capacidad normal del circuito,
+              equipo o parte de la instalación que la soporta.
+
+       4.15.2 Falla a masa: Es la unión accidental que se produce entre un conductor activo y la cubierta
+              o bastidor metálico de un aparato, artefacto o equipo eléctrico.
+
+       4.15.3 Falla a tierra: Unión de un conductor activo con tierra o con equipos conectados a tierra.
+
+       4.15.4 Falla fugaz: Es aquella en que el agente que ocasiona la falla no deja evidencia ni rastro.
+              En estos casos generalmente el arco eléctrico originado en la falla hace desaparecer el
+              agente causante de la falla; en otros casos las condiciones ambientes ocasionan la pérdida
+              de evidencia.
+
+       4.15.5 Falla instantánea: Falla que tiene un tiempo de duración comprendido entre 0,5 y 30 ciclos.
+              1 ciclo corresponde a 1/50 segundos.
+
+       4.15.6 Falla permanente: Falla que tiene una duración suficiente como para que los parámetros
+              del circuito o parte del sistema en falla alcancen sus valores estables.
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                              P á g i n a 3 | 18
+       4.15.7 Falla transitoria: Falla que tiene tiempo de duración comprendido entre 30 ciclos y 3
+              segundos.
+
+       4.15.8 Microcorte: Corte de energía con un tiempo de duración comprendido entre 0,1 segundos
+              y 3 minutos.
+
+       4.15.9 Sobrecorriente: Corriente que sobrepasa el valor permisible en un circuito eléctrico; puede
+              ser provocada por cualquiera de las condiciones de falla definidas en los párrafos
+              precedentes o por una sobrecarga.
+
+       4.15.10 Sobretensión: Perturbación donde la tensión nominal de operación de un sistema eléctrico
+               se eleva superando los límites máximos permitidos, y que podría causar daño a las
+               instalaciones, artefactos y equipos conectados a él.
+
+4.16    Sistema de calentamiento integrado: Sistema completo formado por tuberías, tanques, elementos
+        calentadores, medios de transferencia de calor, aislamiento térmico, barreras contra la humedad,
+        cables no calefactores, reguladores de temperatura, señales de seguridad, cajas de empalmes,
+        canalizaciones y accesorios.
+
+4.17    Sistema de calentamiento por efecto pelicular: Sistema en el cual se genera calor en la superficie
+        interior de una envoltura de material ferromagnético instalada en la tubería o en el tanque.
+
+4.18    Sistema de calentamiento por impedancia: Sistema en el cual se genera calor en la pared de una
+        tubería o de un tanque haciendo que pase una corriente por la pared de esa tubería o tanque,
+        conectándola directamente a una fuente de alimentación de corriente alterna desde un transformador
+        de doble devanado.
+
+4.19    Sistema de calentamiento por inducción: Sistema en el cual se genera calor en la pared de una
+        tubería o de un tanque induciendo una corriente y produciendo efecto de histéresis en la pared de la
+        tubería o tanque, generado por una fuente externa aislada de corriente alterna.
+
+4.20    Superintendencia: Superintendencia de Electricidad y Combustibles.
+
+
+5       INSTALACIÓN DE EQUIPOS DE FUERZA
+
+5.1     Conceptos generales
+
+       5.1.1      Se considerará instalación de fuerza a toda aquella instalación en que la energía eléctrica se
+                  use preferentemente para obtener energía mecánica y/o para intervenir en algún proceso
+                  productivo industrial.
+
+       5.1.2      Los circuitos de fuerza deberán estar separados de los circuitos de otro tipo de consumos;
+                  sin embargo, podrán tener alimentadores o subalimentadores comunes.
+
+       5.1.3      En las instalaciones de fuerza se empleará como sistema de canalización alguno de los
+                  indicados en el Pliego Técnico Normativo RIC N°04, de acuerdo con las características del
+                  ambiente y de la instalación.
+
+       5.1.4      Los tableros o centros de control de motores, desde los cuales se protejan o comanden
+                  instalaciones de fuerza se construirán e instalarán de acuerdo con lo establecido en el Pliego
+                  Técnico Normativo RIC N°02.
+
+       5.1.5      Todo tablero de comando o centro de control de equipos, pertenecientes a una instalación
+                  de fuerza, deberá instalarse con vistas al equipo o máquina comandada.
+
+       5.1.6      Se exceptúan de la exigencia del punto 5.1.5 anterior, a aquellas máquinas o equipos que
+                  por razones de operación o de terreno deban instalarse en puntos remotos. En estos casos
+                  deberá existir un enclavamiento que impida alimentar el equipo cuando se esté trabajando
+                  en él. Este enclavamiento se implementará de alguna de las siguientes formas:
+
+                  a)    Enclavamiento instalado para ser operado desde un punto con vistas al equipo.
+                  b)    Un interruptor operado manualmente ubicado con vistas al equipo que la desconecte de
+                        la alimentación. Adicionalmente deberá tener la posibilidad de instalar un bloqueo
+                        mecánico.
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                               P á g i n a 4 | 18
+                  c)    Interruptor operado en forma manual, instalado en una ubicación remota sin vista al
+                        equipo, que lo desconecte de la alimentación de fuerza, cuya operación esté restringida
+                        sólo a personal autorizado. Para cumplir este fin se bloqueará la operación del
+                        interruptor mediante uno o más candados de seguridad y se seguirá un procedimiento
+                        establecido en forma escrita para bloquear o desbloquear este interruptor.
+
+5.2     Exigencias para los equipos de fuerza
+
+       5.2.1      Todos los equipos eléctricos y motores que formen parte de una instalación de fuerza
+                  deberán ser de un tipo adecuado al ambiente y condiciones de montaje en que se instalan,
+                  de acuerdo con lo indicado en el presente pliego técnico.
+
+       5.2.2      Los motores deben cumplir con las normas de seguridad, para esto deben cumplir con lo
+                  definido en el protocolo de análisis y/o ensayos de seguridad de productos eléctricos
+                  respectivo. En ausencia de este deberá cumplirse con lo establecido en las normas IEC
+                  60034-1, IEC 60034-5 y IEC 60034-8.
+
+       5.2.3      Todo motor deberá, traer marcada en forma legible e indeleble y colocada en un lugar
+                  fácilmente visible, una placa de características con a lo menos los siguientes datos:
+
+                  a) Nombre del fabricante o su marca registrada.
+                  b) Tensión nominal y corriente de plena carga.
+                  c) Frecuencia y número de fases.
+                  d) Temperatura ambiente nominal y elevación nominal de temperatura.
+                  e) Tiempo en que se alcanza la temperatura de régimen permanente partiendo en frío.
+                  f) Potencia nominal.
+                  g) Factor de potencia a potencia nominal.
+                  h) Número del certificado de aprobación entregado por un organismo competente.
+
+       5.2.4      Los motores de varias velocidades deberán tener indicadas la potencia nominal y la corriente
+                  de plena carga para cada velocidad.
+
+       5.2.5      Información al usuario:
+
+                  El instalador responsable de la instalación deberá entregar al usuario la información que le
+                  sea aplicable de la siguiente lista:
+
+                  a)    Corriente de arranque.
+                  b)    Número de serie de la máquina o marca de identificación.
+                  c)    Año de fabricación.
+                  d)    Referencia numérica de las normas aplicadas.
+                  e)    Características de funcionamiento específicas.
+                  f)    Sobrevelocidad admisible.
+                  g)    Temperatura ambiente máxima admisible.
+                  h)    Temperatura ambiente mínima admisible.
+                  i)    Altura sobre el nivel del mar para la cual está diseñada la máquina.
+                  j)    Masa total de la máquina en kg.
+                  k)    Torque de operación y torque de arranque.
+                  l)    Posición de trabajo (vertical u horizontal).
+                  m)    Clasificación térmica o calentamiento admisible (temperatura exterior máxima nominal).
+                  n)    Clase de régimen nominal de tensión. Si es un intervalo entre tensión A y tensión B,
+                        debe marcarse A-B. Si es para doble tensión debe marcarse como A/B.
+                  o)    Para las máquinas enfriadas por hidrógeno, presión del hidrógeno a la potencia nominal.
+                  p)    Para las máquinas de corriente alterna, la frecuencia nominal o intervalo de frecuencias
+                        nominales.
+                  q)    Para las máquinas de corriente alterna trifásica con más de tres puntos de conexión,
+                        instrucciones de conexión por medio de un esquema.
+                  r)    Para las máquinas de corriente continua con excitación independiente o con excitación
+                        en derivación y para las máquinas sincrónicas, la tensión de excitación nominal y la
+                        corriente de excitación nominal.
+                  s)    Para las máquinas de inducción con rotor bobinado, la tensión entre anillos de circuito
+                        abierto y corriente nominal del rotor.
+                  t)    Para los motores de corriente continua cuyo inducido esté previsto para tener suministro
+                        mediante convertidores estáticos de potencia, el código de identificación del convertidor
+                        estático de potencia.
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                P á g i n a 5 | 18
+                    u)    Para motores que no sobrepasen los 5 kW, el factor de potencia nominal y tensión
+                          alterna nominal en los bornes de entrada del convertidor estático de potencia, si ésta
+                    v)    es superior a la tensión directa nominal del circuito de inducido del motor y los niveles
+                          de ruido.
+
+         5.2.6      Los actuadores de partida de motores deberán estar marcados con el nombre del fabricante
+                    o su marca registrada, tensión nominal, corriente o potencia nominal, y todo otro dato
+                    necesario para indicar el tipo de motor para el cual son adecuados. Un actuador que tenga
+                    protecciones incorporadas deberá traer marcadas la corriente nominal de éstas y su rango
+                    de regulación.
+
+         5.2.7      Los terminales de los motores y los actuadores deberán estar adecuadamente marcados, de
+                    modo que sea posible identificar las conexiones correctas. Los terminales de motores
+                    deberán estar encerrados en una caja de conexiones destinada exclusivamente a este fin.
+                    Además, se deberá indicar en forma claramente legible e indeleble el torque de apriete de
+                    los bornes.
+
+         5.2.8      Las conexiones deben ser hechas dentro de la caja de conexiones, de modo que en ningún
+                    caso puedan recibir esfuerzos mecánicos, y los ductos o cables de la canalización deberán
+                    fijarse a esta caja mediante boquillas o prensas estopa de material resistente a grasas o
+                    aceites. La canalización que llegue a la bornera de motor deberá ser de tubería metálica
+                    flexible.
+
+  5.3     Condiciones de diseño
+
+         5.3.1      Como base para la determinación de la capacidad de transporte de corriente de conductores,
+                    capacidad y regulación de las protecciones, dimensionamiento de alimentadores, etc., se
+                    tomará la corriente indicada en la placa de características de los motores. Si se trata de
+                    motores de varias velocidades, se tomará la mayor de las corrientes indicadas en la placa,
+                    excepto en lo que se refiere a la regulación de las protecciones la que se fijará de acuerdo
+                    a la condición en que el motor esté trabajando. 1
+
+         5.3.2      Si se trata de motores de torque se utilizará como valor de referencia la corriente de rotor
+                    trabado. En el anexo 7.1 de este pliego se muestran características de los motores más
+                    usuales.
+
+  5.4     Condiciones de instalación de los motores
+
+         5.4.1      Los motores se deben instalar en condiciones que permitan una adecuada ventilación y un
+                    fácil mantenimiento de acuerdo con las recomendaciones propias del fabricante. Además,
+                    todo motor debe ser instalado con su correspondiente soporte antivibratorio y/o sistema de
+                    aislación acústica.
+
+         5.4.2      Los motores abiertos que tengan colector o anillos rozantes no podrán instalarse en
+                    atmósferas explosivas o en lugares en que existan materiales combustibles.
+
+         5.4.3      En ambientes en que existan polvos o fibras en suspensión y que éstos puedan depositarse
+                    sobre los motores en cantidades que impidan su normal ventilación o enfriamiento, deberán
+                    utilizarse motores cerrados, que no se sobrecalienten en dichas condiciones, y su instalación
+                    deberá realizarse en conformidad a lo dispuesto en el Pliego Técnico Normativo RIC N°12.
+                    Para casos extremos se deberá instalar un sistema cerrado de ventilación para él o los
+                    motores, o se les instalará en un recinto separado, a prueba de polvo.
+
+         5.4.4      Se deberán cumplir con las indicaciones de montaje, operación y mantenimiento de la
+                    máquina suministradas por el fabricante, incluyendo la posición.
+
+         5.4.5      Las carcasas de las máquinas eléctricas rotativas deben ser conectadas sólidamente a tierra.
+
+         5.4.6      Queda totalmente prohibida la utilización de motores abiertos en lugares accesibles a
+                    personas o animales.
+
+         5.4.7      La capacidad de la máquina se debe calcular teniendo en cuenta la corrección por la altura
+                    sobre el nivel del mar donde va a operar.
+
+         5.4.8      El motor o generador debe ser apropiado para el tipo de uso y condiciones ambientales del
+                    lugar donde opere.
+
+1 Se agregó texto eliminado en la versión del PDF publicado el 12.01.2021.
+  Pliego Técnico Normativo RIC N° 07
+  SEC - División de Ingeniería de Electricidad                                                 P á g i n a 6 | 18
+       5.4.9      Los sistemas accionados por motores eléctricos que impliquen riesgos mecánicos para las
+                  personas en que su control de operación no esté al alcance del operario, deben tener un
+                  sistema de parada de emergencia, cercano y a la vista del operario. Igualmente, estas
+                  paradas de emergencia deben instalarse en bandas transportadoras cada 20 metros como
+                  máximo, parques de juegos mecánicos por cada equipo, y en las demás máquinas que
+                  involucren rodillos y elementos cortantes.
+
+       5.4.10 Los sistemas de acoplamiento deberán contar con una barrera de protección que evite el
+              contacto accidental con el usuario, y su montaje y desmontaje sea por medio de una
+              herramienta.
+
+       5.4.11 Todo motor trifásico o monofásico, cuya corriente nominal es igual o superior a 3 Amperes,
+              debe tener un protector termomagnético y un guardamotor dedicados (exclusivos para el
+              motor o máquina).
+
+5.5     Dimensionamiento de conductores
+
+       5.5.1      La sección mínima de los conductores empleados para alimentar motores fijos de potencia
+                  nominal mayor a 3 HP será de 2,5 mm2.
+
+       5.5.2      La sección de los conductores que alimenten a un motor de régimen permanente será tal
+                  que permita asegurar una capacidad de transporte, por lo menos, igual a 1,25 veces la
+                  corriente de plena carga del motor.
+
+       5.5.3      La sección de los conductores que alimenten a un motor sea éste de régimen periódico,
+                  intermitente o de breve duración, será tal que asegure una capacidad de transporte como
+                  mínimo igual a la corriente de plena carga afectada por un factor determinado de acuerdo
+                  con la tabla Nº7.1. Estos factores aplican sólo para los accionamientos tradicionales de
+                  motores.
+
+                Tabla Nº7.1: Factores de dimensionamiento de alimentación a motores de régimen no
+                                                   permanente
+                                                                        Período de funcionamiento (*)
+                                                                                                  Más de
+                                     Tipo de régimen                  5        15       30 – 60
+                                                                                                      60
+                                                                   minutos   minutos minutos      minutos
+                   Breve duración (operación de válvulas o
+                                                                      1,1        1,2          1,5
+                   descenso de rodillos y otros similares)
+                   Intermitentes       (bombas,      ascensores,
+                   montacargas, puentes levadizos, máquinas          0,85        0,85         0,9              1,4
+                   herramientas, tornamesas, etc.)
+                   Periódicos (rodillos, laminadores, etc.)          0,85        0,9         0,95              1,4
+                   Variables                                          1,1        1,2         1,5                2
+
+                (*) Los tiempos de funcionamiento indicados son los períodos en los cuales los motores, por
+                su diseño, alcanzan la temperatura nominal de trabajo y pueden operar; cumplido este período
+                necesitan un intervalo de refrigeración.
+
+       5.5.4      La sección de los conductores conectados al rotor de un motor de rotor bobinado se fijará de
+                  acuerdo con los puntos 5.5.2 o 5.5.3 anteriores según corresponda, considerando en este
+                  caso la corriente nominal del rotor.
+
+       5.5.5      La sección de los conductores que alimenten a un grupo de motores de régimen permanente
+                  será tal que asegure una capacidad de transporte como mínimo, igual a 1,25 veces la
+                  corriente de plena carga del motor de mayor potencia, más la suma de las corrientes de
+                  plena carga de todos los motores restantes. Para todos los casos se deberá cumplir con lo
+                  dispuesto en el Pliego Técnico Normativo RIC N°04.
+
+       5.5.6      En grupos de motores en que existan motores de régimen permanente, periódico,
+                  intermitente y/o de breve duración, la sección de los conductores que alimentan al grupo
+                  deberá permitir una capacidad de transporte para una corriente que se determina como
+                  sigue:
+
+                  a)    La suma de las corrientes de plena carga de los motores de régimen permanente, más
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                              P á g i n a 7 | 18
+                  b)    La suma de las corrientes de plena carga de los motores de régimen no permanente,
+                        afectada por el factor que corresponda, determinado de acuerdo con la tabla Nº7.1, más
+                  c)    0,25 veces la corriente de plena carga del motor de mayor potencia afectada por el
+                        factor correspondiente de acuerdo con la tabla Nº7.1 si el motor no es de régimen
+                        permanente. Para todos los casos se deberá cumplir con lo dispuesto en el Pliego
+                        Técnico Normativo RIC N°04.
+
+       5.5.7      Si en grupos de motores existen enclavamientos que impidan el funcionamiento simultáneo
+                  de dos motores o de dos grupos de motores, la sección de los conductores se determinará
+                  tomando en cuenta sólo a aquellos que puedan funcionar simultáneamente.
+
+       5.5.8      La sección de los conductores que alimenten a una máquina de varios motores y otro tipo de
+                  consumo se fijará de modo tal que tengan una capacidad de transporte como mínimo igual
+                  a la corriente indicada en la placa de la máquina.
+
+       5.5.9      La sección de alimentadores y subalimentadores que den energía a instalaciones de fuerza
+                  o combinación de instalaciones de fuerza y otros consumos se determinará de acuerdo con
+                  lo establecido en el Pliego Técnico Normativo RIC N°03.
+
+       5.5.10 Todo motor se considerará de régimen permanente, salvo que por las condiciones de
+              proceso u operación sea imposible que trabaje en forma permanente.
+
+
+5.6     Protecciones y comandos de motores
+
+       5.6.1      Protecciones de sobrecarga
+
+                 5.6.1.1      Los conductores de circuito, los motores y los aparatos de control de motores
+                              deben protegerse de sobrecalentamientos debidos a sobrecargas, originadas
+                              durante la marcha del motor o provocadas por fallas en la partida. La protección de
+                              sobrecarga no protegerá contra cortocircuitos o fallas a tierra.
+
+                 5.6.1.2      Todo motor de régimen permanente cuya potencia sea superior a 1 HP deberá
+                              protegerse, contra las sobrecargas, mediante un dispositivo de protección que
+                              responda a la corriente del motor. Este protector tendrá una capacidad nominal o
+                              estará regulado a no más de 1,25 veces la corriente nominal del motor si se trata
+                              de motores con factor de servicio no inferior a 1,15 o, a no más de 1,15 veces la
+                              corriente nominal del motor para todo otro caso.
+
+                 5.6.1.3      En caso de que a través del protector no circule toda la corriente de carga del motor,
+                              como, por ejemplo, si el protector queda incorporado a la conexión triángulo de los
+                              enrollados, el protector deberá regularse o tener una capacidad nominal de
+                              acuerdo con la corriente que por él circule, cumpliendo respecto de esta corriente
+                              las condiciones establecidas en el punto 5.6.1.2 anterior.
+
+                 5.6.1.4      Todo motor de régimen permanente de potencia nominal inferior a 1 HP y partida
+                              manual que tenga su comando al alcance de la vista se considerará
+                              suficientemente protegido por las protecciones de cortocircuito y de falla a tierra del
+                              circuito, siempre que éstas cumplan con lo indicado en la sección 5.6.2 del presente
+                              pliego.
+
+                 5.6.1.5      Los motores de régimen permanente de potencia inferior a 1 HP y partida
+                              automática se deberán proteger contra la sobrecarga en la forma indicada en los
+                              puntos 5.6.1.2 o 5.6.1.3 del presente pliego.
+
+                 5.6.1.6      No obstante, lo indicado en el punto 5.6.1.5 anterior, se considerará a este tipo de
+                              motores suficientemente protegido contra la sobrecarga y no necesitarán de
+                              protector si forman parte de un equipo que normalmente no está sujeto a
+                              sobrecargas, o el equipo cuenta con otros dispositivos de seguridad que eviten la
+                              sobrecarga. En estos casos, el equipo deberá tener una placa que indique que
+                              cuenta con dichos dispositivos de protección.
+
+                 5.6.1.7      En los motores de varias velocidades, cada conexión de enrollados se considerará
+                              en forma independiente para los efectos de dimensionar las protecciones.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                   P á g i n a 8 | 18
+                 5.6.1.8      Los motores usados en condiciones de régimen de breve duración, intermitente o
+                              periódico se considerarán protegidos contra la sobrecarga por las protecciones de
+                              cortocircuito y de falla a tierra, siempre que estas cumplan lo establecido en la
+                              sección 5.6.2 del presente pliego. Se considerará como régimen permanente a todo
+                              motor, salvo que por las condiciones de uso o de proceso sea imposible que pueda
+                              trabajar en forma permanente.
+
+                 5.6.1.9      Se deberá instalar un elemento de protección a la sobrecarga en cada conductor
+                              activo de la alimentación al motor.
+
+                 5.6.1.10     Los dispositivos de protección a la sobrecarga al operar deberán interrumpir la
+                              circulación de corriente en el motor.
+
+       5.6.2      Protecciones de cortocircuito, diferenciales y asimetría.
+
+                 5.6.2.1      Todo motor deberá contar con una protección de cortocircuito. Esta protección se
+                              dimensionará de modo tal que sea capaz de soportar sin operar, la corriente de
+                              partida del motor.
+
+                 5.6.2.2      La capacidad nominal de las protecciones de cortocircuito de un motor se
+                              dimensionará comparando la característica de la corriente de partida y el
+                              correspondiente valor durante el período de aceleración del motor o máquina, si es
+                              que el motor parte acoplado a su carga, con la curva de respuesta de la protección
+                              seleccionada de modo que ésta no opere bajo condiciones normales de partida.
+
+                 5.6.2.3      En los casos en que el fabricante de un equipo indique valores máximos para los
+                              dispositivos de protección de éste, o bien sobre los motores del equipo se indiquen
+                              dichos valores máximos, éstos no deberán sobrepasarse aun cuando de acuerdo
+                              con el párrafo precedente sea permisible un valor superior.
+
+                 5.6.2.4      Un grupo de motores de potencia individual no superior a 1 HP podrá tener una
+                              protección de cortocircuito única si se cumplen las condiciones siguientes:
+
+                              a)    La protección no podrá tener una capacidad nominal superior a 16 A.
+                              b)    La corriente nominal de cada motor no deberá exceder 8 A.
+                              c)    Se cumpla el punto 5.6.1.4 de este pliego, si procede.
+                              d)    Las protecciones individuales de sobrecarga deben cumplir la sección 5.6.1
+                                    de este pliego.
+
+                 5.6.2.5      Se aceptará que las protecciones de cortocircuito, de falla a tierra y de sobrecarga
+                              en marcha estén combinadas en un único dispositivo, en donde la capacidad
+                              nominal o la regulación de ésta proporcione protección de sobrecarga en marcha
+                              de acuerdo con las condiciones exigidas en la sección 5.6.1 de este pliego.
+
+                 5.6.2.6      Las protecciones de circuitos de motores deberán tener dispositivos de protección
+                              que actúen sobre todos los conductores activos.
+
+                 5.6.2.7      Para máquinas de varios motores o en que existan consumos combinados se
+                              aceptará una única protección de cortocircuito, cuya capacidad nominal no deberá
+                              exceder el valor señalado en la placa de la máquina.
+
+                 5.6.2.8      Para motores o cargas trifásicas consideradas críticas se debe incluir una
+                              protección de asimetría, sin embargo, será obligatoria para todos los motores de 5
+                              o más HP y dicha protección podrá ser común dentro de un tablero de control de
+                              máquina con múltiples motores.
+
+                 5.6.2.9      Todo motor deberá contar con un protector diferencial.
+
+                 5.6.2.10 Los centros de control de motores (CCM) deberán contar con protecciones de
+                          sobretensión permanente basadas en la norma UNE-EN 50550 y protecciones de
+                          sobretensión transitorias basadas en la norma IEC 61643-11.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 9 | 18
+       5.6.3      Partidores e interruptores
+
+                 5.6.3.1      Los motores podrán tener sistemas de partida directa, indirecta y con tensión
+                              reducida. Se entenderá por partida directa a aquella en que en el instante de partida
+                              se aplica a los bobinados del motor, conectados en su conexión normal de
+                              funcionamiento, la tensión de la red en conexión triángulo para motores trifásicos;
+                              por partida indirecta para motores trifásicos a aquella donde existe conexión
+                              temporal en la partida de estrella a triángulo; con tensión reducida a aquella en que
+                              mediante algún dispositivo adicional se aplica a los bobinados una tensión inferior
+                              a la de la red o se altera transitoriamente su conexión normal de funcionamiento.
+
+                 5.6.3.2      Las empresas distribuidoras de electricidad fijarán en sus respectivas zonas, la
+                              potencia máxima de los motores, alimentados desde empalmes en baja tensión,
+                              que podrán tener partida directa, de modo de lograr que la corriente de partida no
+                              produzca perturbaciones en el funcionamiento de instalaciones vecinas. Sin
+                              embargo, la potencia máxima de los motores determinada por la distribuidora no
+                              podrá ser inferior a 3 kW. En el caso que el usuario no esté de acuerdo con la
+                              potencia determinada por la empresa distribuidora podrá reclamar ante la
+                              Superintendencia en los términos del artículo 3° N°17 de la Ley N°18.410.
+
+                 5.6.3.3      Para instalaciones conectadas a empalmes en media tensión y que cuenten con
+                              motores cuya potencia sea superiores a 3kW, el instalador a cargo del proyecto y
+                              la empresa distribuidora, de común acuerdo, deberán determinar la máxima
+                              potencia del motor que pueda tener partida directa, en función a la capacidad
+                              nominal y otras características del transformador que las alimente, considerando
+                              que la partida directa del motor no debe provocar perturbaciones en el resto de la
+                              instalación, en particular, no debe provocar problemas de parpadeo en los circuitos
+                              de alumbrado ni perturbaciones en los circuitos de procesamiento automático de
+                              datos. En caso de desacuerdo la Superintendencia decidirá en los términos del
+                              artículo 3° N°17 de la Ley N°18.410.
+
+                 5.6.3.4      Se entenderá por partidor a aquel dispositivo de comando que permite hacer partir
+                              o detener un motor; la partida podrá ser directa o a tensión reducida.
+                              Eventualmente el partidor puede tener incluidas las protecciones de sobrecarga.
+
+                 5.6.3.5      Los partidores podrán hacer partir o detener el motor y deberán tener una
+                              capacidad de ruptura suficiente como para abrir la corriente de rotor trabado.
+
+                 5.6.3.6      Los motores fijos de potencias inferiores a 100 W de funcionamiento permanente y
+                              de alta impedancia, tales como motores de reloj, no necesitan de un partidor y
+                              podrán ser conectados desde el protector termomagnético del circuito o mediante
+                              un enchufe.
+
+                 5.6.3.7      Los motores portátiles de 200 W o menos no necesitan un partidor y podrán ser
+                              comandados mediante sus enchufes.
+
+                 5.6.3.8      Cada motor deberá tener su partidor individual. Este podrá ser un actuador de
+                              "partida y parada", un actuador estrella - triángulo, un autotransformador, un
+                              reóstato u otro medio electrónico.
+
+                 5.6.3.9      Todo circuito deberá tener un interruptor que permita desconectar el motor y a su
+                              partidor.
+
+                 5.6.3.10     El interruptor deberá ubicarse en un punto en que quede con vistas al partidor del
+                              motor y deberá ser fácilmente accesible.
+
+                 5.6.3.11     Para motores de partida directa el interruptor puede ser empleado como partidor,
+                              siempre que esté ubicado con vistas al motor.
+
+                 5.6.3.12     El interruptor que desconecta al motor del circuito deberá interrumpir todos los
+                              conductores activos de la alimentación.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 10 | 18
+                 5.6.3.13     Cuando la instalación consista en un único motor, la protección del tablero de
+                              distribución podrá usarse como interruptor de desconexión, siempre que esté
+                              ubicado con vistas al motor, y que interrumpa todos sus conductores activos.
+
+                 5.6.3.14     Los motores deben estar protegidos contra la falta de tensión por un dispositivo de
+                              corte automático de la alimentación, cuando el arranque espontáneo del motor,
+                              como consecuencia del restablecimiento de la tensión, pueda provocar accidentes,
+                              o perjudicar el motor. Dicho dispositivo puede formar parte de la protección contra
+                              las sobrecargas o del de arranque, y puede proteger a más de un motor si se da
+                              una de las condiciones siguientes:
+
+                              a)    Los motores por proteger estén instalados en un mismo local y la suma de
+                                    potencias absorbidas no es superior a 10 kilowatt.
+                              b)    Los motores por proteger estén instalados en un mismo local y cada uno de
+                                    ellos queda automáticamente en el estado inicial de arranque después de una
+                                    falta de tensión. Cuando el motor arranque automáticamente en condiciones
+                                    preestablecidas, no se exigirá el dispositivo de protección contra la falta de
+                                    tensión, pero debe quedar excluida la posibilidad de un accidente en caso de
+                                    arranque espontáneo. Si el motor tuviera que llevar dispositivos limitadores de
+                                    la potencia absorbida en el arranque, es obligatorio, para quedar incluidos en
+                                    la anterior excepción, que los dispositivos de arranque vuelvan
+                                    automáticamente a la posición inicial al originarse una falta de tensión y
+                                    parada del motor.
+
+       5.6.4      Circuitos de control de motores
+
+                 5.6.4.1      Se entenderá por circuito de control de motores a aquel circuito que lleva señales
+                              eléctricas de mando y monitoreo para el motor o conjunto de motores, pero a través
+                              del cual no circula la corriente de alimentación.
+
+                 5.6.4.2      Los conductores y elementos del circuito de control que estén contenidos dentro
+                              de la caja del partidor o del equipo, se considerarán protegidos por las protecciones
+                              del motor.
+
+                 5.6.4.3      Los conductores y elementos de control pertenecientes a un circuito montado fuera
+                              de la caja del equipo o partidor deberán protegerse con protecciones de
+                              cortocircuito cuya capacidad se fijará de acuerdo con la capacidad de transporte
+                              de corriente de los conductores o la potencia de consumo de dichos elementos.
+
+                 5.6.4.4      No obstante, lo indicado en el punto 5.6.4.3 anterior se podrá prescindir de la
+                              protección separada del circuito de control, donde la capacidad nominal o la
+                              regulación de las protecciones del motor no excedan en dos veces la capacidad de
+                              transporte de corriente de los conductores de control o en donde una apertura del
+                              circuito de control pueda crear riesgos superiores como en el caso de una bomba
+                              de incendio u otros similares.
+
+                 5.6.4.5      No será exigencia que los circuitos de control estén conectados a la tierra de
+                              servicio. Sin embargo, donde esta conexión sea necesaria, el circuito se dispondrá
+                              de tal manera que una conexión accidental a tierra no haga partir el o los motores
+                              controlados.
+
+                 5.6.4.6      Los circuitos de control se canalizarán mediante alguno de los métodos prescritos
+                              en el Pliego Técnico Normativo RIC N°04, según el ambiente y condiciones de
+                              montaje en cada caso.
+
+                 5.6.4.7      Los circuitos de control deben contar con un interruptor que los separe de su fuente
+                              de alimentación. En donde se usa, además de la alimentación principal, una fuente
+                              independiente para alimentación exclusiva del circuito de control, dicho interruptor
+                              deberá abrir ambas fuentes, simultáneamente, o se colocarán juntos dos
+                              interruptores para abrir cada alimentación.
+
+                 5.6.4.8      Si se usa un transformador para obtener tensión reducida para los circuitos de
+                              control, este transformador deberá ser desconectado de la alimentación por el
+                              interruptor indicado en el punto 5.6.4.7 anterior.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 11 | 18
+6       INSTALACIÓN DE CONDENSADORES
+
+6.1     Exigencias generales
+
+       6.1.1      Todos los condensadores llevarán una placa de características con el nombre del fabricante,
+                  tensión nominal, frecuencia, kVAR o amperes, número de fases y, si lleva líquido inflamable,
+                  la cantidad y tipo del líquido; si contienen líquido no inflamable, también debe ser indicado.
+                  La placa de características indicará además si el condensador lleva instalado un dispositivo
+                  de descarga en el interior de la carcasa.
+
+       6.1.2      Los condensadores serán accesibles únicamente a personas autorizadas y calificadas. Se
+                  ubicarán o protegerán de modo que no queden expuestos a contacto accidental de personas
+                  o materiales conductores con las partes energizadas.
+
+       6.1.3      Las carcasas de los condensadores deberán ser puestas a tierra cuando sean metálicas.
+
+       6.1.4      Todos los condensadores deberán ser conectados al sistema eléctrico a través de
+                  resistencias de inserción.
+
+6.2     Condensadores hasta 1.000 V nominal
+
+       6.2.1      Los condensadores tendrán medios para descargar la energía almacenada.
+
+       6.2.2      La tensión residual de un condensador será reducida a 75 V nominal o menos dentro de 3
+                  minutos, o a 50 V o menos dentro de 5 minutos, a partir de su desconexión de la fuente de
+                  alimentación. Dicha magnitud de tensión no debe representar un riesgo para el contacto
+                  directo con una persona. Esta información deberá estar contenida en la señalética de
+                  seguridad del tablero que los contenga.
+
+       6.2.3      El circuito de descarga estará permanentemente conectado a los terminales del condensador
+                  o del banco de condensadores, o equipado con un medio automático de conexión de dicho
+                  circuito a los terminales del banco de condensadores cuando se desconecten de la fuente
+                  de alimentación. No se permitirá utilizar medios manuales para conectar o desconectar el
+                  circuito de descarga.
+
+       6.2.4      La capacidad de los conductores del circuito de los condensadores no será menor al 135%
+                  de la corriente nominal del condensador. La capacidad de los conductores que conecten un
+                  condensador con los terminales de un motor o los conductores de un circuito de motores no
+                  será menor a 1/3 de la capacidad de los conductores del circuito del motor y en ningún caso
+                  menor al 135% de la corriente nominal del condensador.
+
+       6.2.5      Para cada banco de condensadores, se instalará en cada conductor activo, un dispositivo de
+                  protección de sobrecorriente. La capacidad nominal o el ajuste del dispositivo de
+                  sobrecorriente será tan baja como sea posible.
+
+                  No se requerirá un dispositivo de protección de sobrecorriente independiente para un
+                  condensador conectado en el lado de la carga del dispositivo de protección por sobrecarga
+                  de un motor.
+
+       6.2.6      En cada conductor activo, de cada banco de condensadores, se instalará un medio de
+                  desconexión, que cumplirá con los siguientes requisitos:
+
+                  a)    El medio de desconexión abrirá simultáneamente todos los conductores activos.
+                  b)    Se permitirá que el medio de desconexión desconecte el condensador de la línea como
+                        una maniobra normal.
+                  c)    La capacidad nominal del medio de desconexión no será menor al 135% de la corriente
+                        nominal del condensador.
+
+                  No se requerirá un medio de desconexión independiente para el condensador conectado en
+                  el lado de la carga del dispositivo de protección por sobrecarga de un motor.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                               P á g i n a 12 | 18
+6.3     Condensadores de tensión nominal superior a 1.000 V
+
+       6.3.1      Para operar (conectar y desconectar) los condensadores se utilizarán desconectadores
+                  accionados en grupo que cumplan lo siguiente:
+
+                  a)    Soportar continuamente por lo menos el 135% de la corriente nominal de la instalación
+                        del condensador;
+                  b)    Interrumpir la corriente de carga máxima continua de cada condensador, banco de
+                        condensadores o instalación de condensadores que sean desconectados como una
+                        unidad;
+                  c)    Soportar la máxima corriente de arranque, incluidas las contribuciones de instalaciones
+                        de condensadores adyacentes;
+                  d)    Soportar las corrientes producidas por fallas de los condensadores en el lado del
+                        desconectador.
+
+       6.3.2      Se instalará un medio que permita seccionar de todas las fuentes de tensión cada
+                  condensador, banco de condensadores o instalaciones de condensadores que sean puestos
+                  fuera de servicio como una unidad. Los medios de aislamiento establecerán una distancia
+                  visible en el circuito eléctrico, adecuada a la tensión de funcionamiento.
+
+       6.3.3      Protección de Sobrecorriente
+
+                  a)    Se instalará un medio para detectar e interrumpir cualquier corriente de falla que pudiera
+                        provocar presiones peligrosas dentro de algún condensador.
+                  b)    Para este fin se permitirá utilizar dispositivos monopolares o multipolares. En caso del
+                        uso de dispositivos monopolares, la protección deberá actuar simultáneamente sobre
+                        los conductores activos (fase y la tierra de servicio).
+                  c)    Se permitirá proteger los condensadores individualmente o en grupos.
+
+       6.3.4      Se instalará un medio para reducir la tensión residual de un condensador en conformidad
+                  con lo indicado en el punto 6.2.2 de este pliego.
+
+       6.3.5      El circuito de descarga estará conectado permanentemente a los terminales del condensador
+                  o banco de condensadores, o provisto con un medio automático de conexión para conectarse
+                  a los terminales del banco de condensadores cuando se desconecten de la fuente de
+                  alimentación.
+
+       6.3.6      Los condensadores que no lleven alguna indicación de temperatura máxima admisible no se
+                  podrán utilizar en lugares donde la temperatura ambiente sea 50 °C o mayor.
+
+       6.3.7      Para la utilización de condensadores por encima de los 2.000 m.s.n.m. se deberán consultar
+                  las especificaciones técnicas emitidas por el fabricante para esta situación. En ausencia de
+                  éstas se deberán respetar las indicaciones de la norma IEC 60831-1.
+
+
+7       INSTALACIÓN DE EQUIPOS DE CLIMATIZACIÓN
+
+7.1     Exigencias generales
+
+       7.1.1      Se considerará instalación de climatización a toda aquella instalación en que la energía
+                  eléctrica se usa para variar la temperatura ambiental de recintos.
+
+       7.1.2      Los circuitos de climatización deberán estar separados de los circuitos de otro tipo de
+                  consumos, sin embargo, podrán tener alimentadores o subalimentadores comunes.
+
+       7.1.3      Los equipos de climatización que necesiten de motores para su funcionamiento se
+                  conectarán a circuitos de climatización, salvo que las características del equipo hagan
+                  necesaria una conexión de estos consumos a circuitos independientes.
+
+       7.1.4      Las máquinas que necesiten para su funcionamiento de elementos calefactores, pero cuya
+                  finalidad corresponda a la clasificación de consumo de fuerza, podrán conectarse a circuitos
+                  de fuerza, salvo que las características del equipo hagan necesaria una conexión separada
+                  de los elementos calefactores.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 13 | 18
+7.2     Exigencias para los equipos de climatización
+
+       7.2.1      Todos los equipos eléctricos que forman parte de una instalación de climatización deberán
+                  ser adecuados al ambiente y condiciones de montaje en que se instalen, de acuerdo con lo
+                  indicado en el presente pliego técnico.
+
+       7.2.2      Los equipos eléctricos de climatización de ambientes, que estén expuestos a daños físicos,
+                  se deberán proteger adecuadamente, de acuerdo con las condiciones particulares a las que
+                  estén expuestos.
+
+       7.2.3      Los equipos eléctricos de climatización de ambientes serán instalados de manera que exista
+                  la distancia mínima requerida, entre el equipo y los materiales combustibles adyacentes, tal
+                  distancia será la indicada en la ficha técnica del equipo y se complementará con el estudio
+                  particular del proyecto eléctrico y/o climatización, teniendo presente además lo establecido
+                  en el Pliego Técnico Normativo RIC N°12.
+
+       7.2.4      Todo equipo eléctrico usado en climatización deberá tener una placa de características en
+                  que se indiquen a lo menos los siguientes datos:
+
+                  a)    Nombre del fabricante o su marca registrada.
+                  b)    Tensión nominal y corriente de plena carga.
+                  c)    Potencia nominal.
+
+       7.2.5      Si el equipo cuenta, para su funcionamiento, con un motor de una potencia superior a 100
+                  W, deberán indicarse separadamente los datos de los calefactores tal como se indicó
+                  anteriormente, agregando los siguientes datos del motor:
+
+                  a)    Tensión nominal y corriente de plena carga.
+                  b)    Frecuencia.
+                  c)    Velocidad en r.p.m.
+                  d)    Factor de potencia.
+
+       7.2.6      La placa de características deberá ser fácilmente accesible y visible con el equipo instalado
+                  en condiciones normales de uso.
+
+       7.2.7      Los equipos móviles deberán entregarse con un cordón de una longitud no inferior a 2 m,
+                  adecuado al uso que se les dará.
+
+       7.2.8      Todo equipo de climatización, de potencia superior a 1 kW, deberá contar con un interruptor
+                  incorporado a él, que corte todas sus líneas activas, o se conectará al circuito a través de un
+                  tablero de comando.
+
+7.3     Circuitos
+
+       7.3.1      Los circuitos de enchufes de climatización para alimentar dos o más climatizadores tendrán
+                  capacidades nominales de 16, 20, 25 o 32 A, siempre que los enchufes de estos circuitos
+                  queden protegidos ante una sobrecarga por las protecciones correspondientes.
+
+       7.3.2      La cantidad de enchufes en cada circuito de climatización se fijará tomando en cuenta la
+                  capacidad nominal del circuito y la potencia unitaria de cada equipo calefactor que se conecte
+                  a él.
+
+       7.3.3      Los equipos de potencias unitarias superiores a las capacidades de los circuitos señalados
+                  en el punto 7.3.1 precedente se deberán alimentar a través de un tablero de comando.
+
+       7.3.4      Los conductores de alimentación de circuitos de climatización se dimensionarán de modo de
+                  asegurar una capacidad de transporte de corriente no inferior a 1,25 veces la corriente de
+                  carga del circuito. En todo caso, la sección mínima será de 2,5 mm2.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                P á g i n a 14 | 18
+       7.3.5      Los equipos de climatización que necesiten de conductores de alimentación de temperatura
+                  de servicio superior a 60 ºC deberán tenerlo indicado clara y permanentemente. Esta
+                  indicación deberá ser visible estando el equipo instalado como en condiciones normales de
+                  uso.
+
+       7.3.6      Las protecciones de los circuitos de climatización deberán dimensionarse de modo de
+                  asegurar que los conductores de alimentación del circuito queden protegidos contra
+                  sobrecargas y cortocircuitos.
+
+       7.3.7      En los circuitos de climatización se deberán adoptar algunas de las medidas de protección
+                  contra tensiones de contacto peligrosas indicadas en el Pliego Técnico Normativo RIC N°05.
+
+7.4     Protecciones y comandos
+
+       7.4.1      Los dispositivos de desconexión de los equipos de calefacción deberán instalarse con vistas
+                  al equipo controlado o en el frontis del mismo equipo.
+
+       7.4.2      Se podrá usar como dispositivo de desconexión para un equipo de climatización el interruptor
+                  o el protector termomagnético del circuito, siempre que estén a la vista del equipo y
+                  fácilmente accesible.
+
+       7.4.3      Los dispositivos de interrupción controlados térmicamente y la combinación de termostatos
+                  e interruptores controlados manualmente podrán utilizarse simultáneamente para controles
+                  y medio de desconexión, si cumplen con todas las condiciones siguientes:
+
+                  a)    Deberán estar provistos de una marca para la posición de "apagado".
+                  b)    Se desconectan directamente todos los conductores activos cuando se colocan
+                        manualmente en la posición de "apagado".
+                  c)    Estar diseñados de tal forma que el circuito no pueda ser energizado automáticamente
+                        después de que el dispositivo ha sido colocado manualmente en la posición "apagado".
+
+       7.4.4      Cada uno de los enchufes destinados a servir equipos de climatización deberán estar en
+                  concordancia con su respectiva protección termomagnética, en relación con la corriente
+                  nominal de ambos elementos.
+
+       7.4.5      Todos los circuitos destinados a servir equipos de climatización deberán contar con
+                  protección termomagnética y protección diferencial, debidamente coordinadas y protegidas
+                  respectivamente.
+
+7.5     Canalizaciones
+
+       7.5.1      Los circuitos de climatización se canalizarán en alguno de los sistemas indicados en la
+                  sección 7 del Pliego Técnico Normativo RIC N°04.
+
+       7.5.2      En recintos o ambientes en que la temperatura exceda de 30 ºC, se deberán aplicar los
+                  factores de corrección de capacidad de transporte de corriente indicados en el punto 6.2.5
+                  del Pliego Técnico Normativo RIC N°04.
+
+7.6     Equipo de calentamiento eléctrico fijo para tuberías y tanques.
+
+       7.6.1      Instalación
+
+                 7.6.1.1      Los equipos eléctricos para el calentamiento de tuberías y tanques estarán
+                              aprobados como adecuados para su uso si cumplen con:
+
+                              a)    Estar preparados para el entorno físico, químico y térmico.
+                              b)    Ser instalados siguiendo los planos e instrucciones del fabricante.
+
+                 7.6.1.2      El equipo eléctrico de calentamiento será instalado de modo que esté protegido
+                              contra los daños físicos.
+
+                 7.6.1.3      Las superficies externas de los equipos de calentamiento de tuberías y tanques
+                              que funcionen a temperaturas superiores a 60 °C, estarán físicamente protegidas,
+                              separadas o térmicamente aisladas para proteger a las personas del contacto con
+                              las mismas en el área.
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                  P á g i n a 15 | 18
+                 7.6.1.4      La presencia de los equipos eléctricos de calentamiento en tuberías y tanques será
+                              advertida instalando avisos de señales de precaución u otras señales adecuadas,
+                              a intervalos frecuentes a lo largo de la tubería o tanque.
+
+       7.6.2      Elementos de calentamiento por resistencia
+
+                 7.6.2.1      Los elementos de calentamiento por resistencia serán sujetados a la superficie que
+                              se quiera calentar por medios que no sean los aislantes térmicos.
+
+                 7.6.2.2      Cuando el elemento de calentamiento no esté en contacto directo con la tubería o
+                              tanque que se quiera calentar, se instalará un medio adecuado que evite el
+                              aumento de temperatura del elemento calentador, a no ser que el diseño del
+                              conjunto de calentamiento sea tal que no supere sus límites de temperatura.
+
+                 7.6.2.3      Los elementos calentadores y sus conjuntos no serán instalados donde formen
+                              puentes sobre las juntas de dilatación, a menos que se tomen las medidas contra
+                              la dilatación y la contracción.
+
+                 7.6.2.4      Cuando se instalen en tuberías flexibles, los elementos calentadores y sus
+                              conjuntos tendrán una capacidad de flexión compatible con la de la tubería.
+
+                 7.6.2.5      Los cables de la fuente de alimentación (cables fríos) y los conductores terminales
+                              no calefactores de los elementos de resistencia, serán adecuados para las
+                              temperaturas a las que estarán expuestos.
+
+                 7.6.2.6      Donde los cables de potencia no calefactores de la acometida emergen de los
+                              equipos de calentamiento de tuberías o tanques calentados eléctricamente, estos
+                              cables serán protegidos mediante tuberías metálicas rígidas o flexibles u otras
+                              canalizaciones identificadas como adecuadas para esa aplicación.
+
+                 7.6.2.7      Se permitirá que los conductores no calefactores que conectan diversas partes del
+                              sistema de calentamiento estén cubiertos por un aislante térmico de la misma
+                              forma que los calentadores.
+
+                 7.6.2.8      Las conexiones de los conductores no calefactores, cuando tengan que estar bajo
+                              un aislante térmico, serán hechas con conectores aislados aprobados como
+                              adecuados para ese uso.
+
+                 7.6.2.9      Todas las unidades de calentamiento ensambladas en fábrica llevarán visible, a
+                              menos de 75 mm de cada extremo de los conductores no calefactores, un símbolo
+                              de identificación permanente, el número de catálogo y sus valores nominales en
+                              Volts y Watts o Volts y Amperes.
+
+                 7.6.2.10     Los cables o alambres calefactores tendrán una cubierta conductiva puesta a tierra
+                              que rodee el elemento de calentamiento y los cables de conexión, si los hubiera,
+                              así como su aislamiento eléctrico.
+
+                 7.6.2.11     Los paneles de calentamiento tendrán una cubierta conductiva puesta a tierra
+                              sobre el elemento calefactor y su aislante eléctrico, por el lado opuesto al que va
+                              unido a la superficie que se quiere calentar.
+
+       7.6.3      Calentamiento por impedancia.
+
+                 7.6.3.1      Todas las superficies externas accesibles de la tubería y/o del tanque que puedan
+                              ser calentadas, estarán físicamente protegidas, separadas o térmicamente
+                              aisladas (con la cubierta a prueba de intemperie para instalaciones exteriores),
+                              para evitar el contacto con las personas en el área.
+
+                 7.6.3.2      Se utilizará un transformador de doble devanado con una pantalla puesta a tierra
+                              entre los devanados primario y secundario, para aislar el sistema de alimentación
+                              común, del sistema de calentamiento.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                 P á g i n a 16 | 18
+                 7.6.3.3      A menos que cuente con un protector termomagnético con protección de falla a
+                              tierra para la protección del personal, el devanado secundario del transformador de
+                              aislamiento conectado a los elementos de calentamiento por impedancia no tendrá
+                              una tensión de salida nominal superior a los 24 V.
+
+                 7.6.3.4      Se permitirá que esa tensión sea superior a 24 V, pero no superior a 50 V si se
+                              instala un protector termomagnético con protección de falla a tierra para la
+                              protección de personas.
+
+                 7.6.3.5      Un sistema de calentamiento por impedancia para tuberías y tanques que funcione
+                              a más de 24 V, pero a no más de 50 V, será puesto a tierra en los puntos
+                              designados.
+
+                 7.6.3.6      Los conductores conectados al secundario del transformador tendrán una
+                              capacidad de al menos el 100% de la carga total del calentador.
+
+       7.6.4      Calentamiento por inducción.
+
+                 7.6.4.1      Las bobinas de inducción que operen o puedan operar a tensiones superiores a 24
+                              V, estarán encerradas dentro de cubiertas no metálicas o metálicas con ranuras en
+                              sitios aislados o hechos inaccesibles por su ubicación, para proteger al personal
+                              que pueda haber en el área.
+
+                 7.6.4.2      Se evitará que las bobinas de inducción produzcan corrientes inducidas en equipos
+                              metálicos, apoyos o estructuras cercanas a la bobina, apantallando, separando o
+                              aislando los caminos de las corrientes. Los caminos de corrientes parásitas serán
+                              conectados equipotencialmente para evitar la formación de arcos.
+
+       7.6.5      Control y protección
+
+                 7.6.5.1      Los equipos eléctricos fijos de calentamiento para tuberías y tanques dispondrán
+                              de medios de desconexión para los conductores activos. Cuando sea fácilmente
+                              accesible al usuario del equipo, se permitirá que el interruptor o protector
+                              termomagnético del circuito subalimentador sirva como medio de desconexión. Los
+                              interruptores utilizados como medio de desconexión serán del tipo indicador de
+                              posición y serán equipados con un bloqueo en la posición de desconectado.
+
+                 7.6.5.2      Los dispositivos de desconexión accionados por temperatura que lleven indicada
+                              la posición de desconexión y corten la corriente de suministro abrirán todos los
+                              conductores activos cuando el dispositivo controlador esté en posición de
+                              desconexión (off). No se permitirá que estos dispositivos sirvan como medio de
+                              desconexión, excepto si pueden ser bloqueados efectivamente en la posición de
+                              desconexión.
+
+                 7.6.5.3      Los dispositivos de desconexión mixtos, consistentes en dispositivos accionados
+                              por temperatura e interruptores manuales que sirvan al mismo tiempo como
+                              controladores y medio de desconexión, cumplirán con todas las condiciones
+                              siguientes:
+
+                              a)    Abrir todos los conductores activos cuando sea puesto manualmente en la
+                                    posición de desconexión (off).
+                              b)    Estar diseñados de modo que, una vez que el interruptor esté puesto
+                                    manualmente en posición de desconexión, el circuito no podrá ser activado
+                                    automáticamente.
+                              c)    Estar dotados de un dispositivo de bloqueo en posición de desconexión (off).
+
+                 7.6.5.4      Todos los circuitos eléctricos de climatización deberán estar protegidos mediante
+                              una protección diferencial.
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                                P á g i n a 17 | 18
+                                                      ANEXO 7.1
+
+       CARACTERÍSTICAS NOMINALES DE MOTORES USUALES PARA 380 V
+
+
+       Potencia              Rendimiento  en         Corriente Nominal In     Corriente Partida Ip
+                                   [%]                         [A]                     [A]
+  [KW]        [CV]
+                           (1)         (2)     (3)    (1)     (2)      (3)    (1)      (2)          (3)
+  0,75          1          74          74      71     1,83   1,95     2,15    6         5           3,6
+
+  1,10         1,5         77          74      74     2,55    2,8       3     6,1      4,9          3,8
+
+   1,5          2          78          76      76     3,4     3,7       4     6,2      5,3          4,5
+
+   2,2          3          82          78      78     4,8     5,2      5,8    6,8      5,9          5,1
+
+   3,0          4          83          79      80     6,4      7       7,6    7,2       6           5,5,
+
+   4,0         5,5         85          83      83     8,1     8,8      9,5    7,6       7           6,2
+
+   5,5         7,5         85          84      84     11,2   11,7      13,1   7,6       7           6,4
+
+   7,5         10          87          86      84     14,9   15,6      18,1   7,7      7,9          6,4
+
+      11       15          87          88      88     22,5    22       24,3   7,7       8           7,2
+
+      15       20          88          89      88,5   30      29       31,5   7,7       8           5,7
+
+  18,5         25          89         89,5     90     36      38       37,5   8,6      6,5          5,7
+
+      22       30          90         90,5     90     42,5    45       44,5   8,6      6,4          5,7
+
+      30       40          91         91,5     91,5   57      60       56     6        6,4          5,7
+
+      37       50          92          92      91,5   69      72       72     6        6,4          5,7
+
+      45       60         92,5         93      92,5   83      87       87     6,3      6,4           6
+
+      55       75          91          93      93     104     104      106    6,3       6            6
+
+      75      100         91,5         94      93,5   140     142      144    6,3      6,3           6
+
+      90      125          92          94      94     166     168      172    6,3      6,3           6
+
+  110         150         92,5        94,5     94,5   200     205      210    6,3      6,5          6,2
+
+  132         180          93          95      94,5   240     240      255    6,3      6,5          6,2
+
+
+(1)             Corresponde a motores de 3.000 rpm
+(2)             Corresponde a motores de 1.500 rpm
+(3)             Corresponde a motores de 1.000 rpm
+
+
+
+
+Pliego Técnico Normativo RIC N° 07
+SEC - División de Ingeniería de Electricidad                                        P á g i n a 18 | 18
+
