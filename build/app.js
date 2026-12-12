@@ -208,31 +208,34 @@ espacio: {f: [{k:'c', l:'Frente al operador hay', t:'sel', o:[['1','Muro no cond
     const req = {1:.9, 2:1.2, 3:1.5}[v.c], ok = v.m >= req;
     return `<div class="kpis">${kpi('Mínimo exigido', f(req), 'm')}${kpi('Medido', f(v.m), 'm', ok ? 'ok' : 'bad')}</div>${verd(ok, ok ? 'El pasillo cumple la tabla N°2.1.' : `Faltan ${f(req - v.m)} m para cumplir.`)}`;
   }},
-alimentador: {pre: [{l:'Los Tambores · gabinete UV UltraAqua', v:{tipo:'otro', p:'72', nv:'1', fa:'3', v:'$V3', cos:'0,95', L:'30', m:'B1'}, n:'UV UltraAqua 4× MR18-1000: ~72 kW al 100 %, 3×400 V + N + PE, 30 m de cable. El cos φ 0,95 y el método B1 son supuestos: ajústalos a la instalación real.'},
-  {l:'Rupanquito · 2 VSA de 30 m³/h', v:{tipo:'otro', p:'39', nv:'1', fa:'3', v:'$V3', cos:'0,85', L:'50', m:'B1'}, n:'2 VSA × 30 m³/h × 0,65 kW por m³ producido = 39 kW. El cos φ 0,85, el largo de 50 m y el método B1 son supuestos: cámbialos por los reales.'}],
+alimentador: {pre: [{l:'Los Tambores · gabinete UV UltraAqua', v:{tipo:'otro', p:'72', nv:'1', fa:'3', v:'$V3', cos:'0,95', L:'30', m:'B1', n:'4', t:'30'}, n:'UV UltraAqua 4× MR18-1000: ~72 kW al 100 %, 3×400 V + N + PE, 30 m de cable. El cos φ 0,95 y el método B1 son supuestos: ajústalos a la instalación real.'},
+  {l:'Rupanquito · 2 VSA de 30 m³/h', v:{tipo:'otro', p:'39', nv:'1', fa:'3', v:'$V3', cos:'0,85', L:'50', m:'B1', n:'4', t:'30'}, n:'2 VSA × 30 m³/h × 0,65 kW por m³ producido = 39 kW. El cos φ 0,85, el largo de 50 m y el método B1 son supuestos: cámbialos por los reales.'}],
  f: [{k:'tipo', l:'Consumidor', t:'sel', o:[['casa','Casa habitación'],['com','Local comercial u oficina'],['bod','Bodega'],['otro','Otro (factor 1)']], v:'casa'}, {k:'p', l:'Potencia instalada (por vivienda si son varias)', v:'11,4', u:'kW'}, {k:'nv', l:'Viviendas en el mismo empalme', v:'1', u:'viv.'},
    {k:'fa', l:'Sistema', t:'sel', o:[['1','Monofásico'],['3','Trifásico']], v:'1'}, {k:'v', l:'Tensión', v:'$V1', u:'V', sw:'fa'}, {k:'cos', l:'Factor de potencia', v:'0,95', u:'cos φ'}, {k:'L', l:'Largo del alimentador', v:'42', u:'m'},
-   {k:'m', l:'Método de instalación', t:'sel', o:METH, v:'B1'}, {k:'rho', l:'Resistividad', v:'$rho', u:'Ω·mm²/m'}, {k:'lim', l:'Caída máxima', v:'$dvA', u:'%'}],
+   {k:'m', l:'Método de instalación', t:'sel', o:METH, v:'B1'}, {k:'n', l:'Conductores activos en el ducto', v:'4', u:'cond.'}, {k:'t', l:'Temperatura ambiente', v:'30', u:'°C'}, {k:'rho', l:'Resistividad', v:'$rho', u:'Ω·mm²/m'}, {k:'lim', l:'Caída máxima', v:'$dvA', u:'%'}],
   run(v) {
-    if ([v.p, v.nv, v.v, v.cos, v.L, v.rho, v.lim].some(bad) || v.v <= 0 || v.cos <= 0) return need;
+    if ([v.p, v.nv, v.v, v.cos, v.L, v.rho, v.lim, v.n, v.t].some(bad) || v.v <= 0 || v.cos <= 0) return need;
+    const fn = fnOf(v.n), ft = ftOf(v.t);
+    if (bad(ft)) return verd(false, 'Sobre 60 °C la tabla N°4.7 no da factor para cables de 70 °C: usa un cable de 90 °C.');
     const TR = {casa:[[3,1],[117,.35],[1e9,.25]], com:[[50,1],[1e9,.8]], bod:[[12.5,1],[1e9,.5]], otro:[[1e9,1]]}[v.tipo];
     let rest = v.p, pd = 0; const st = [];
     for (const [w, fc] of TR) { const x = Math.min(rest, w); if (x <= 0) break; pd += x * fc; st.push(`${f(x)} kW × ${f(fc)} = ${f(x * fc, 3)} kW`); rest -= x; }
     const n = Math.max(1, Math.round(v.nv)), fsv = v.tipo === 'casa' && n > 1 ? fsim(n) : 1, pt = pd * n * fsv;
     const k = v.fa === '3' ? R3 : 1, I = pt * 1000 / (k * v.v * v.cos), pr = PROT.find(x => x >= I - 1e-9);
     const kv = v.fa === '3' ? R3 : 2;
-    const rows = SECS.map(s => { const It = T44[s][MI[v.m]], dv = kv * v.L * I * v.rho / s, pc = dv / v.v * 100; return {s, It, dv, pc, okI: It >= pr, okV: pc <= v.lim, okM: s >= 4}; });
+    const rows = SECS.map(s => { const It = T44[s][MI[v.m]], Ic = It * fn * ft, dv = kv * v.L * I * v.rho / s, pc = dv / v.v * 100; return {s, It, Ic, dv, pc, okI: Ic >= pr, okV: pc <= v.lim, okM: s >= 4}; });
     const best = rows.find(r => r.okI && r.okV && r.okM);
     const i0 = Math.max(0, rows.findIndex(r => r.s >= 4)), show = rows.slice(i0, Math.max(i0 + 4, rows.indexOf(best) + 2));
-    const bars = show.map(r => { const ok = r.okI && r.okV; return `<div class="bar ${ok ? 'ok' : 'bad'}"><span>${f(r.s, 1)} mm²</span><div class="tr"><i style="width:${Math.min(100, r.pc / (v.lim * 2) * 100)}%"></i><span class="lim" style="left:50%"></span></div><span class="num small">${f(r.pc)} %${r.okV ? '' : ' ✕'} · ${r.It} A${r.okI ? '' : ' ✕'}</span></div>`; }).join('');
+    const bars = show.map(r => { const ok = r.okI && r.okV; return `<div class="bar ${ok ? 'ok' : 'bad'}"><span>${f(r.s, 1)} mm²</span><div class="tr"><i style="width:${Math.min(100, r.pc / (v.lim * 2) * 100)}%"></i><span class="lim" style="left:50%"></span></div><span class="num small">${f(r.pc)} %${r.okV ? '' : ' ✕'} · ${f(r.Ic, 1)} A${r.okI ? '' : ' ✕'}</span></div>`; }).join('');
     return `<div class="kpis">${kpi('Demanda', f(pt), 'kW')}${kpi('Corriente', f(I, 1), 'A')}${kpi('Protección', pr || '—', 'A')}${kpi('Sección', best ? f(best.s, 1) : '—', 'mm²', best ? 'ok' : 'bad')}</div>
-    ${best ? verd(true, `${f(best.s, 1)} mm² cumple: soporta ${best.It} A ≥ ${pr} A y cae ${f(best.pc)} % ≤ ${f(v.lim)} %.`) : verd(false, 'Ninguna sección de la tabla cumple. Revisa el largo o divide la carga.')}
+    ${best ? verd(true, `${f(best.s, 1)} mm² cumple: soporta ${f(best.Ic, 1)} A corregidos ≥ ${pr} A y cae ${f(best.pc)} % ≤ ${f(v.lim)} %.`) : verd(false, 'Ninguna sección de la tabla cumple. Revisa el largo o divide la carga.')}
     <div><p class="small muted" style="margin:0 0 6px">Caída de tensión por sección (la línea marca el ${f(v.lim)} %) y capacidad en ${v.m}. ✕ indica lo que no cumple:</p><div class="bars">${bars}</div></div>
     ${steps([`Demanda (tabla N°3.1): ${st.join(' + ')} = ${eq(f(pd, 3) + ' kW')}.`,
       ...(n > 1 ? [`${n} viviendas × factor de simultaneidad ${f(fsv, 3)} (tabla N°3.2) → ${eq(f(pt, 3) + ' kW')}.`] : []),
       `I = P / (${v.fa === '3' ? '√3 × ' : ''}V × cos φ) = ${f(pt * 1000, 0)} / (${v.fa === '3' ? '1,732 × ' : ''}${f(v.v, 1)} × ${f(v.cos)}) = ${eq(f(I, 2) + ' A')} → protección comercial de ${pr} A.`,
       `ΔV = ${v.fa === '3' ? '√3' : '2'} × L × I × ρ / S. Con ${best ? f(best.s, 1) : '—'} mm²: ${best ? eq(`${v.fa === '3' ? '1,732' : '2'} × ${f(v.L, 1)} × ${f(I, 2)} × ${fs(v.rho)} / ${f(best.s, 1)} = ${f(best.dv, 2)} V = ${f(best.pc)} %`) : '—'}.`,
-      `Sección mínima del alimentador: 4 mm² (Art. 5.1.2). Capacidad según tabla N°4.4, método ${v.m}.`])}`;
+      `Capacidad: Ic = It × fn × ft, con fn = ${f(fn)} para ${v.n} conductores (tabla N°4.6) y ft = ${f(ft)} a ${v.t} °C (tabla N°4.7). Sección mínima: 4 mm² (Art. 5.1.2).`,
+      ...(v.tipo !== 'otro' ? ['Los factores de la tabla N°3.1 valen solo para alumbrado exclusivo (RIC 03, 6.3). Si el alimentador sirve fuerza o climatización, elige "Otro" (RIC 03, 6.2).'] : [])])}`;
   }},
 capacidad: {pre: [{l:'Rupanquito · sala eléctrica UV en verano', v:{s:'16', m:'B1', n:'3', t:'40', i:'60'}, n:'Imenco advirtió alzas de temperatura en las salas eléctricas UV de Rupanquito y riesgo de fallas térmicas en los armarios. Valores de ejemplo: con 40 °C un cable de 70 °C pierde 13 % de capacidad. Cambia sección y corriente por las del tablero real.'}],
  f: [{k:'s', l:'Sección', t:'sel', o:SECOPT, v:'2.5'}, {k:'m', l:'Método', t:'sel', o:METH, v:'B1'}, {k:'n', l:'Conductores activos en el ducto', v:'6', u:'cond.'}, {k:'t', l:'Temperatura ambiente', v:'35', u:'°C'}, {k:'i', l:'Corriente que necesitas', v:'16', u:'A'}],
@@ -262,7 +265,7 @@ tt: {f: [{k:'amb', l:'Lugar', t:'sel', o:[['s','Seco'],['m','Húmedo o mojado']]
     const Ia = v.dev === 'd' ? v.idn / 1000 : (+v.cu) * v.in, rmax = v.ul / Ia, uc = v.ra * Ia, ok = v.ra <= rmax;
     return `<div class="kpis">${kpi('R<sub>A</sub> máxima', f(rmax, rmax < 10 ? 2 : 0), 'Ω')}${kpi('Tensión de contacto', f(uc, 1), 'V', ok ? 'ok' : 'bad')}${kpi('I<sub>a</sub>', v.dev === 'd' ? f(v.idn, 0) : f(Ia, 0), v.dev === 'd' ? 'mA' : 'A')}</div>
     ${verd(ok, ok ? `Cumple: ${f(v.ra, 1)} Ω × ${f(Ia, 3)} A = ${f(uc, 1)} V ≤ ${f(v.ul, 0)} V.` : `No cumple: la carcasa quedaría a ${f(uc, 0)} V, sobre los ${f(v.ul, 0)} V de seguridad.${v.dev === 'a' ? ' Agrega un diferencial.' : ''}`)}
-    ${steps([`I<sub>a</sub> = ${v.dev === 'd' ? `sensibilidad del diferencial = ${f(v.idn, 0)} mA = ${f(Ia, 3)} A` : `corriente de disparo instantáneo = ${v.cu} × ${f(v.in, 0)} A = ${f(Ia, 0)} A (límite superior de la curva según IEC 60898)`}.`, `${eq(`R<sub>A</sub> ≤ U<sub>L</sub> / I<sub>a</sub> = ${f(v.ul, 0)} / ${f(Ia, 3)} = ${f(rmax, 2)} Ω`)}`, 'Recuerda que, además, la tierra de servicio debe cumplir el RIC 06.'])}`;
+    ${steps([`I<sub>a</sub> = ${v.dev === 'd' ? `sensibilidad del diferencial = ${f(v.idn, 0)} mA = ${f(Ia, 3)} A` : `corriente de disparo instantáneo = ${v.cu} × ${f(v.in, 0)} A = ${f(Ia, 0)} A (límite superior de la curva según IEC 60898)`}.`, `${eq(`R<sub>A</sub> ≤ U<sub>L</sub> / I<sub>a</sub> = ${f(v.ul, 0)} / ${f(Ia, 3)} = ${f(rmax, 2)} Ω`)}`, 'Recuerda que, además, la tierra de servicio debe cumplir el RIC 06.', ...(v.dev === 'a' ? ['En esquema TT, RIC N°05 (8.7.7.4) exige diferencial de 30 mA. Los automáticos solo sirven con RA muy baja.'] : [])])}`;
   }},
 electrodo: {f: [{k:'tp', l:'Electrodo', t:'sel', o:[['p','Pica vertical'],['h','Conductor horizontal'],['pl','Placa vertical']], v:'p'}, {k:'rho', l:'Resistividad del terreno ρ', v:'45', u:'Ω·m'}, {k:'L', l:'Largo L (o perímetro P si es placa)', v:'2,4', u:'m'}, {k:'lim', l:'Límite a cumplir', t:'sel', o:[['20','20 Ω (normal)'],['80','80 Ω (Art. 6.2)']], v:'20'}],
   run(v) {
@@ -358,7 +361,7 @@ enchufes: {f: [{k:'tp', l:'Recinto', t:'sel', o:[['h','Dormitorio, living, comed
   }},
 diferencial: {f: [{k:'g', l:'Automático aguas arriba', v:'40', u:'A'}, {k:'id', l:'Corriente nominal del diferencial', v:'25', u:'A'}, {k:'c', l:'Automáticos bajo el diferencial', t:'list', v:'10, 16, 16', u:'A'}],
   run(v) {
-    const cs = String(v.c).split(/[;,\s]+/).map(Number).filter(x => isFinite(x) && x > 0);
+    const cs = String(v.c).split(/\s*;\s*|,\s+|\s+/).map(pn).filter(x => isFinite(x) && x > 0);
     if ([v.g, v.id].some(bad) || !cs.length) return need;
     const sum = cs.reduce((a, b) => a + b, 0), okA = v.id >= v.g, okB = v.id >= sum, okN = cs.length <= 3, ok = (okA || okB) && okN;
     const fix = [25, 40, 63, 80, 100, 125].find(x => x >= Math.min(v.g, sum));
